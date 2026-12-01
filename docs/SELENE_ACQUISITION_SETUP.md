@@ -10,12 +10,11 @@ Workflow: `.github/workflows/selene-customer-research.yml`
 Script: `scripts/discover-prospects.mjs`
 Schedule: daily at 08:00 Asia/Kolkata (02:30 UTC), plus manual dispatch.
 
-Add these repository Actions secrets before the scheduled job can collect records:
+Add these two repository Actions secrets before the scheduled job can collect records:
 1. `FIRECRAWL_API_KEY` - Firecrawl search API key.
-2. `SUPABASE_URL` - Supabase project URL.
-3. `SUPABASE_SERVICE_ROLE_KEY` - Supabase service-role key. Store only in GitHub Secrets; never commit or expose it.
+2. `SUPABASE_SERVICE_ROLE_KEY` - Supabase service-role key. Store only in GitHub Secrets; never commit or expose it.
 
-If any secret is missing, the workflow exits safely and logs that research was skipped. It does not send emails, DMs, or contact forms. It only stores public-source evidence and draft outreach for human review.
+The Supabase project URL is already configured in the workflow. If either secret is missing, the workflow exits safely and logs that research was skipped. It does not send emails, DMs, or contact forms. It only stores public-source evidence and draft outreach for human review.
 
 ## Current email status
 The website waitlist stores explicit marketing consent. Automated confirmation and campaign delivery are not enabled yet. Before enabling them, configure a verified sender domain and an email provider, then add double opt-in, unsubscribe tokens, suppression checks, and delivery logs. Do not send campaigns to public research prospects; only contact them through their published business contact route with applicable legal and platform rules respected.
