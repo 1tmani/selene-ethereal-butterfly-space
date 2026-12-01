@@ -98,6 +98,23 @@
 .selene-rules .smallprint{font-size:10px;color:#aab2c2}
 @media(max-width:800px){.selene-rules .rulegrid{grid-template-columns:1fr}.selene-rules .price-wrap{overflow-x:auto}.selene-rules .price-table{min-width:620px}}
 
+
+/* Selene Crystalline Lounge legacy artwork: original files retained unchanged */
+.legacy-gallery{padding:18px 0 34px}
+.legacy-shell{border:1px solid #684253;border-radius:22px;padding:20px;background:linear-gradient(120deg,#17121c,#101827 58%,#211624);box-shadow:0 18px 45px #0007;position:relative;overflow:hidden}
+.legacy-shell:before{content:"";position:absolute;inset:-35% auto auto 45%;width:340px;height:340px;border:1px solid #e6bd7030;border-radius:50%;box-shadow:0 0 0 24px #e6bd7008,0 0 0 48px #e6bd7005;pointer-events:none}
+.legacy-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:0 0 15px;position:relative;z-index:1}
+.legacy-heading h2{font:clamp(24px,3vw,34px)/1.1 Georgia,serif;margin:6px 0;color:#f4dfb4}
+.legacy-heading p{color:var(--muted);font-size:12px;margin:0;max-width:430px}
+.legacy-art-grid{display:grid;grid-template-columns:1.1fr 1fr .78fr;gap:13px;position:relative;z-index:1}
+.legacy-art{margin:0;min-width:0;overflow:hidden;border:1px solid #6b4b3d;border-radius:14px;background:#090d16;box-shadow:0 10px 26px #0008}
+.legacy-art img{display:block;width:100%;height:280px;object-fit:cover;object-position:center 35%;transition:transform .45s ease,filter .45s ease}
+.legacy-art:first-child img{object-position:center 28%}
+.legacy-art:hover img{transform:scale(1.035);filter:saturate(1.08)}
+.legacy-art figcaption{padding:9px 11px;color:#e6bd70;font:12px Georgia,serif;letter-spacing:.04em}
+@media(max-width:760px){.legacy-heading{display:block}.legacy-heading p{margin-top:8px}.legacy-art-grid{grid-template-columns:1fr 1fr}.legacy-art:first-child{grid-column:1/-1}.legacy-art img{height:205px}.legacy-art:first-child img{height:290px}}
+@media(max-width:420px){.legacy-art-grid{grid-template-columns:1fr}.legacy-art:first-child{grid-column:auto}.legacy-art img,.legacy-art:first-child img{height:280px}}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Selene Prop Intelligence","url":"https://www.seleneetherealbutterfly.space/","description":"Independent prop firm offer tracking, free trial comparisons, trading competition monitoring and risk tools."}</script>
 </head>
@@ -105,7 +122,7 @@
 <div class="topline">Independent research · No paid rankings · Never pay before checking the rules</div>
 <header class="wrap nav">
 <a class="brand" href="#"><span class="sigil">S</span><span>SELENE <span style="color:var(--gold)">PROP INTELLIGENCE</span><small>FREE TRIALS · COMPETITIONS · FUNDING OFFERS</small></span></a>
-<nav class="navlinks"><a href="#models">Trading models</a><a href="#saas">Prop-firm SaaS</a><a href="#offers">Offers</a><a href="#compare">Compare</a><a href="#calculator">Risk calculator</a><a href="#partners">Partners</a><a href="#monitor">Automation</a><a class="btn secondary" href="#offers">Explore offers</a></nav>
+<nav class="navlinks"><a href="#selene-legacy">Selene legacy</a><a href="#models">Trading models</a><a href="#saas">Prop-firm SaaS</a><a href="#offers">Offers</a><a href="#compare">Compare</a><a href="#calculator">Risk calculator</a><a href="#partners">Partners</a><a href="#monitor">Automation</a><a class="btn secondary" href="#offers">Explore offers</a></nav>
 </header>
 <main>
 <div class="wrap hero">
@@ -204,6 +221,18 @@
  </div>
  <div class="saas-bottom"><strong style="color:var(--gold)">Honest delivery status:</strong> This page presents the SaaS product catalogue and proposed commercial offer. It is not a claim that all nine modules are already built, connected to MT5, security-tested or production-ready. Each module requires a scoped build, client-authorised credentials, vendor/API approval, privacy and security controls, testing and a signed service agreement before it is sold as a functioning system. Selene does not hold trader deposits, issue prop-firm capital, guarantee payouts or act as a broker.</div>
 </div>
+</section>
+
+
+<section class="wrap legacy-gallery" id="selene-legacy" aria-label="Original Selene artwork">
+ <div class="legacy-shell">
+  <div class="legacy-heading"><div><div class="eyebrow">The original Selene universe</div><h2>The Crystalline Lounge lives on</h2></div><p>The trading venture has a new purpose, but the original Selene identity remains. These original artworks are preserved in the site, unchanged.</p></div>
+  <div class="legacy-art-grid">
+   <figure class="legacy-art"><img src="https://raw.githubusercontent.com/1tmani/selene-ethereal-butterfly-space/main/assets/1000000910-Picsart-AiImageEnhancer.png" alt="Selene, the Ethereal Butterfly, framed by moonlight and glowing butterflies" loading="lazy"><figcaption>Selene · The Ethereal Butterfly</figcaption></figure>
+   <figure class="legacy-art"><img src="https://raw.githubusercontent.com/1tmani/selene-ethereal-butterfly-space/main/assets/1000128771.jpg" alt="Original Selene graphic novel artwork and story cover" loading="lazy"><figcaption>The old story · The original artwork</figcaption></figure>
+   <figure class="legacy-art"><img src="https://raw.githubusercontent.com/1tmani/selene-ethereal-butterfly-space/main/assets/image.jpg" alt="Selene portrait surrounded by luminous butterflies" loading="lazy"><figcaption>The butterfly sigil</figcaption></figure>
+  </div>
+ </div>
 </section>
 
 <div class="wrap stats">
