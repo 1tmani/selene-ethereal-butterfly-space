@@ -36,8 +36,8 @@ jobs:
       - name: Create review issue for new discovery leads
         if: steps.scan.outputs.new_leads != '0'
         env:
-          GH_TOKEN: \${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           gh issue create \
-            --title "Review \${{ steps.scan.outputs.new_leads }} new prop-firm lead(s)" \
+            --title "Review ${{ steps.scan.outputs.new_leads }} new prop-firm lead(s)" \
             --body "The daily monitor found new unverified leads. Review monitor-report.md and verify each item against the firm's official terms before publishing. No offer was automatically certified or changed."
