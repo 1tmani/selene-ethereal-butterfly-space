@@ -1,0 +1,43 @@
+name: Selene Prop Intelligence Daily Monitor
+on:
+  schedule:
+    - cron: "17 8 * * *"
+      timezone: "Asia/Kolkata"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: prop-intelligence-monitor
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out site
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scan official firm pages and discover leads
+        id: scan
+        run: python scripts/prop_offer_monitor.py
+      - name: Commit monitoring report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/monitor-status.json data/seen-leads.json monitor-report.md
+          if ! git diff --cached --quiet; then
+            git commit -m "Update daily prop-firm monitoring report"
+            git push
+          fi
+      - name: Create review issue for new discovery leads
+        if: steps.scan.outputs.new_leads != '0'
+        env:
+          GH_TOKEN: \${{ github.token }}
+        run: |
+          gh issue create \
+            --title "Review \${{ steps.scan.outputs.new_leads }} new prop-firm lead(s)" \
+            --body "The daily monitor found new unverified leads. Review monitor-report.md and verify each item against the firm's official terms before publishing. No offer was automatically certified or changed."
