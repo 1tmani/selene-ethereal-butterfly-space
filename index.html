@@ -36,7 +36,7 @@
 <div class="stat"><strong>3 routes</strong><span>Trials, challenges and competitions separated</span></div>
 <div class="stat"><strong>$0 entry</strong><span>Free routes highlighted first</span></div>
 <div class="stat"><strong>Rule checks</strong><span>Drawdown, payout and platform details</span></div>
-<div class="stat"><strong>Daily-ready</strong><span>Built for recurring offer monitoring</span></div>
+<div class="stat"><strong>Daily scan</strong><span>Existing funding research runs daily</span></div>
 </div>
 <section class="wrap" id="offers">
 <div class="sectionhead"><div><div class="eyebrow">Opportunity database</div><h2>Free prop-firm opportunities</h2><p>Browse by what the offer really gives you. A demo trial is not a funded account, and a competition prize may still be an evaluation challenge.</p></div></div>
@@ -66,7 +66,7 @@
 <label>Starting account balance<input class="field" type="number" id="balance" value="100000" min="1"></label>
 <label>Daily drawdown limit (%)<input class="field" type="number" id="daily" value="5" min="0" max="100" step=".1"></label>
 <label>Maximum drawdown limit (%)<input class="field" type="number" id="maximum" value="10" min="0" max="100" step=".1"></label>
-<label>Current daily reference equity<input class="field" type="number" id="reference" value="100000" min="0"></label>
+<label>Daily reference equity<input class="field" type="number" id="reference" value="100000" min="0"></label><label>Current account equity<input class="field" type="number" id="equity" value="100000" min="0"></label>
 </div>
 <div class="calc-results">
 <div class="result danger"><small>Daily equity floor</small><strong id="dailyFloor">$95,000</strong></div>
@@ -88,7 +88,7 @@
 <section class="wrap" id="monitor">
 <div class="sectionhead"><div><div class="eyebrow">Selene monitoring desk</div><h2>Automated offer watch</h2><p>The target is a hands-off monitor that checks firm pages, detects new free trials and competitions, tracks closing dates, verifies rule changes and sends alerts.</p></div></div>
 <div class="automation">
-<div><div class="status"><span class="dot"></span> Automation setup required</div><h3>Daily prop-firm scan</h3><p>The current site is a static GitHub Pages website. The offer catalogue and calculator work in the browser, but live crawling, scheduled updates and email alerts are not connected yet. We will not pretend a static page is secretly running a research department.</p><a class="btn secondary" href="https://github.com/1tmani/selene-ethereal-butterfly-space">View website source</a></div>
+<div><div class="status"><span class="dot"></span> Automation setup required</div><h3>Daily prop-firm scan</h3><p>The site is a static GitHub Pages website. An existing daily research task already checks qualifying no-fee funding routes and firm replies, but it does not automatically publish this broader public catalogue of trials and competitions. A separate publishing workflow is not connected yet, and the scheduled-task limit is currently full. We will not pretend a static page is secretly running a research department.</p><a class="btn secondary" href="https://github.com/1tmani/selene-ethereal-butterfly-space">View website source</a></div>
 <div><h3>Automation workflow to activate</h3><ul class="checklist"><li>Scan official firm offer, FAQ and rules pages every day</li><li>Detect new competitions, free trials, coupon changes and closing dates</li><li>Compare daily and maximum drawdown, payout rules and country restrictions</li><li>Flag expired, paused or unverified offers automatically</li><li>Keep evidence URLs, last-checked timestamps and change history</li><li>Send alerts for genuinely new offers and rule changes</li><li>Publish approved updates to the public offer database</li></ul></div>
 </div>
 </section>
@@ -128,8 +128,8 @@ document.getElementById("route").addEventListener("change",renderOffers);
 document.getElementById("market").addEventListener("change",renderOffers);
 document.getElementById("tabs").addEventListener("click",e=>{const b=e.target.closest("button[data-tab]");if(!b)return;activeTab=b.dataset.tab;document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x===b));renderOffers();});
 function money(n){return new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(Number.isFinite(n)?n:0);}
-function calc(){const b=Math.max(0,Number(document.getElementById("balance").value)||0),d=Math.max(0,Math.min(100,Number(document.getElementById("daily").value)||0)),m=Math.max(0,Math.min(100,Number(document.getElementById("maximum").value)||0)),r=Math.max(0,Number(document.getElementById("reference").value)||0);const dl=b*d/100,df=r-dl,mf=b-b*m/100;document.getElementById("dailyFloor").textContent=money(df);document.getElementById("maxFloor").textContent=money(mf);document.getElementById("dailyLoss").textContent=money(dl);document.getElementById("remaining").textContent=money(Math.max(0,df-(r-dl))); }
-["balance","daily","maximum","reference"].forEach(id=>document.getElementById(id).addEventListener("input",calc));
+function calc(){const b=Math.max(0,Number(document.getElementById("balance").value)||0),d=Math.max(0,Math.min(100,Number(document.getElementById("daily").value)||0)),m=Math.max(0,Math.min(100,Number(document.getElementById("maximum").value)||0)),r=Math.max(0,Number(document.getElementById("reference").value)||0),e=Math.max(0,Number(document.getElementById("equity").value)||0);const dl=b*d/100,df=r-dl,mf=b-b*m/100;document.getElementById("dailyFloor").textContent=money(df);document.getElementById("maxFloor").textContent=money(mf);document.getElementById("dailyLoss").textContent=money(dl);document.getElementById("remaining").textContent=money(e-df); }
+["balance","daily","maximum","reference","equity"].forEach(id=>document.getElementById(id).addEventListener("input",calc));
 document.getElementById("year").textContent=new Date().getFullYear();renderOffers();calc();
 </script>
 </body>
