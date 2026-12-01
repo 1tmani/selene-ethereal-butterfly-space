@@ -27,3 +27,7 @@ using (exists (
 drop policy if exists selene_saas_active_plan_public_read on public.selene_saas_plan_catalog;
 create policy selene_saas_active_plan_public_read on public.selene_saas_plan_catalog
 for select to anon, authenticated using (active = true);
+
+-- The draft catalogue is private until public pricing and billing are approved.
+drop policy if exists selene_saas_active_plan_public_read on public.selene_saas_plan_catalog;
+revoke all on table public.selene_saas_plan_catalog from anon, authenticated;
