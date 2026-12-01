@@ -6,14 +6,14 @@ const finite = (value, name) => {
 
 /**
  * Pure, deterministic risk evaluator.
- * dailyReference must be the greater of balance/equity captured at 00:00 UTC.
- * The caller is responsible for obtaining that reference from trusted MT5 data.
- * This module calculates decisions; a broker Manager API must execute trading controls.
+ * dailyReference is the greater of balance/equity captured at the UTC reset.
+ * The caller must obtain it from trusted MT5 server data.
+ * This module calculates decisions only; a broker Manager API must execute controls.
  */
 export function evaluateAccountRisk(input) {
   const initialBalance = finite(input.initialBalance, "initialBalance");
   const equity = finite(input.equity, "equity");
-  const balance = finite(input.balance, "balance");
+  finite(input.balance, "balance");
   const dailyReference = finite(input.dailyReference, "dailyReference");
   const dailyLossPct = finite(input.dailyLossPct, "dailyLossPct");
   const maxLossPct = finite(input.maxLossPct, "maxLossPct");
@@ -21,8 +21,10 @@ export function evaluateAccountRisk(input) {
   if (initialBalance <= 0) throw new RangeError("initialBalance must be greater than zero");
   if (dailyLossPct > 100 || maxLossPct > 100) throw new RangeError("Loss percentages cannot exceed 100");
 
-  const dailyLossAmount = initialBalance * dailyLossPct / 100;
+  // Daily loss is a percentage of the captured reset reference, not starting balance.
+  const dailyLossAmount = dailyReference * dailyLossPct / 100;
   const dailyFloor = dailyReference - dailyLossAmount;
+  // Maximum loss is static against the original starting balance.
   const maxFloor = initialBalance * (1 - maxLossPct / 100);
   const dailyBreached = equity <= dailyFloor;
   const maxBreached = equity <= maxFloor;
@@ -48,38 +50,20 @@ export function evaluateAccountRisk(input) {
 
     if (floatingBreached) {
       reasons.push("funded_combined_floating_loss");
-      if (priorBreaches >= 1) {
-        action = "breach_account";
-      } else if (input.model === "instant") {
-        action = "close_all_positions_reduce_split_to_30";
-      } else {
-        action = "reduce_profit_split_to_40";
-      }
+      if (priorBreaches >= 1) action = "breach_account";
+      else if (input.model === "instant") action = "close_all_positions_reduce_split_to_30";
+      else action = "reduce_profit_split_to_40";
     }
     return {
-      dailyFloor,
-      maxFloor,
-      dailyBreached,
-      maxBreached,
-      combinedFloatingLoss,
-      floatingLossLimit,
-      floatingBreached,
-      reasons,
-      action,
-      managerExecutionRequired: action !== "none",
+      dailyFloor, maxFloor, dailyBreached, maxBreached,
+      combinedFloatingLoss, floatingLossLimit, floatingBreached,
+      reasons, action, managerExecutionRequired: action !== "none",
     };
   }
 
   return {
-    dailyFloor,
-    maxFloor,
-    dailyBreached,
-    maxBreached,
-    combinedFloatingLoss: null,
-    floatingLossLimit: null,
-    floatingBreached: false,
-    reasons,
-    action,
-    managerExecutionRequired: action !== "none",
+    dailyFloor, maxFloor, dailyBreached, maxBreached,
+    combinedFloatingLoss: null, floatingLossLimit: null, floatingBreached: false,
+    reasons, action, managerExecutionRequired: action !== "none",
   };
 }
