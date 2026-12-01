@@ -15,8 +15,11 @@ Deno.serve(async (req) => {
 
   const expected = Deno.env.get("SELENE_MT5_BRIDGE_SECRET");
   const supplied = req.headers.get("x-selene-bridge-key");
-  if (!expected || !supplied || supplied.length !== expected.length ||
-      !crypto.subtle.timingSafeEqual(new TextEncoder().encode(supplied), new TextEncoder().encode(expected))) {
+  let mismatch = expected && supplied && expected.length === supplied.length ? 0 : 1;
+  if (mismatch === 0) {
+    for (let i = 0; i < expected.length; i++) mismatch |= expected.charCodeAt(i) ^ supplied.charCodeAt(i);
+  }
+  if (!expected || !supplied || mismatch !== 0) {
     return Response.json({ error: "Unauthorized bridge" }, { status: 401, headers: cors });
   }
 
