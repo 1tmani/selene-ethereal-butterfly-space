@@ -49,6 +49,21 @@
 @media(max-width:900px){.partner-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.partner-grid,.partner-intro{grid-template-columns:1fr}.partner-card p{min-height:0}}
 
+
+/* Three customer routes: clearly separated, with no claim of live operations */
+.model-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:20px 0}
+.model-card{border:1px solid #594052;border-radius:16px;padding:21px;background:linear-gradient(155deg,#1b2031,#101827 75%);position:relative;overflow:hidden}
+.model-card:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,var(--gold),var(--red),transparent)}
+.model-card .model-no{color:var(--gold);font:24px Georgia,serif}
+.model-card h3{font:23px Georgia,serif;margin:9px 0}
+.model-card p{color:var(--muted);font-size:13px}
+.model-card ul{padding-left:18px;color:#c8d0dc;font-size:12px}
+.model-card li{margin:6px 0}
+.model-card .model-label{display:inline-block;border:1px solid #66523b;border-radius:99px;padding:5px 9px;color:#f0c16e;background:#292316;font-size:10px;font-weight:800;letter-spacing:.07em;text-transform:uppercase}
+.model-note{padding:14px 16px;border:1px dashed #73505b;border-radius:11px;background:#171421;color:#c6cbd6;font-size:11px}
+@media(max-width:900px){.model-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.model-grid{grid-template-columns:1fr}}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Selene Prop Intelligence","url":"https://www.seleneetherealbutterfly.space/","description":"Independent prop firm offer tracking, free trial comparisons, trading competition monitoring and risk tools."}</script>
 </head>
@@ -56,13 +71,22 @@
 <div class="topline">Independent research · No paid rankings · Never pay before checking the rules</div>
 <header class="wrap nav">
 <a class="brand" href="#"><span class="sigil">S</span><span>SELENE <span style="color:var(--gold)">PROP INTELLIGENCE</span><small>FREE TRIALS · COMPETITIONS · FUNDING OFFERS</small></span></a>
-<nav class="navlinks"><a href="#offers">Offers</a><a href="#compare">Compare</a><a href="#calculator">Risk calculator</a><a href="#partners">Partners</a><a href="#monitor">Automation</a><a class="btn secondary" href="#offers">Explore offers</a></nav>
+<nav class="navlinks"><a href="#models">Trading models</a><a href="#offers">Offers</a><a href="#compare">Compare</a><a href="#calculator">Risk calculator</a><a href="#partners">Partners</a><a href="#monitor">Automation</a><a class="btn secondary" href="#offers">Explore offers</a></nav>
 </header>
 <main>
 <div class="wrap hero">
 <div><div class="eyebrow">✦ The trader's opportunity radar</div><h1>Find funding routes.<br><em>Not expensive surprises.</em></h1><p>One place to track genuine free trials, no-deposit challenges, prop-firm competitions, discounts and the rules that can disqualify you. We separate practice accounts from offers that can actually lead to rewards.</p><div class="heroactions"><a class="btn" href="#offers">Explore free opportunities ↗</a><a class="btn secondary" href="#calculator">Calculate drawdown</a></div><p style="font-size:11px">Independent research. No firm can buy a higher ranking. Offers can change without notice.</p></div>
 <div class="hero-art"><div><div class="orbit"></div><h2>Know the rules before the risk.</h2><p>Clear terms. Evidence links. Smarter decisions.</p></div></div>
 </div>
+<section class="wrap" id="models">
+<div class="sectionhead"><div><div class="eyebrow">Three customer pathways</div><h2>Choose the trading model that fits</h2><p>Different traders need different account structures. Selene separates simulated evaluations, capital-backed programmes and live brokerage access so customers can see exactly what they are signing up for.</p></div></div>
+<div class="model-grid">
+<article class="model-card"><div class="model-no">01</div><span class="model-label">Evaluation route</span><h3>Simulated prop challenges</h3><p>For traders who want to prove consistency against a published rulebook before qualifying for a reward-bearing programme.</p><ul><li>Challenge fee and rules shown before checkout</li><li>Simulated MT5 or supported-platform account where provider integration exists</li><li>Pass criteria, drawdown and review process clearly disclosed</li><li>Rewards only under the signed provider agreement</li></ul><a class="btn secondary" href="#offers">Explore challenge offers ↗</a></article>
+<article class="model-card"><div class="model-no">02</div><span class="model-label">Capital programme</span><h3>Live-funded trading</h3><p>For eligible traders seeking a programme that deploys real capital and executes real market trades, not merely a simulated balance.</p><ul><li>Real execution must be confirmed in writing by the provider</li><li>Capital allocation, risk limits and payout terms disclosed</li><li>Not every prop firm's “funded” account is live</li><li>Provider approval, KYC and contract may apply</li></ul><a class="btn secondary" href="#partners">Explore firm partners ↗</a></article>
+<article class="model-card"><div class="model-no">03</div><span class="model-label">Brokerage route</span><h3>Live broker accounts</h3><p>For customers who want to deposit with a broker and trade directly through a live brokerage account.</p><ul><li>Customer funds are deposited with the broker, not Selene</li><li>Broker licensing, country eligibility and fees must be checked</li><li>MT5 access depends on the broker and account type</li><li>Market losses are borne by the customer</li></ul><a class="btn secondary" href="#partners">View current partner routes ↗</a></article>
+</div>
+<div class="model-note"><strong style="color:var(--gold)">Important operating status:</strong> Selene Prop Intelligence is currently an independent research and referral directory. These are three customer pathways, not a claim that Selene already operates a licensed brokerage, holds client funds, issues live capital, processes challenge payments or provisions MT5 accounts. Any Selene-branded challenge or account service will go live only after the appropriate provider integrations, payment arrangements, legal review and risk controls are in place.</div>
+</section>
 <div class="wrap stats">
 <div class="stat"><strong>3 routes</strong><span>Trials, challenges and competitions separated</span></div>
 <div class="stat"><strong>$0 entry</strong><span>Free routes highlighted first</span></div>
