@@ -143,7 +143,18 @@
     <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="signup-btn" type="button">Create account</button><button class="btn secondary" id="login-btn" type="button">Sign in</button><button class="btn secondary" id="logout-btn" type="button" hidden>Sign out</button></div>
     <p id="auth-status" role="status" aria-live="polite" style="font-size:11px;color:var(--muted);margin:0">Email registration is available. This form does not request identity documents.</p>
    </form>
-   <p style="font-size:11px;color:var(--muted);margin-top:10px">A member login does not yet activate a trading account. Checkout, photo uploads and MT5 allocation remain disabled until the database and broker connections pass testing. Never send your password to support.</p>
+   <div id="profile-editor" class="calc-fields" style="margin-top:16px;padding-top:14px;border-top:1px solid #49334b" hidden>
+    <strong style="color:var(--gold);font:18px Georgia,serif">Your public trader profile</strong>
+    <label>Public handle<input class="field" id="profile-handle" maxlength="24" placeholder="crimsontrader"></label>
+    <label>Display name<input class="field" id="profile-name" maxlength="48" placeholder="Name shown on the wall"></label>
+    <label>Short bio<textarea class="field" id="profile-bio" maxlength="160" rows="2" placeholder="A short introduction (optional)"></textarea></label>
+    <label>Profile photo<input class="field" id="profile-photo" type="file" accept="image/jpeg,image/png,image/webp"></label>
+    <label style="display:flex;align-items:center;gap:8px"><input id="profile-public" type="checkbox"> Make my trader profile public</label>
+    <label style="display:flex;align-items:center;gap:8px"><input id="photo-public" type="checkbox"> I consent to showing my photo publicly</label>
+    <button class="btn gold" id="profile-save" type="button" disabled>Save public profile</button>
+    <p id="profile-status" role="status" aria-live="polite" style="font-size:11px;color:var(--muted);margin:0">Profile storage is waiting for database setup.</p>
+   </div>
+   <p style="font-size:11px;color:var(--muted);margin-top:10px">A member login does not activate a trading account. Checkout and MT5 allocation remain disabled until the broker and risk systems pass testing. Never send your password to support.</p>
   </div>
  </div>
 </section>
@@ -151,7 +162,8 @@
 <section class="wrap" id="trader-wall">
  <div class="sectionhead"><div><div class="eyebrow">The Selene trader wall</div><h2>Real traders. Opt-in profiles. Transparent progress.</h2><p>Members may upload a profile photo and choose to make their profile public. The wall will show only information they approve and trading statistics that are actually synced from a connected platform.</p></div></div>
  <div class="partner-banner"><div class="eyebrow">Public profile rules</div><h3>Show your face if you choose. Keep your documents private.</h3><p>Public profiles are optional and require separate consent. A profile photo is community presentation, not identity verification or proof of trading results. We will never publish passports, PAN/Aadhaar, addresses, passwords or private account credentials.</p></div>
- <div class="empty" style="margin-top:14px"><strong style="color:var(--gold)">The trader wall is waiting for its first members.</strong><br>No profiles or testimonials are fabricated. Public photos and platform-synced performance records will appear here only after the member portal and consent controls are operational.</div>
+ <div id="trader-wall-empty" class="empty" style="margin-top:14px"><strong style="color:var(--gold)">The trader wall is waiting for its first members.</strong><br>No profiles or testimonials are fabricated. Public photos will appear only after a member opts in and the secure profile system is connected.</div>
+ <div id="trader-wall-list" class="cards" style="margin-top:14px"></div>
  <p class="notice">Photo visibility is opt-in. Members can switch off public display and request removal. Platform-linked results will be labelled by data source and last sync time; screenshots and self-reported results will not be presented as independently verified performance.</p>
 </section>
 
@@ -390,56 +402,107 @@ document.getElementById("year").textContent=new Date().getFullYear();renderOffer
 
 <script type="module">
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
-const seleneAuth = createClient(
-  "https://twvizbytajcehvfeephj.supabase.co",
-  "sb_publishable_C9a6_KaYJqTCgvnQ13ys2w_WqDCsMr4"
-);
-const authStatus=document.getElementById("auth-status");
-const authHeading=document.getElementById("member-heading");
-const emailInput=document.getElementById("member-email");
-const passwordInput=document.getElementById("member-password");
-const signupButton=document.getElementById("signup-btn");
-const loginButton=document.getElementById("login-btn");
-const logoutButton=document.getElementById("logout-btn");
-function message(value,error=false){authStatus.textContent=value;authStatus.style.color=error?"#f18b9a":"#b8c8d8";}
-async function refreshSession(){
- const {data:{session}}=await seleneAuth.auth.getSession();
- if(session){
-  authHeading.textContent="You're signed in";
-  message("Signed in as "+session.user.email+". Challenge purchase and MT5 trading access are not activated yet.");
-  signupButton.hidden=true;loginButton.hidden=true;logoutButton.hidden=false;
- }else{
-  authHeading.textContent="Create your Selene login";
-  signupButton.hidden=false;loginButton.hidden=false;logoutButton.hidden=true;
+const supabase=createClient("https://twvizbytajcehvfeephj.supabase.co","sb_publishable_C9a6_KaYJqTCgvnQ13ys2w_WqDCsMr4");
+const $=id=>document.getElementById(id);
+const authStatus=$("auth-status"),authHeading=$("member-heading"),email=$("member-email"),password=$("member-password");
+const signup=$("signup-btn"),login=$("login-btn"),logout=$("logout-btn"),editor=$("profile-editor");
+const profileStatus=$("profile-status"),saveProfile=$("profile-save");
+let currentUser=null,profileStorageReady=false,existingAvatarPath=null;
+function msg(node,value,error=false){node.textContent=value;node.style.color=error?"#f18b9a":"#b8c8d8";}
+function escapeHTML(value){return String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+async function loadProfile(userId){
+ profileStorageReady=false;saveProfile.disabled=true;
+ try{
+  const {data,error}=await supabase.from("selene_public_trader_profiles").select("*").eq("user_id",userId).maybeSingle();
+  if(error)throw error;
+  profileStorageReady=true;saveProfile.disabled=false;
+  if(data){
+   $("profile-handle").value=data.handle||"";
+   $("profile-name").value=data.display_name||"";
+   $("profile-bio").value=data.bio||"";
+   $("profile-public").checked=!!data.is_public;
+   $("photo-public").checked=!!data.photo_public;
+   existingAvatarPath=data.avatar_path||null;
+  }
+  msg(profileStatus,"Profile storage is ready. Public visibility is opt-in; both switches must be selected to show your photo.");
+ }catch(e){
+  msg(profileStatus,"Profile publishing is not enabled yet. The database migration must be applied before photos can be uploaded.",true);
  }
 }
-signupButton.addEventListener("click",async()=>{
- const email=emailInput.value.trim(),password=passwordInput.value;
- if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)||password.length<8){message("Enter a valid email and a password of at least 8 characters.",true);return;}
- signupButton.disabled=true;message("Creating your member login…");
- const {data,error}=await seleneAuth.auth.signUp({email,password,options:{emailRedirectTo:window.location.origin}});
- signupButton.disabled=false;
- if(error){message(error.message,true);return;}
- if(data.session){message("Your Selene login is created and you're signed in. Trading activation remains pending.");}
- else{message("Registration received. Check your email for the confirmation link, then sign in. No identity documents were requested.");}
- await refreshSession();
+async function setSession(session){
+ currentUser=session?.user||null;
+ if(currentUser){
+  authHeading.textContent="You're signed in";
+  msg(authStatus,"Signed in as "+currentUser.email+". You can prepare a public profile; trading access is still awaiting platform setup.");
+  signup.hidden=true;login.hidden=true;logout.hidden=false;editor.hidden=false;
+  await loadProfile(currentUser.id);
+ }else{
+  authHeading.textContent="Create your Selene login";
+  signup.hidden=false;login.hidden=false;logout.hidden=true;editor.hidden=true;
+ }
+}
+signup.addEventListener("click",async()=>{
+ const address=email.value.trim(),secret=password.value;
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(address)||secret.length<8){msg(authStatus,"Enter a valid email and a password of at least 8 characters.",true);return;}
+ signup.disabled=true;msg(authStatus,"Creating your member login…");
+ const {data,error}=await supabase.auth.signUp({email:address,password:secret,options:{emailRedirectTo:window.location.origin}});
+ signup.disabled=false;
+ if(error){msg(authStatus,error.message,true);return;}
+ if(data.session){await setSession(data.session);}
+ else{msg(authStatus,"Registration received. Check your email for the confirmation link, then sign in. No identity documents were requested.");}
 });
-loginButton.addEventListener("click",async()=>{
- const email=emailInput.value.trim(),password=passwordInput.value;
- if(!email||!password){message("Enter your email and password.",true);return;}
- loginButton.disabled=true;message("Signing in…");
- const {error}=await seleneAuth.auth.signInWithPassword({email,password});
- loginButton.disabled=false;
- if(error){message(error.message,true);return;}
- await refreshSession();
+login.addEventListener("click",async()=>{
+ const address=email.value.trim(),secret=password.value;
+ if(!address||!secret){msg(authStatus,"Enter your email and password.",true);return;}
+ login.disabled=true;msg(authStatus,"Signing in…");
+ const {data,error}=await supabase.auth.signInWithPassword({email:address,password:secret});
+ login.disabled=false;if(error){msg(authStatus,error.message,true);return;}await setSession(data.session);
 });
-logoutButton.addEventListener("click",async()=>{
- const {error}=await seleneAuth.auth.signOut();
- if(error){message(error.message,true);return;}
- message("You are signed out.");await refreshSession();
+logout.addEventListener("click",async()=>{
+ const {error}=await supabase.auth.signOut();if(error){msg(authStatus,error.message,true);return;}await setSession(null);msg(authStatus,"You are signed out.");
 });
-seleneAuth.auth.onAuthStateChange(()=>refreshSession());
-refreshSession();
+$("profile-public").addEventListener("change",()=>{if(!$("profile-public").checked)$("photo-public").checked=false;});
+saveProfile.addEventListener("click",async()=>{
+ if(!currentUser||!profileStorageReady)return;
+ const handle=$("profile-handle").value.trim().toLowerCase(),displayName=$("profile-name").value.trim(),bio=$("profile-bio").value.trim();
+ const isPublic=$("profile-public").checked,photoPublic=$("photo-public").checked&&isPublic,file=$("profile-photo").files[0];
+ if(!/^[a-z0-9_]{3,24}$/.test(handle)){msg(profileStatus,"Handle must be 3–24 characters using lowercase letters, numbers or underscores.",true);return;}
+ if(!displayName||displayName.length>48){msg(profileStatus,"Enter a display name of up to 48 characters.",true);return;}
+ if(photoPublic&&!file&&!existingAvatarPath){msg(profileStatus,"Choose a photo before making it public.",true);return;}
+ let avatarPath=existingAvatarPath;
+ if(file){
+  if(!["image/jpeg","image/png","image/webp"].includes(file.type)||file.size>4*1024*1024){msg(profileStatus,"Use a JPG, PNG or WebP photo up to 4 MB.",true);return;}
+  const ext=file.type==="image/jpeg"?"jpg":file.type==="image/png"?"png":"webp";
+  avatarPath=currentUser.id+"/"+Date.now()+"."+ext;
+  saveProfile.disabled=true;msg(profileStatus,"Uploading your private photo…");
+  const {error:uploadError}=await supabase.storage.from("selene-private-avatars").upload(avatarPath,file,{upsert:true,contentType:file.type});
+  if(uploadError){saveProfile.disabled=false;msg(profileStatus,uploadError.message,true);return;}
+ }
+ const now=new Date().toISOString();
+ const row={user_id:currentUser.id,handle,display_name:displayName,bio:bio||null,avatar_path:avatarPath,is_public:isPublic,photo_public:photoPublic,public_profile_consent_at:isPublic?now:null,photo_consent_at:photoPublic?now:null,updated_at:now};
+ saveProfile.disabled=true;msg(profileStatus,"Saving your consent and profile…");
+ const {error}=await supabase.from("selene_public_trader_profiles").upsert(row,{onConflict:"user_id"});
+ saveProfile.disabled=false;
+ if(error){msg(profileStatus,error.message,true);return;}
+ $("profile-photo").value="";existingAvatarPath=avatarPath;
+ msg(profileStatus,isPublic&&photoPublic?"Profile saved. Your photo is approved for public display once the public wall service is activated.":"Profile saved privately. Nothing is shown publicly unless you opt in.");
+ await loadTraderWall();
+});
+async function loadTraderWall(){
+ const wall=$("trader-wall-list"),empty=$("trader-wall-empty");
+ try{
+  const response=await fetch("https://twvizbytajcehvfeephj.supabase.co/functions/v1/public-trader-wall",{headers:{"apikey":"sb_publishable_C9a6_KaYJqTCgvnQ13ys2w_WqDCsMr4"}});
+  if(!response.ok)throw new Error("wall not live");
+  const result=await response.json(),profiles=result.profiles||[];
+  if(!profiles.length)return;
+  wall.innerHTML=profiles.map(p=>'<article class="offer"><div class="offerhead"><div class="firm">'+escapeHTML(p.display_name)+'</div><span class="pill green">Public member</span></div><img class="member-wall-photo" src="'+escapeHTML(p.avatar_url)+'" alt="Public profile photo of '+escapeHTML(p.display_name)+'" loading="lazy"><h3>@'+escapeHTML(p.handle)+'</h3><p>'+escapeHTML(p.bio||"Selene Prop community member")+'</p></article>').join("");
+  empty.hidden=true;
+ }catch(e){/* Keep the honest empty state until the database and wall function are live. */}
+}
+$("year").textContent=new Date().getFullYear();
+const {data:{session}}=await supabase.auth.getSession();await setSession(session);
+supabase.auth.onAuthStateChange((_event,session)=>{void setSession(session);});
+loadTraderWall();
 </script>
 
 </body>
