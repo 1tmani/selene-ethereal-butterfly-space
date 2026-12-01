@@ -81,6 +81,23 @@
 @media(max-width:900px){.saas-top{grid-template-columns:1fr}.saas-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.saas-grid{grid-template-columns:1fr}}
 
+
+/* Selene proposed product terms */
+.selene-rules{margin-top:24px;border:1px solid #5d4557;border-radius:18px;padding:22px;background:linear-gradient(145deg,#171b2b,#101521)}
+.selene-rules h3{font:22px Georgia,serif;color:#f0d5d0;margin:4px 0 10px}
+.selene-rules p,.selene-rules li{color:#c4cad5;font-size:12px;line-height:1.65}
+.selene-rules .rulegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.selene-rules .rulecard{border:1px solid #3b4557;border-radius:12px;padding:14px;background:#0e1522}
+.selene-rules .rulecard b{display:block;color:var(--gold);font:19px Georgia,serif;margin-bottom:6px}
+.selene-rules .price-table{width:100%;border-collapse:collapse;margin:12px 0;font-size:12px}
+.selene-rules .price-table th,.selene-rules .price-table td{padding:10px 8px;border-bottom:1px solid #384052;text-align:center}
+.selene-rules .price-table th{color:var(--gold);font-weight:700}
+.selene-rules .price-table td:first-child,.selene-rules .price-table th:first-child{text-align:left}
+.selene-rules .promo{border:1px solid #82613e;border-radius:12px;background:#231b19;padding:14px;margin:14px 0;color:#f1d8a7}
+.selene-rules .promo strong{font-size:20px;color:#ffcf76}
+.selene-rules .smallprint{font-size:10px;color:#aab2c2}
+@media(max-width:800px){.selene-rules .rulegrid{grid-template-columns:1fr}.selene-rules .price-wrap{overflow-x:auto}.selene-rules .price-table{min-width:620px}}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Selene Prop Intelligence","url":"https://www.seleneetherealbutterfly.space/","description":"Independent prop firm offer tracking, free trial comparisons, trading competition monitoring and risk tools."}</script>
 </head>
@@ -104,6 +121,57 @@
   <article class="model-card"><div class="model-no">03</div><span class="model-label">Two evaluations</span><h3>Two-Step Challenge</h3><p>Two evaluation phases designed to assess consistency over more than one stage. Each phase will have its own target and clearly stated risk rules.</p><ul><li>Phase 1 and Phase 2 criteria</li><li>Daily and maximum drawdown rules published separately</li><li>Reward account subject to review and signed terms</li></ul><span class="pill amber">Planned product · not open for purchase</span></article>
  </div>
  <div class="model-note"><strong style="color:var(--gold)">Launch transparency:</strong> These are Selene's planned proprietary product models, not currently purchasable funded accounts. No challenge fee, account size, profit split, payout promise or funding claim is being advertised until the capital/provider arrangement, trading-platform integration, risk engine, payment flow, legal review and customer agreement are implemented and tested.</div>
+</section>
+
+<section class="wrap" id="selene-rules">
+ <div class="sectionhead"><div><div class="eyebrow">Selene rulebook · proposed launch edition</div><h2>Account rules, pricing & launch offers</h2><p>A single transparent framework for all three Selene account products. Prices and rules below are proposed commercial terms for planning, not an active offer or a promise of funded capital.</p></div></div>
+ <div class="selene-rules">
+  <div class="promo"><div class="eyebrow">Founder's launch promotion</div><strong>25% OFF</strong><p>Proposed code <b>SELENE25</b> for the first 100 approved challenge purchases, one use per customer. Does not stack with affiliate codes, resets or other offers. Promotion begins only after checkout and provider approval are live.</p></div>
+  <h3>Account sizes & standard prices (USD)</h3>
+  <div class="price-wrap"><table class="price-table"><thead><tr><th>Product</th><th>$5,000</th><th>$10,000</th><th>$25,000</th><th>$50,000</th><th>$100,000</th></tr></thead><tbody>
+   <tr><td>Two-Step Challenge</td><td>$39</td><td>$69</td><td>$149</td><td>$269</td><td>$499</td></tr>
+   <tr><td>One-Step Challenge</td><td>$59</td><td>$99</td><td>$219</td><td>$399</td><td>$749</td></tr>
+   <tr><td>Instant Funding</td><td>$149</td><td>$279</td><td>$599</td><td>$1,099</td><td>$1,999</td></tr>
+  </tbody></table></div>
+  <p class="smallprint">Prices are proposed entry fees, not deposits or investment returns. Final pricing must include payment processing, platform/provider costs, taxes, chargebacks, expected reward liabilities and local compliance costs. Instant Funding is a no-evaluation reward programme concept; it is not a claim of immediate live-market capital.</p>
+  <h3>Core challenge rules</h3>
+  <div class="rulegrid">
+   <div class="rulecard"><b>Two-Step Challenge</b><p><strong>Phase 1 target:</strong> 8%<br><strong>Phase 2 target:</strong> 5%<br><strong>Daily loss:</strong> 4%<br><strong>Maximum loss:</strong> 8% static<br><strong>Minimum trading days:</strong> 3 per phase<br><strong>Reward split:</strong> 80%</p></div>
+   <div class="rulecard"><b>One-Step Challenge</b><p><strong>Profit target:</strong> 10%<br><strong>Daily loss:</strong> 3%<br><strong>Maximum loss:</strong> 6% static<br><strong>Minimum trading days:</strong> 5<br><strong>Reward split:</strong> 80%</p></div>
+   <div class="rulecard"><b>Instant Funding</b><p><strong>Evaluation:</strong> None<br><strong>Profit target:</strong> None<br><strong>Daily loss:</strong> 3%<br><strong>Maximum loss:</strong> 6% static<br><strong>Minimum trading days before payout:</strong> 3<br><strong>Reward split:</strong> 70%</p></div>
+  </div>
+  <h3>How drawdown is calculated</h3>
+  <ul>
+   <li><strong>Equity-based monitoring:</strong> open and closed P/L, commissions and swaps count. A floating loss can breach a limit even before a trade is closed.</li>
+   <li><strong>Daily loss:</strong> measured against the start-of-day balance, with a daily allowance equal to the stated percentage of the original account size. The daily threshold resets at 00:00 platform server time.</li>
+   <li><strong>Maximum loss:</strong> static floor set at 92% of the original balance for Two-Step, and 94% for One-Step and Instant. The floor does not trail upward. Profits increase the distance between current equity and the fixed floor.</li>
+   <li>Touching or crossing a daily or maximum equity floor is a breach. The platform's equity records and server timestamps determine the result.</li>
+   <li>No separate fixed floating-loss shield, no hidden Guardian-style buffer and no discretionary loss limit beyond the published rules.</li>
+  </ul>
+  <h3>Trading conditions</h3>
+  <div class="rulegrid">
+   <div class="rulecard"><b>Leverage guide</b><p>Forex 1:50 · Metals (including XAUUSD) 1:20 · Indices 1:20 · Crypto 1:2. Final leverage depends on platform/provider approval and may be lower for risk controls.</p></div>
+   <div class="rulecard"><b>Allowed strategies</b><p>Manual trading and disclosed EAs; news trading and weekend holding permitted where the platform market is open; hedging within the same account permitted.</p></div>
+   <div class="rulecard"><b>Prohibited conduct</b><p>Latency or feed arbitrage, exploit trading, account sharing, third-party account management, copied trades between unrelated users, coordinated cross-account hedging, platform abuse and manipulation.</p></div>
+  </div>
+  <h3>Rewards, payouts & account progression</h3>
+  <ul>
+   <li>Reward requests every 14 calendar days after the first eligible trade, with at least 3 active trading days in the payout period and a $50 minimum request.</li>
+   <li>No consistency score or best-day cap in this proposed rulebook. All trades remain subject to published prohibited-strategy rules and routine review.</li>
+   <li>Profit split: 80% Two-Step, 80% One-Step and 70% Instant. Any future increase must be stated in the signed offer before purchase.</li>
+   <li>Proposed scaling review after 3 successful payouts and at least 10% cumulative net reward-account growth, subject to risk review and available capital.</li>
+   <li>KYC, sanctions screening, country eligibility and payment-provider checks are required before any reward. Processing time depends on the approved payout provider.</li>
+  </ul>
+  <h3>Discounts, resets & refunds</h3>
+  <ul>
+   <li><strong>Launch offer:</strong> 25% off eligible challenge fees with code SELENE25, limited to first 100 purchases after launch, subject to final checkout terms.</li>
+   <li><strong>Affiliate offer:</strong> proposed 10% customer discount through approved partner links; cannot be combined with SELENE25.</li>
+   <li><strong>Reset:</strong> proposed 20% off the original challenge fee for an eligible failed evaluation, only if the reset feature is technically supported and displayed before checkout. No reset for funded/reward accounts.</li>
+   <li><strong>Refund:</strong> proposed 7-day refund window only if no trade has been placed and no account credentials have been used to start trading. Once trading begins, challenge fees are non-refundable except where mandatory law says otherwise.</li>
+   <li>One promotion per customer; no cash value; no retroactive discounts; suspected coupon abuse or duplicate accounts can invalidate a promotion after review.</li>
+  </ul>
+  <div class="promo"><strong>Not open for purchase yet.</strong><p>These are Selene's proposed product terms. Do not accept customer payments or advertise guaranteed funding or payouts until the operating entity, jurisdiction-specific legal review, capital/reward provider, MT5 or other platform integration, automated risk enforcement, customer agreement, KYC/AML process, support and payout funding are in place and independently tested.</p></div>
+ </div>
 </section>
 
 <section class="wrap" id="models">
