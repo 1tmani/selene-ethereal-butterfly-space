@@ -136,7 +136,15 @@
 <section class="wrap" id="member-access">
  <div class="partner-intro">
   <div class="partner-banner"><div class="eyebrow">✦ Selene member access</div><h3>Login. Choose a programme. Start your trading journey.</h3><p>Our intended onboarding is simple: email sign-in, programme selection and platform access. No identity-document upload at initial registration where the applicable law and providers allow it.</p><div class="partner-links"><a class="primary" href="#account-models">Explore programmes</a><a href="#trader-wall">View public trader wall</a></div></div>
-  <div class="partner-side"><div class="eyebrow">Portal status</div><strong>Secure sign-in is being connected</strong><p>Registration, checkout and MT5 account allocation are not live yet. We will not show a fake login form or accept challenge payments before authentication, account provisioning and risk controls pass live tests.</p></div>
+  <div class="partner-side"><div class="eyebrow">✦ Member portal · email access</div><strong id="member-heading">Create your Selene login</strong>
+   <form id="member-auth" class="calc-fields" style="margin-top:12px">
+    <label>Email address<input class="field" id="member-email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+    <label>Password<input class="field" id="member-password" type="password" autocomplete="new-password" minlength="8" required placeholder="At least 8 characters"></label>
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn" id="signup-btn" type="button">Create account</button><button class="btn secondary" id="login-btn" type="button">Sign in</button><button class="btn secondary" id="logout-btn" type="button" hidden>Sign out</button></div>
+    <p id="auth-status" role="status" aria-live="polite" style="font-size:11px;color:var(--muted);margin:0">Email registration is available. This form does not request identity documents.</p>
+   </form>
+   <p style="font-size:11px;color:var(--muted);margin-top:10px">A member login does not yet activate a trading account. Checkout, photo uploads and MT5 allocation remain disabled until the database and broker connections pass testing. Never send your password to support.</p>
+  </div>
  </div>
 </section>
 
@@ -379,5 +387,60 @@ function calc(){const b=Math.max(0,Number(document.getElementById("balance").val
 async function loadMonitorStatus(){const box=document.getElementById("monitor-live");if(!box)return;try{const res=await fetch("data/monitor-status.json?ts="+Date.now(),{cache:"no-store"});if(!res.ok)throw new Error("not published yet");const d=await res.json();if(!d.checked_at){return;}const checked=new Date(d.checked_at);const ok=(d.source_checks||[]).filter(x=>x.reachable).length;const total=(d.source_checks||[]).length;const fresh=(d.new_leads_this_run||[]).length;box.innerHTML="";const small=document.createElement("small");small.textContent="Last check: "+checked.toLocaleString();const strong=document.createElement("strong");strong.textContent=ok+"/"+total+" official pages reachable";const p=document.createElement("p");p.style.cssText="font-size:11px;color:var(--muted);margin:6px 0 0";p.textContent=fresh+" new unverified discovery leads this run. Reachability is not offer verification.";box.append(small,strong,p);}catch(e){const p=box.querySelector("p");if(p)p.textContent="Waiting for the first successful automated run. The monitor report will appear here.";}}
 document.getElementById("year").textContent=new Date().getFullYear();renderOffers();calc();loadMonitorStatus();
 </script>
+
+<script type="module">
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+const seleneAuth = createClient(
+  "https://twvizbytajcehvfeephj.supabase.co",
+  "sb_publishable_C9a6_KaYJqTCgvnQ13ys2w_WqDCsMr4"
+);
+const authStatus=document.getElementById("auth-status");
+const authHeading=document.getElementById("member-heading");
+const emailInput=document.getElementById("member-email");
+const passwordInput=document.getElementById("member-password");
+const signupButton=document.getElementById("signup-btn");
+const loginButton=document.getElementById("login-btn");
+const logoutButton=document.getElementById("logout-btn");
+function message(value,error=false){authStatus.textContent=value;authStatus.style.color=error?"#f18b9a":"#b8c8d8";}
+async function refreshSession(){
+ const {data:{session}}=await seleneAuth.auth.getSession();
+ if(session){
+  authHeading.textContent="You're signed in";
+  message("Signed in as "+session.user.email+". Challenge purchase and MT5 trading access are not activated yet.");
+  signupButton.hidden=true;loginButton.hidden=true;logoutButton.hidden=false;
+ }else{
+  authHeading.textContent="Create your Selene login";
+  signupButton.hidden=false;loginButton.hidden=false;logoutButton.hidden=true;
+ }
+}
+signupButton.addEventListener("click",async()=>{
+ const email=emailInput.value.trim(),password=passwordInput.value;
+ if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/.test(email)||password.length<8){message("Enter a valid email and a password of at least 8 characters.",true);return;}
+ signupButton.disabled=true;message("Creating your member login…");
+ const {data,error}=await seleneAuth.auth.signUp({email,password,options:{emailRedirectTo:window.location.origin}});
+ signupButton.disabled=false;
+ if(error){message(error.message,true);return;}
+ if(data.session){message("Your Selene login is created and you're signed in. Trading activation remains pending.");}
+ else{message("Registration received. Check your email for the confirmation link, then sign in. No identity documents were requested.");}
+ await refreshSession();
+});
+loginButton.addEventListener("click",async()=>{
+ const email=emailInput.value.trim(),password=passwordInput.value;
+ if(!email||!password){message("Enter your email and password.",true);return;}
+ loginButton.disabled=true;message("Signing in…");
+ const {error}=await seleneAuth.auth.signInWithPassword({email,password});
+ loginButton.disabled=false;
+ if(error){message(error.message,true);return;}
+ await refreshSession();
+});
+logoutButton.addEventListener("click",async()=>{
+ const {error}=await seleneAuth.auth.signOut();
+ if(error){message(error.message,true);return;}
+ message("You are signed out.");await refreshSession();
+});
+seleneAuth.auth.onAuthStateChange(()=>refreshSession());
+refreshSession();
+</script>
+
 </body>
 </html>
