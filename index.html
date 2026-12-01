@@ -64,6 +64,23 @@
 @media(max-width:900px){.model-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.model-grid{grid-template-columns:1fr}}
 
+
+/* B2B SaaS product suite */
+.saas-shell{border:1px solid #634254;border-radius:20px;padding:25px;background:radial-gradient(circle at 92% 8%,#71304b55,transparent 35%),linear-gradient(145deg,#1b1b2b,#101827 75%);box-shadow:var(--shadow)}
+.saas-top{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:center;margin-bottom:20px}
+.saas-top h3{font:clamp(25px,3.5vw,38px)/1.1 Georgia,serif;margin:9px 0}
+.saas-top p{color:var(--muted);font-size:14px}
+.saas-stamp{border:1px solid #6d523f;border-radius:14px;padding:18px;background:#100f1b}
+.saas-stamp b{display:block;color:var(--gold);font:24px Georgia,serif;margin:5px 0}
+.saas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.saas-module{border:1px solid #344258;border-radius:13px;padding:16px;background:#0e1725}
+.saas-module span{color:var(--gold);font:20px Georgia,serif}
+.saas-module h4{font:18px Georgia,serif;margin:8px 0}
+.saas-module p{color:var(--muted);font-size:12px;margin:0}
+.saas-bottom{margin-top:17px;padding:14px;border:1px dashed #79515d;border-radius:11px;background:#171421;color:#c9ced8;font-size:11px}
+@media(max-width:900px){.saas-top{grid-template-columns:1fr}.saas-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.saas-grid{grid-template-columns:1fr}}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Selene Prop Intelligence","url":"https://www.seleneetherealbutterfly.space/","description":"Independent prop firm offer tracking, free trial comparisons, trading competition monitoring and risk tools."}</script>
 </head>
@@ -71,7 +88,7 @@
 <div class="topline">Independent research · No paid rankings · Never pay before checking the rules</div>
 <header class="wrap nav">
 <a class="brand" href="#"><span class="sigil">S</span><span>SELENE <span style="color:var(--gold)">PROP INTELLIGENCE</span><small>FREE TRIALS · COMPETITIONS · FUNDING OFFERS</small></span></a>
-<nav class="navlinks"><a href="#models">Trading models</a><a href="#offers">Offers</a><a href="#compare">Compare</a><a href="#calculator">Risk calculator</a><a href="#partners">Partners</a><a href="#monitor">Automation</a><a class="btn secondary" href="#offers">Explore offers</a></nav>
+<nav class="navlinks"><a href="#models">Trading models</a><a href="#saas">Prop-firm SaaS</a><a href="#offers">Offers</a><a href="#compare">Compare</a><a href="#calculator">Risk calculator</a><a href="#partners">Partners</a><a href="#monitor">Automation</a><a class="btn secondary" href="#offers">Explore offers</a></nav>
 </header>
 <main>
 <div class="wrap hero">
@@ -87,6 +104,29 @@
 </div>
 <div class="model-note"><strong style="color:var(--gold)">Important operating status:</strong> Selene Prop Intelligence is currently an independent research and referral directory. These are three customer pathways, not a claim that Selene already operates a licensed brokerage, holds client funds, issues live capital, processes challenge payments or provisions MT5 accounts. Any Selene-branded challenge or account service will go live only after the appropriate provider integrations, payment arrangements, legal review and risk controls are in place.</div>
 </section>
+
+<section class="wrap" id="saas">
+<div class="sectionhead"><div><div class="eyebrow">Selene business platform · B2B</div><h2>Software and automation for prop firms</h2><p>A separate business line: Selene packages research, trader operations and workflow software for prop-firm operators. This is not another trader challenge. It is the technology and services we aim to sell to the firms themselves.</p></div></div>
+<div class="saas-shell">
+ <div class="saas-top">
+  <div><div class="eyebrow">White-label operations suite</div><h3>Run a sharper prop-firm operation.</h3><p>Modular software concepts for firms that want a branded trader portal, clearer risk visibility, faster support workflows and better partner reporting. Modules can be scoped individually or combined into a tailored business package.</p><a class="btn gold" href="#partners">Discuss a prop-firm partnership ↗</a> <a class="btn secondary" href="#monitor">See research automation</a></div>
+  <div class="saas-stamp"><span class="pill amber">Product status · build / pilot offering</span><b>Prop Firm SaaS Suite</b><p>Designed for prop-firm operators, broker partners and trading-education businesses. Integration and delivery depend on each client's platform, API access, compliance review and agreed scope.</p></div>
+ </div>
+ <div class="saas-grid">
+  <article class="saas-module"><span>01</span><h4>White-label trader portal</h4><p>Branded customer dashboard concept for account status, challenge stages, rule summaries, support requests and announcements.</p></article>
+  <article class="saas-module"><span>02</span><h4>Challenge & account workflow</h4><p>Application, evaluation-stage tracking, rule acknowledgement, review queues and account lifecycle administration.</p></article>
+  <article class="saas-module"><span>03</span><h4>Risk & drawdown engine</h4><p>Configurable daily and maximum drawdown monitoring, equity/balance references, breach alerts and audit-friendly event logs.</p></article>
+  <article class="saas-module"><span>04</span><h4>MT5 / trading-platform connectors</h4><p>Integration planning for supported broker or prop dashboards, subject to official API access, vendor approval and platform permissions.</p></article>
+  <article class="saas-module"><span>05</span><h4>Payout & compliance workflow</h4><p>Document collection, KYC status hand-off, payout request queues and approval records. Funds remain with the authorised provider.</p></article>
+  <article class="saas-module"><span>06</span><h4>Affiliate & partner CRM</h4><p>Partner onboarding, referral attribution, campaign links, commission statements and partner-performance reporting.</p></article>
+  <article class="saas-module"><span>07</span><h4>Offer intelligence & competitor watch</h4><p>Monitor public challenge terms, pricing, competitions, free trials and competitor changes with evidence links and review status.</p></article>
+  <article class="saas-module"><span>08</span><h4>Support & retention automation</h4><p>Ticket triage, FAQ workflows, onboarding reminders, status notifications and customer feedback collection.</p></article>
+  <article class="saas-module"><span>09</span><h4>Business analytics dashboard</h4><p>Configurable views for funnel conversion, active accounts, support load, partner performance and operational exceptions.</p></article>
+ </div>
+ <div class="saas-bottom"><strong style="color:var(--gold)">Honest delivery status:</strong> This page presents the SaaS product catalogue and proposed commercial offer. It is not a claim that all nine modules are already built, connected to MT5, security-tested or production-ready. Each module requires a scoped build, client-authorised credentials, vendor/API approval, privacy and security controls, testing and a signed service agreement before it is sold as a functioning system. Selene does not hold trader deposits, issue prop-firm capital, guarantee payouts or act as a broker.</div>
+</div>
+</section>
+
 <div class="wrap stats">
 <div class="stat"><strong>3 routes</strong><span>Trials, challenges and competitions separated</span></div>
 <div class="stat"><strong>$0 entry</strong><span>Free routes highlighted first</span></div>
