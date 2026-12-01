@@ -159,6 +159,23 @@
  </div>
 </section>
 
+<section class="wrap" id="founders-list" style="padding:36px 0">
+ <div class="sectionhead"><div><div class="eyebrow">✦ Founding trader circle</div><h2>Get first access. Unlock the launch bonus.</h2><p>Join the free email list for programme launch alerts, confirmed cash-prize competition opportunities and early-member offers. Existing members can register here too.</p></div></div>
+ <div class="saas-shell" style="padding:22px;border:1px solid #765044;border-radius:16px;background:linear-gradient(140deg,#211927,#101827)">
+  <div class="eyebrow">Founding member offer · proposed</div><h3 style="font:26px Georgia,serif;color:var(--gold);margin:8px 0">Priority access + launch account credit</h3>
+  <p style="color:var(--muted)">Early subscribers will receive priority launch notices and eligibility for a one-time bonus challenge credit or account upgrade, subject to published launch terms, availability and provider approval. Not cash, not withdrawable, and not a guarantee of a live-funded account or prize.</p>
+  <p style="color:#f0c6cd;font-size:12px"><strong>No payments accepted yet.</strong> No checkout, challenge purchases, deposits or payout requests are enabled. Joining is free and does not activate an account.</p>
+  <form id="founders-waitlist" class="calc-fields" style="max-width:650px">
+   <label>Email address *<input class="field" type="email" name="email" required maxlength="254" placeholder="you@example.com" autocomplete="email"></label>
+   <label>First name (optional)<input class="field" name="first_name" maxlength="80" placeholder="First name"></label>
+   <label>I'm interested in<select class="field" name="interest"><option value="prop_programmes">Selene Prop programmes</option><option value="saas">Selene Engine software for prop firms</option><option value="both">Both</option></select></label>
+   <label style="position:absolute;left:-10000px" aria-hidden="true">Website<input name="website_url" tabindex="-1" autocomplete="off"></label>
+   <label style="display:flex;align-items:flex-start;gap:9px;font-size:12px;color:var(--muted)"><input type="checkbox" name="consent_marketing" required style="margin-top:4px"><span>I agree to receive Selene launch news, early-access offers and product updates by email. I can unsubscribe at any time. Joining is free and is not a purchase.</span></label>
+   <button class="btn gold" type="submit">Join the free early-access list</button><p id="founders-waitlist-status" role="status" aria-live="polite" style="font-size:12px;color:var(--muted)"></p>
+  </form>
+ </div>
+</section>
+
 <section class="wrap" id="trader-wall">
  <div class="sectionhead"><div><div class="eyebrow">The Selene trader wall</div><h2>Real traders. Opt-in profiles. Transparent progress.</h2><p>Members may upload a profile photo and choose to make their profile public. The wall will show only information they approve and trading statistics that are actually synced from a connected platform.</p></div></div>
  <div class="partner-banner"><div class="eyebrow">Public profile rules</div><h3>Show your face if you choose. Keep your documents private.</h3><p>Public profiles are optional and require separate consent. A profile photo is community presentation, not identity verification or proof of trading results. We will never publish passports, PAN/Aadhaar, addresses, passwords or private account credentials.</p></div>
@@ -180,7 +197,7 @@
 <section class="wrap" id="selene-rules">
  <div class="sectionhead"><div><div class="eyebrow">Selene rulebook · transparent programme terms</div><h2>Account rules, pricing & launch offers</h2><p>Each programme has a fixed rule set. The platform measures every threshold from MT5 account data and applies the published consequence automatically. No unpublished consistency test, discretionary profit removal or ad-hoc payout denial.</p></div></div>
  <div class="selene-rules">
-  <div class="promo"><div class="eyebrow">Founder's launch promotion</div><strong>10% OFF</strong><p>Code <b>SELENE10</b> for the first 50 eligible challenge purchases, one use per customer. Cannot be combined with affiliate discounts, resets or other offers. Available only when checkout is activated.</p></div>
+  <div class="promo"><div class="eyebrow">Founder's launch promotion</div><strong>10% OFF</strong><p>Code <b>SELENE10</b> is reserved for the first 50 eligible launch purchases. Founding-list members will also be eligible for priority access and a proposed one-time challenge credit or account upgrade, subject to published terms and provider approval. No cash or withdrawal value. Checkout is not open and no payments are accepted yet.</p></div>
   <h3>Account sizes & proposed prices (USD)</h3>
   <div class="price-wrap"><table class="price-table"><thead><tr><th>Product</th><th>$5,000</th><th>$10,000</th><th>$25,000</th><th>$50,000</th><th>$100,000</th></tr></thead><tbody>
    <tr><td>Two-Step Challenge</td><td>$39</td><td>$69</td><td>$149</td><td>$269</td><td>$499</td></tr>
@@ -525,5 +542,11 @@ supabase.auth.onAuthStateChange((_event,session)=>{void setSession(session);});
 loadTraderWall();
 </script>
 
+<script>
+(function(){const form=document.getElementById("founders-waitlist");if(!form)return;const status=document.getElementById("founders-waitlist-status");
+form.addEventListener("submit",async e=>{e.preventDefault();if(!form.reportValidity())return;const data=Object.fromEntries(new FormData(form).entries());data.consent_marketing=form.elements.consent_marketing.checked;data.source="selene_prop_website";const btn=form.querySelector('button[type="submit"]');btn.disabled=true;btn.textContent="Joining…";
+try{const res=await fetch("https://twvizbytajcehvfeephj.supabase.co/functions/v1/launch-waitlist",{method:"POST",headers:{"Content-Type":"application/json","apikey":"sb_publishable_C9a6_KaYJqTCgvnQ13ys2w_WqDCsMr4"},body:JSON.stringify(data)});const result=await res.json().catch(()=>({}));if(!res.ok)throw new Error(result.error||"Unable to join the list.");status.textContent=result.message||"You're on the list.";form.reset();}catch(err){status.textContent=err.message||"Please try again later.";status.style.color="#f18b9a";}finally{btn.disabled=false;btn.textContent="Join the free early-access list";}});
+})();
+</script>
 </body>
 </html>
