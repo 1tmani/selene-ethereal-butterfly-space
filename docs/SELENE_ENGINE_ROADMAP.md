@@ -52,3 +52,11 @@
 ## Explicit non-claims
 
 The current telemetry bridge is not an MT5 account-provisioning integration and cannot disable trading by itself. The risk module calculates decisions but does not execute broker-side actions. The SaaS enquiry page is not a paid checkout. No real payment collection, live capital allocation or automated cash payout is currently enabled.
+
+## Payment adapter safety model
+
+- Provider-specific webhook handlers must verify cryptographic signatures before calling the payment state machine.
+- Payment state transitions are idempotent by provider event ID.
+- Browser redirects and client-side success messages never mark an order paid.
+- A successful payment event must be reconciled against provider reference, amount, currency and expected order before account provisioning.
+- Refund, dispute and chargeback events remain explicit ledger events; a no-voluntary-refund policy does not suppress mandatory refunds or chargebacks.
