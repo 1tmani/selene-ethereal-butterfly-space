@@ -47,9 +47,9 @@ Both are explicitly labelled illustrative public research, not commissioned work
 - Vercel runtime-error check returned no runtime errors in the last seven days.
 
 ### 6. Prospect acquisition upgraded
-- Ecommerce CRM now contains 16 distinct prospects: 1 contacted, 3 drafted, 12 researched.
+- Ecommerce CRM now contains 16 distinct prospects: 1 contacted, 4 drafted, 11 researched.
 - One email to The Whole Truth Foods was sent. No other outreach was sent.
-- Blue Tokai was added as a researched lead with an official collaboration/brand-partnership form route and a public sample audit.
+- Blue Tokai was added as a researched lead with an official collaboration/brand-partnership form route and a public sample audit. A tailored form message is now drafted in the CRM; it has not been submitted.
 - Existing daily GitHub Actions customer-research workflow was extended to search five named D2C accounts (Wakefit, The Sleep Company, The Souled Store, Snitch and Atomberg), preserve real company names and official domains, and deduplicate by company/category. It stores research only, with no contact guessing and no outreach. It requires the existing Firecrawl and Supabase repository secrets; if they are missing, the script exits without inserting records.
 - The workflow still runs on its existing daily schedule (02:30 UTC / 08:00 India time). Its next run has not yet been verified after this code change.
 
