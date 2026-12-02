@@ -13,6 +13,14 @@ const searches = [
   { query: '"prop firm" MT5 software risk management payout automation white label', category: "prop_software_buyer" },
   { query: '"prop trading firm" trader competition challenge hiring 2026', category: "prop_firm" },
   { query: 'forex broker MT5 manager API prop firm CRM operations', category: "broker" },
+
+  // Known Indian D2C accounts with recent public growth signals. Search evidence is
+  // stored for review; the workflow never sends outreach or claims conversion issues.
+  { query: '"Wakefit" FY26 revenue growth 2026 India annual report', category: "ecommerce_brand", company_name: "Wakefit", website: "https://www.wakefit.co/", fit_score: 68 },
+  { query: '"The Sleep Company" FY25 revenue growth 2026 India', category: "ecommerce_brand", company_name: "The Sleep Company", website: "https://thesleepcompany.in/", fit_score: 68 },
+  { query: '"The Souled Store" FY25 revenue growth 2026 India', category: "ecommerce_brand", company_name: "The Souled Store", website: "https://www.thesouledstore.com/", fit_score: 66 },
+  { query: '"Snitch" FY25 revenue growth 2026 India', category: "ecommerce_brand", company_name: "Snitch", website: "https://www.snitch.com/", fit_score: 65 },
+  { query: '"Atomberg" FY25 revenue growth 2026 India expansion', category: "ecommerce_brand", company_name: "Atomberg", website: "https://atomberg.com/", fit_score: 64 },
 ];
 
 async function search(query) {
@@ -30,10 +38,69 @@ function clean(value, max = 2000) {
   return String(value ?? "").replace(/\s+/g, " ").trim().slice(0, max);
 }
 
+async function alreadyExists(companyName, category) {
+  const url = new URL(`${SUPABASE}/rest/v1/selene_prospect_pipeline`);
+  url.searchParams.set("company_name", `eq.${companyName}`);
+  url.searchParams.set("category", `eq.${category}`);
+  url.searchParams.set("select", "id");
+  url.searchParams.set("limit", "1");
+  const response = await fetch(url, {
+    headers: { apikey: SERVICE_KEY, Authorization: `Bearer ${SERVICE_KEY}` },
+  });
+  if (!response.ok) throw new Error(`Supabase dedupe check failed: ${response.status} ${await response.text()}`);
+  const rows = await response.json();
+  return Array.isArray(rows) && rows.length > 0;
+}
+
 const seen = new Set();
 let saved = 0;
 for (const item of searches) {
   const results = await search(item.query);
+
+  // For named ecommerce accounts, keep the real company name and official domain.
+  // Only save a source when the result text actually mentions the named brand.
+  if (item.company_name) {
+    const brand = item.company_name.toLowerCase();
+    const result = results.find((r) => {
+      const text = `${r.title || ""} ${r.description || r.snippet || ""}`.toLowerCase();
+      return text.includes(brand) && r.url && (r.description || r.snippet);
+    });
+    if (!result || seen.has(result.url)) continue;
+    if (await alreadyExists(item.company_name, item.category)) continue;
+
+    const sourceUrl = clean(result.url, 1000);
+    const title = clean(result.title, 240);
+    const description = clean(result.description || result.snippet, 1200);
+    if (!sourceUrl || !title || !description) continue;
+    seen.add(sourceUrl);
+
+    const payload = {
+      company_name: item.company_name,
+      category: item.category,
+      website: item.website,
+      source_url: sourceUrl,
+      public_signal: `${title}: ${description}`,
+      public_contact_route: null,
+      fit_score: item.fit_score || 55,
+      outreach_draft: null,
+      status: "researched",
+      notes: "Automated named-account discovery. Verify the source date, exact company signal and official business contact route before outreach. No message sent; no conversion problem is asserted.",
+    };
+    const response = await fetch(`${SUPABASE}/rest/v1/selene_prospect_pipeline?on_conflict=source_url`, {
+      method: "POST",
+      headers: {
+        apikey: SERVICE_KEY,
+        Authorization: `Bearer ${SERVICE_KEY}`,
+        "Content-Type": "application/json",
+        Prefer: "resolution=ignore-duplicates,return=minimal",
+      },
+      body: JSON.stringify(payload),
+    });
+    if (!response.ok) throw new Error(`Supabase insert failed: ${response.status} ${await response.text()}`);
+    saved++;
+    continue;
+  }
+
   for (const result of results) {
     const url = clean(result.url, 1000);
     const title = clean(result.title, 240);
