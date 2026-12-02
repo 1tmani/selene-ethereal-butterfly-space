@@ -59,7 +59,7 @@ If the intended target is **US$1,000,000 in annual recurring revenue**:
 - 34 clients × $2,500/month × 12 = $1,020,000 ARR.
 - 20 clients × $4,167/month × 12 ≈ $1,000,080 ARR.
 - 168 SaaS customers × $499/month × 12 = $1,005,984 ARR.
-- 842 SaaS customers × $99/month × 12 = $1,000,? (recalculate exact before use in external material).
+- 842 SaaS customers × $99/month × 12 = $1,000,296 ARR.
 
 If the intended target is **₹1,000,000 cumulative revenue**, the path is radically different: 100 sales × ₹10,000, 20 × ₹50,000, or 10 × ₹100,000 gross revenue before costs/tax.
 
