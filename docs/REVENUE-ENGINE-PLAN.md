@@ -12,13 +12,13 @@ Do not launch a pile of unrelated websites. Build one customer-acquisition and d
 
 **Offer:** evidence-based storefront conversion audit. Review public product discovery, PDP, cart, checkout, trust, mobile usability, shipping/returns clarity and speed signals. Deliver a prioritised evidence pack: observed issue, screenshot/URL, why it matters, severity, recommended fix, implementation effort, and test design. Never claim access to analytics, heatmaps, ad accounts or conversion data unless the client supplies it.
 
-**Paid ladder (hypotheses to test, not published prices):**
-1. Mini audit: fixed scope, low-friction paid pilot.
-2. Full audit + 30-day implementation roadmap.
-3. Monthly conversion observation, experiment design and implementation coordination.
-4. White-label delivery for ecommerce agencies.
+**Initial pilot pricing displayed on the Business Studio page (test prices, not validated market-clearing prices):**
+1. Storefront Mini Audit: ₹4,900.
+2. Full Journey Audit: ₹14,900.
+3. Workflow / Tech Discovery: from ₹7,500.
+4. Monthly conversion support or white-label delivery is not yet a standing priced offer; consider only after repeatable paid delivery.
 
-Start with one niche (e.g. Shopify D2C brands) and one repeatable deliverable. Charge before work begins; do not promise a conversion uplift.
+The Business Studio enquiry form does not collect payment. Confirm scope and any applicable taxes in a written proposal, then invoice. Do not promise a conversion uplift.
 
 **Acquisition:** founder-led LinkedIn connection and useful public teardowns, warm referrals, ecommerce agency partnerships, opt-in newsletter, and a small number of highly researched direct approaches using official business contact routes. No mass blasts.
 
@@ -110,7 +110,7 @@ A new public Edge Function, `business-lead-intake`, stores enquiries in `selene_
 ## Current verified funnel status
 - Business Studio landing page is live and its public enquiry endpoint responds to validation checks.
 - One ecommerce outreach email to The Whole Truth Foods was sent on 3 December 2026.
-- Blue Tokai was added as a researched prospect; no outreach sent.
+- Blue Tokai was added as a researched prospect and a contact-form message is drafted; it has not been submitted.
 - No confirmed paid customers or recognised revenue are recorded yet.
 - The critical remaining proof gap is the first paid pilot delivered to a real customer, followed by a permissioned case study and repeatable referral.
 
@@ -118,7 +118,7 @@ A new public Edge Function, `business-lead-intake`, stores enquiries in `selene_
 
 The existing daily GitHub Actions workflow `selene-customer-research.yml` now includes three broad D2C/ecommerce growth searches in addition to the existing prop-firm/broker searches. It extracts a candidate company name only from recognisable brand-led headlines, stores at most one new candidate per query (up to three per daily run), deduplicates by company/category, and leaves website/contact route blank until a human verifies them. These are low-confidence research candidates, not outreach-ready leads. No emails or forms are sent. The next scheduled run is 08:00 India time; execution after this update remains unverified.
 
-Current CRM snapshot: 21 ecommerce prospects (1 contacted, 3 drafted, 17 researched); one sent outreach email; one contact-form draft activity; zero inbound business enquiries; zero paying customers and zero recorded revenue.
+Current CRM snapshot: 21 ecommerce prospects (1 contacted, 3 drafted, 17 researched); one sent outreach email; three draft activities; zero inbound business enquiries; zero paying customers and zero recorded revenue.
 
 
 ## Additional D2C lead batch — 3 December 2026
