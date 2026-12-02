@@ -59,11 +59,11 @@ async function alreadyExists(companyName, category) {
 
 function extractEcommerceBrand(title) {
   const value = clean(title, 240);
-  const match = value.match(/^(.+?)(?:['’]s)?\\s+(?:revenue|sales|raises|raised|crosses|expands|expanded|opens|opened|launches|launched|acquires|acquired|targets|targeting|reports|reported|grows|grew|growth|plans|planned|adds|added|hits|doubles|doubled|surges|surged|secures|secured|closes|closed|reaches|reached|nears|unveils|unveiled|rolls|rolled|eyes|enters|entered)\\b/i);
+  const match = value.match(/^(.+?)(?:['’]s)?\s+(?:revenue|sales|raises|raised|crosses|expands|expanded|opens|opened|launches|launched|acquires|acquired|targets|targeting|reports|reported|grows|grew|growth|plans|planned|adds|added|hits|doubles|doubled|surges|surged|secures|secured|closes|closed|reaches|reached|nears|unveils|unveiled|rolls|rolled|eyes|enters|entered)\b/i);
   if (!match) return null;
   const name = match[1].replace(/['’]s$/i, "").replace(/[,:;|–—-]+$/, "").trim();
-  if (name.length < 2 || name.length > 80 || name.split(/\\s+/).length > 6) return null;
-  if (/^(india|indian|top|how|why|these|list|best|fastest|new|latest|d2c|consumer|ecommerce|e-commerce)\\b/i.test(name)) return null;
+  if (name.length < 2 || name.length > 80 || name.split(/\s+/).length > 6) return null;
+  if (/^(india|indian|top|how|why|these|list|best|fastest|new|latest|d2c|consumer|ecommerce|e-commerce)\b/i.test(name)) return null;
   return name;
 }
 
