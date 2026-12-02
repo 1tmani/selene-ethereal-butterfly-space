@@ -116,10 +116,10 @@ A new public Edge Function, `business-lead-intake`, stores enquiries in `selene_
 
 ## Prospect discovery automation expansion — 3 December 2026
 
-The existing daily GitHub Actions workflow `selene-customer-research.yml` now includes named-account research for Wakefit, The Sleep Company, The Souled Store, Snitch and Atomberg, in addition to the existing prop-firm/broker searches. Ecommerce records preserve the actual brand name and official domain, deduplicate by company/category, and are saved as research-only with no contact route unless verified. No emails or forms are sent. The next scheduled run is 08:00 India time; execution after this update remains unverified.
+The existing daily GitHub Actions workflow `selene-customer-research.yml` now includes three broad D2C/ecommerce growth searches in addition to the existing prop-firm/broker searches. It extracts a candidate company name only from recognisable brand-led headlines, stores at most one new candidate per query (up to three per daily run), deduplicates by company/category, and leaves website/contact route blank until a human verifies them. These are low-confidence research candidates, not outreach-ready leads. No emails or forms are sent. The next scheduled run is 08:00 India time; execution after this update remains unverified.
 
 Current CRM snapshot: 21 ecommerce prospects (1 contacted, 3 drafted, 17 researched); one sent outreach email; one contact-form draft activity; zero inbound business enquiries; zero paying customers and zero recorded revenue.
 
 
 ## Additional D2C lead batch — 3 December 2026
-Five source-backed research-only accounts were added to the CRM: Wakefit, The Sleep Company, The Souled Store, Snitch and Atomberg. Their public growth signals are documented in the expanded lead pipeline. Official contact routes are blocked or unverified for service outreach; no emails/forms were sent. The daily prospect workflow will deduplicate by company/category and skip these existing accounts.
+Five source-backed research-only accounts were added to the CRM: Wakefit, The Sleep Company, The Souled Store, Snitch and Atomberg. Their public growth signals are documented in the expanded lead pipeline. Official contact routes are blocked or unverified for service outreach; no emails/forms were sent. The daily broad-discovery workflow will skip any of these if rediscovered by company/category.
