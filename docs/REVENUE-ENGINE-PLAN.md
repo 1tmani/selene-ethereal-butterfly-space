@@ -91,3 +91,25 @@ Use measured stage conversion, not vanity metrics:
 - No unsolicited bulk outreach. Use relevant, public business routes and honor opt-outs.
 - Do not launch a new website until a buyer problem and offer are validated.
 - Report revenue as zero until a cleared payment is independently verified.
+
+## Live website and offer funnel update — 3 December 2026
+
+The public site now has a separate Business Studio route at https://www.seleneetherealbutterfly.space/business.html, linked from the Selene Prop homepage and Selene Engine page. The Business Studio has three clearly separated service paths: ecommerce storefront audits, workflow automation discovery, and prop-firm trading-operations technology discovery.
+
+Initial pilot pricing is displayed in INR:
+- Storefront Mini Audit: ₹4,900
+- Full Journey Audit: ₹14,900
+- Workflow / Tech Discovery: from ₹7,500
+
+These are test prices, not validated market-clearing prices. Final scope and any applicable taxes are confirmed in a written proposal. No online payment is collected on the landing page.
+
+Two public-page illustrative samples are linked from the page: The Whole Truth Foods and Blue Tokai. They are not commissioned client projects, testimonials or measured conversion results.
+
+A new public Edge Function, `business-lead-intake`, stores enquiries in `selene_saas_leads` with source `business_studio_page`. It validates required fields and consent, uses a honeypot, restricts browser CORS to the official www domain, and suppresses duplicate enquiries from the same email within ten minutes. It does not email leads or send marketing messages.
+
+## Current verified funnel status
+- Business Studio landing page is live and its public enquiry endpoint responds to validation checks.
+- One ecommerce outreach email to The Whole Truth Foods was sent on 3 December 2026.
+- Blue Tokai was added as a researched prospect; no outreach sent.
+- No confirmed paid customers or recognised revenue are recorded yet.
+- The critical remaining proof gap is the first paid pilot delivered to a real customer, followed by a permissioned case study and repeatable referral.
