@@ -14,14 +14,6 @@ const searches = [
   { query: '"prop trading firm" trader competition challenge hiring 2026', category: "prop_firm" },
   { query: 'forex broker MT5 manager API prop firm CRM operations', category: "broker" },
 
-  // Known Indian D2C accounts with recent public growth signals. Search evidence is
-  // stored for review; the workflow never sends outreach or claims conversion issues.
-  { query: '"Wakefit" FY26 revenue growth 2026 India annual report', category: "ecommerce_brand", company_name: "Wakefit", website: "https://www.wakefit.co/", fit_score: 68 },
-  { query: '"The Sleep Company" FY25 revenue growth 2026 India', category: "ecommerce_brand", company_name: "The Sleep Company", website: "https://thesleepcompany.in/", fit_score: 68 },
-  { query: '"The Souled Store" FY25 revenue growth 2026 India', category: "ecommerce_brand", company_name: "The Souled Store", website: "https://www.thesouledstore.com/", fit_score: 66 },
-  { query: '"Snitch" FY25 revenue growth 2026 India', category: "ecommerce_brand", company_name: "Snitch", website: "https://www.snitch.com/", fit_score: 65 },
-  { query: '"Atomberg" FY25 revenue growth 2026 India expansion', category: "ecommerce_brand", company_name: "Atomberg", website: "https://atomberg.com/", fit_score: 64 },
-
   // Broad discovery catches new brands beyond the named-account watchlist.
   { query: 'India D2C brand revenue growth expansion ecommerce 2026', category: "ecommerce_brand" },
   { query: 'Indian consumer brand FY26 revenue growth online store expansion 2026', category: "ecommerce_brand" },
@@ -32,7 +24,7 @@ async function search(query) {
   const response = await fetch(FIRECRAWL, {
     method: "POST",
     headers: { Authorization: `Bearer ${FIRECRAWL_KEY}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ query, limit: 8, tbs: "qdr:y" }),
+    body: JSON.stringify({ query, limit: 6, tbs: "qdr:y" }),
   });
   if (!response.ok) throw new Error(`Firecrawl search failed: ${response.status} ${await response.text()}`);
   const json = await response.json();
@@ -151,7 +143,7 @@ for (const item of searches) {
       if (!response.ok) throw new Error(`Supabase insert failed: ${response.status} ${await response.text()}`);
       saved++;
       addedForQuery++;
-      if (addedForQuery >= 2) break;
+      if (addedForQuery >= 1) break;
     }
     continue;
   }
