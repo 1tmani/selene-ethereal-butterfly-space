@@ -100,3 +100,10 @@ Conscious Chemist was moved back to research-only after checking its official pa
 
 ### Additional lead batch
 Five more companies were added to the ecommerce CRM as research-only: Wakefit, The Sleep Company, The Souled Store, Snitch and Atomberg. Their growth signals are sourced, but most official contact routes are customer support, bulk-order or unverified; no outreach was sent through those routes. The expanded lead pack is documented in DEC-2026-ECOMMERCE-LEAD-PIPELINE-02.md.
+
+
+### Delivery readiness additions
+- Created a repeatable Workflow Automation Blueprint project and delivery template.
+- Created a fixed-scope Storefront Mini Audit proposal template and delivery template.
+- Three outreach activities are now logged as drafts in the CRM (MasterChow, Longway and Blue Tokai); only The Whole Truth email has been sent.
+- CRM remains 21 ecommerce prospects: 1 contacted, 3 drafted, 17 researched. There are zero inbound enquiries, zero paid customers and zero recorded revenue.
