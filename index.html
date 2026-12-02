@@ -235,6 +235,22 @@ hr{border-color:#70cfff33}
  @keyframes glacierPulse{from{transform:scale(.97);filter:hue-rotate(-8deg)}to{transform:scale(1.04);filter:hue-rotate(9deg)}}
  @keyframes glacierText{from{text-shadow:0 0 4px #62d5ff33}to{text-shadow:0 0 13px #62d5ff88}}
 }
+
+.intake-shell{margin:24px 0 4px;padding:clamp(18px,3vw,30px);border:1px solid #7bdfff55;border-radius:22px;background:linear-gradient(145deg,#b4eaff17,#4f8fff12 52%,#a98aff12),#09182de8;box-shadow:0 20px 60px #020817aa,inset 0 1px #e4faff22;backdrop-filter:blur(22px)}
+.intake-shell h3{font-family:"Space Grotesk",system-ui;font-size:clamp(22px,3vw,32px);margin:8px 0;color:#effcff;text-shadow:0 0 18px #57cfff55}
+.intake-shell>p{color:#b7d1e9;max-width:780px}
+.intake-form{display:grid;gap:14px;margin-top:18px}
+.intake-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.intake-form label{display:grid;gap:7px;color:#d9efff;font-size:12px;font-weight:700}
+.intake-form .intake-wide{grid-column:1/-1}
+.intake-form .field{width:100%;min-width:0}
+.intake-form textarea{resize:vertical;min-height:88px}
+.intake-consent{display:flex!important;grid-template-columns:auto 1fr;align-items:flex-start;gap:9px!important;max-width:820px;font-weight:500!important;color:#b8cde2!important}
+.intake-consent input{margin-top:3px;accent-color:#6bdcff}
+.intake-honey{position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.intake-status{font-size:12px;color:#9fc3df;margin:0}
+.partner-intake{margin-top:24px}
+@media(max-width:680px){.intake-grid{grid-template-columns:1fr}.intake-form .intake-wide{grid-column:auto}.intake-shell{padding:17px;border-radius:17px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Selene Prop Intelligence","url":"https://www.seleneetherealbutterfly.space/","description":"Independent prop firm offer tracking, free trial comparisons, trading competition monitoring and risk tools."}</script>
 </head>
@@ -412,6 +428,26 @@ hr{border-color:#70cfff33}
 
  <div class="saas-bottom"><strong style="color:var(--gold)">Honest delivery status:</strong> This page presents the SaaS product catalogue and proposed commercial offer. It is not a claim that all nine modules are already built, connected to MT5, security-tested or production-ready. Each module requires a scoped build, client-authorised credentials, vendor/API approval, privacy and security controls, testing and a signed service agreement before it is sold as a functioning system. Selene does not hold trader deposits, issue prop-firm capital, guarantee payouts or act as a broker.</div>
 </div>
+
+<div class="intake-shell" id="saas-inquiry">
+ <div class="eyebrow">B2B · DESIGN-PARTNER INTAKE</div>
+ <h3>Build the right operations stack for your firm.</h3>
+ <p>Tell us where your operation needs help. This is a discovery request for a scoped design-partner conversation, not a claim that every module is already live.</p>
+ <form id="saas-partner-form" class="intake-form">
+  <div class="intake-grid">
+   <label>Company name *<input class="field" name="company_name" required minlength="2" maxlength="120" placeholder="Your firm"></label>
+   <label>Your name *<input class="field" name="contact_name" required minlength="2" maxlength="100" placeholder="Full name"></label>
+   <label>Business email *<input class="field" name="work_email" type="email" required maxlength="254" placeholder="you@company.com"></label>
+   <label>Company website<input class="field" name="website" type="url" maxlength="250" placeholder="https://"></label>
+   <label>Team / account size<input class="field" name="team_size" maxlength="40" placeholder="e.g. 5-person team / 1,000 traders"></label>
+   <label class="intake-wide">What would you like to improve? *<textarea class="field" name="message" required maxlength="2000" rows="4" placeholder="Trader portal, risk visibility, MT5 integration, affiliate reporting, support workflows…"></textarea></label>
+  </div>
+  <label class="intake-consent"><input type="checkbox" name="consent" required><span>I agree that Selene may contact me about this business enquiry. This is not a general marketing subscription.</span></label>
+  <label class="intake-honey" aria-hidden="true">Fax<input name="company_fax" tabindex="-1" autocomplete="off"></label>
+  <button class="btn gold" type="submit">Request a design-partner conversation</button>
+  <p id="saas-partner-status" class="intake-status" role="status" aria-live="polite">No payment is collected through this form.</p>
+ </form>
+</div>
 </section>
 
 
@@ -505,6 +541,28 @@ hr{border-color:#70cfff33}
 </div>
  <article class="partner-card"><div class="partner-card-head"><h3>FundedNext</h3><span class="partner-rate">10–15% CFD*</span></div><span class="partner-status">Application available</span><p>Official partner page lists 10% on first CFD purchases at the entry tier, with higher tiers and recurring Futures commissions. Personal link not issued to Selene.</p><div class="partner-links"><a class="primary" href="https://fundednext.com/api-docs/partners" target="_blank" rel="noopener">Official partner programme ↗</a><a href="https://fundednext.com/" target="_blank" rel="noopener">Firm site ↗</a></div></article>
 <div class="partner-disclosure">Affiliate disclosure: the FundedSquad button marked “Join via Selene link” is the personal referral URL supplied for this site. Other programme links lead to official application or information pages, not Selene tracking links. Commission rates, eligibility and payouts depend on each firm's current terms and approval. Selene may earn commissions from qualifying purchases through its personal referral link. *Published headline rates are not guaranteed earnings; tier conditions, qualifying sales and firm approval apply.</div>
+
+<div class="intake-shell partner-intake" id="creator-partner">
+ <div class="eyebrow">CREATOR · EDUCATOR · COMMUNITY PARTNERS</div>
+ <h3>Grow the Selene partner network.</h3>
+ <p>Trading educators, creators and communities can apply to discuss transparent, approved referral partnerships. Applying does not guarantee approval or a referral link.</p>
+ <form id="selene-creator-form" class="intake-form">
+  <div class="intake-grid">
+   <label>Brand / channel / community *<input class="field" name="company_name" required minlength="2" maxlength="120" placeholder="Your channel or brand"></label>
+   <label>Your name *<input class="field" name="contact_name" required minlength="2" maxlength="100" placeholder="Full name"></label>
+   <label>Business email *<input class="field" name="contact_email" type="email" required maxlength="254" placeholder="you@example.com"></label>
+   <label>Website / channel link<input class="field" name="website" type="url" maxlength="250" placeholder="https://"></label>
+   <label>Partner type *<select class="field" name="partner_type" required><option value="">Select type</option><option value="creator">Trading creator</option><option value="educator">Trading educator</option><option value="community">Trading community</option><option value="affiliate">Affiliate publisher</option><option value="other">Other</option></select></label>
+   <label>Audience size<input class="field" name="audience_size" maxlength="80" placeholder="Approximate followers / members"></label>
+   <label>Primary channels<input class="field" name="channels" maxlength="180" placeholder="YouTube, X, Telegram, website…"></label>
+   <label class="intake-wide">Tell us about your audience and partnership idea<textarea class="field" name="message" maxlength="1800" rows="3" placeholder="Audience location, content focus, partnership proposal…"></textarea></label>
+  </div>
+  <label class="intake-consent"><input type="checkbox" name="consent" required><span>I agree that Selene may contact me about this partnership enquiry.</span></label>
+  <label class="intake-honey" aria-hidden="true">Fax<input name="company_fax" tabindex="-1" autocomplete="off"></label>
+  <button class="btn gold" type="submit">Apply to become a partner</button>
+  <p id="selene-creator-status" class="intake-status" role="status" aria-live="polite">Partner approval and personal tracking links are confirmed individually.</p>
+ </form>
+</div>
 </section>
 
 <section class="wrap" id="monitor">
@@ -702,6 +760,32 @@ try{const res=await fetch("https://twvizbytajcehvfeephj.supabase.co/functions/v1
  refresh.addEventListener("click",()=>location.reload());
  check();setInterval(check,180000);
  document.addEventListener("visibilitychange",()=>{if(!document.hidden)check();});
+})();
+</script>
+
+<script>
+(function(){
+ const key="sb_publishable_C9a6_KaYJqTCgvnQ13ys2w_WqDCsMr4";
+ function connectForm(id,url,statusId,buttonText){
+  const form=document.getElementById(id),status=document.getElementById(statusId);if(!form||!status)return;
+  form.addEventListener("submit",async e=>{
+   e.preventDefault();if(!form.reportValidity())return;
+   const data=Object.fromEntries(new FormData(form).entries());
+   data.consent=form.elements.consent.checked;
+   const btn=form.querySelector('button[type="submit"]');btn.disabled=true;btn.textContent="Submitting securely…";
+   status.textContent="Sending your request…";
+   try{
+    const response=await fetch(url,{method:"POST",headers:{"Content-Type":"application/json","apikey":key},body:JSON.stringify(data)});
+    const result=await response.json().catch(()=>({}));
+    if(!response.ok)throw new Error(result.error||"Unable to submit your request. Please try again.");
+    status.textContent=result.message||"Your request has been received.";
+    form.reset();
+   }catch(error){status.textContent=error.message||"Submission failed. Please try again.";status.style.color="#ff9aaa";}
+   finally{btn.disabled=false;btn.textContent=buttonText;}
+  });
+ }
+ connectForm("saas-partner-form","https://twvizbytajcehvfeephj.supabase.co/functions/v1/saas-lead-intake","saas-partner-status","Request a design-partner conversation");
+ connectForm("selene-creator-form","https://twvizbytajcehvfeephj.supabase.co/functions/v1/partner-lead-intake","selene-creator-status","Apply to become a partner");
 })();
 </script>
 </body>
