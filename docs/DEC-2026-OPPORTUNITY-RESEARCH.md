@@ -101,3 +101,15 @@ These are not all direct buyers. Some are incumbents or channel partners. Pitch 
 4. Do not send outreach to customer-support or grievance addresses.
 5. Keep the prop-tech project focused on integration/observability discovery, not a full competing prop CRM.
 6. Keep all affiliate statuses separate: application, approval, issued link, tracked sale, commission payable, and paid commission.
+
+## Blue Tokai Coffee Roasters — PRIORITY A / public partnership routing route
+- **Website:** https://bluetokaicoffee.com/
+- **Recent signal:** Financial Express reported on 2 December 2026 that operating revenue increased 59.4% to ₹518 crore in FY26, while net loss widened 53.7% to ₹83 crore. The same report said the business operated around 280 cafes, with roughly 130–140 opened in the preceding 18 months. These are reported company figures, not evidence of a conversion problem.
+- **Public journey inspected:** homepage, Diwali Blend product page and subscription collection.
+- **Observable details:** product offers 250g/500g/1000g pack sizes, multiple grind methods, grind guide, pincode delivery check, prepaid free-shipping threshold and sensory profile indicators. Subscription page promotes customisation of quantity, pack size, coffees and grind size.
+- **Audit hypotheses:** first-time product/format matching, pack-size value clarity, delivery threshold visibility, subscription frequency/pause/skip clarity, and café-to-online handoff. These are questions for validation, not claimed defects.
+- **Official route:** https://bluetokaicoffee.com/pages/contact includes Collaborations / Brand Partnerships, General Inquiry and B2B / Wholesale categories. Use the form only to request routing to ecommerce/growth; it is not confirmed as a CRO procurement inbox. The public general email getcoffee@bluetokaicoffee.com is also listed, but its suitability for service proposals is unconfirmed.
+- **Fit:** 8.6/10 for an outside-in omnichannel purchase journey audit; high-value account but likely a more demanding procurement path.
+- **Sample audit:** https://github.com/1tmani/selene-ethereal-butterfly-space/blob/main/projects/storefront-revenue-intelligence/samples/blue-tokai-public-storefront-sample.md
+- **Sources:** https://www.financialexpress.com/business/industry-our-cafes-generate-up-to-rs-3-6-crore-annually-blue-tokai-co-founder-4400213/ ; https://entrackr.com/fintrackr/blue-tokai-crosses-rs-500-cr-revenue-in-fy26-losses-up-54-12798434 ; official pages above.
+- **Status:** researched and entered in CRM; no outreach sent.
