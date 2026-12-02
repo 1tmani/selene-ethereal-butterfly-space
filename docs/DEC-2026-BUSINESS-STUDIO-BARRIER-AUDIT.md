@@ -47,7 +47,7 @@ Both are explicitly labelled illustrative public research, not commissioned work
 - Vercel runtime-error check returned no runtime errors in the last seven days.
 
 ### 6. Prospect acquisition upgraded
-- Ecommerce CRM now contains 16 distinct prospects: 1 contacted, 3 drafted, 12 researched.
+- Ecommerce CRM now contains 21 distinct prospects: 1 contacted, 3 drafted, 17 researched.
 - One email to The Whole Truth Foods was sent. No other outreach was sent.
 - Blue Tokai was added as a researched lead with an official collaboration/brand-partnership form route and a public sample audit. A tailored form message is now drafted in the CRM; it has not been submitted.
 - Existing daily GitHub Actions customer-research workflow was extended to search five named D2C accounts (Wakefit, The Sleep Company, The Souled Store, Snitch and Atomberg), preserve real company names and official domains, and deduplicate by company/category. It stores research only, with no contact guessing and no outreach. It requires the existing Firecrawl and Supabase repository secrets; if they are missing, the script exits without inserting records.
@@ -96,3 +96,7 @@ Never count page views, leads, drafts, sent emails or proposed prices as revenue
 
 ### Contact-route quality correction
 Conscious Chemist was moved back to research-only after checking its official page: the published hello@ address is explicitly described as customer support, and the form is for bulk product orders. No service pitch will be sent through either route. This leaves 1 contacted, 3 drafted and 12 researched prospects.
+
+
+### Additional lead batch
+Five more companies were added to the ecommerce CRM as research-only: Wakefit, The Sleep Company, The Souled Store, Snitch and Atomberg. Their growth signals are sourced, but most official contact routes are customer support, bulk-order or unverified; no outreach was sent through those routes. The expanded lead pack is documented in DEC-2026-ECOMMERCE-LEAD-PIPELINE-02.md.
