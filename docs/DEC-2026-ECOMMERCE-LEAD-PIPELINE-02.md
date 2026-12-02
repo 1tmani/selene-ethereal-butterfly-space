@@ -124,3 +124,8 @@
 5. Before any proposal, prepare a 2–3 page sample audit with screenshots and clearly separate observed facts from hypotheses.
 6. Track: researched -> contact route verified -> draft -> sent with approval -> human reply -> qualified -> proposal -> paid -> delivered -> repeat/referral.
 7. No lead, email, draft, website visit, or positive-sounding automated reply counts as revenue.
+
+## Pipeline reconciliation
+- The CRM already contained Sweet Karam Coffee, BabyOrgano and Longway before this pack was added. They remain documented here for completeness but were not duplicated in the CRM.
+- The new CRM batch contains The Whole Truth Foods, Foxtale, Gramiyaa, Basil, NEWME, Mokobara, Libas, Neeman's and Earthful; SleepyCat was inserted separately after resolving a shared-source-URL collision. This brings the CRM ecommerce pipeline to 15 distinct records, including the five earlier records.
+- A sent-activity record is attached to The Whole Truth Foods. All other new records remain research-only. No other emails or forms were sent.
