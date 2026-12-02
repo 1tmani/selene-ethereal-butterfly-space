@@ -129,3 +129,43 @@
 - The CRM already contained Sweet Karam Coffee, BabyOrgano and Longway before this pack was added. They remain documented here for completeness but were not duplicated in the CRM.
 - The new CRM batch contains The Whole Truth Foods, Foxtale, Gramiyaa, Basil, NEWME, Mokobara, Libas, Neeman's and Earthful; SleepyCat was inserted separately after resolving a shared-source-URL collision. This brings the CRM ecommerce pipeline to 15 distinct records, including the five earlier records.
 - A sent-activity record is attached to The Whole Truth Foods. All other new records remain research-only. No other emails or forms were sent.
+
+
+## Additional qualified research leads — batch 03 (3 December 2026)
+
+### 14. Wakefit — PRIORITY A / contact route blocked
+- Website: https://www.wakefit.co/
+- Signal: official Q2/H1 FY27 release dated 12 November 2026 reports Q2 revenue growth of 19.9% YoY, H1 growth of 18.4%, and 205 company-owned stores as of 30 September 2026, including 41 opened in Q2.
+- Source: https://nsearchives.nseindia.in/corporate/WAKEFIT2025_12112026220346_SE_Press.pdf
+- Contact check: https://www.wakefit.co/contact-us lists support@wakefit.co for customer support and partner@wakefit.co for business orders/bulk sales. Neither is verified for ecommerce-services procurement. Hold outreach.
+- Audit hypothesis: mattress/furniture comparison, room/use-case selection, trial/returns, delivery/installation and store handoff.
+
+### 15. The Sleep Company — PRIORITY B / contact route blocked
+- Website: https://thesleepcompany.in/
+- Signal: Entrackr reported FY25 revenue of ₹499 crore, up 60% YoY, from provisional RoC-sourced financial statements. Historical FY25 signal, not a current FY26 result.
+- Source: https://entrackr.com/fintrackr/the-sleep-companys-revenue-spikes-60-to-rs-499-cr-in-fy25-10516467
+- Contact check: https://thesleepcompany.in/pages/bulk-orders is for product bulk orders; care@thesleepcompany.in is customer support. Hold outreach.
+- Audit hypothesis: mattress/comfort comparison, 100-night trial explanation, delivery/installation, return conditions and store-demo handoff.
+
+### 16. The Souled Store — PRIORITY B / contact route unverified
+- Website: https://www.thesouledstore.com/
+- Signal: Entrackr reported FY25 operating revenue of ₹492 crore, up 37% YoY, from RoC-sourced annual financial statements.
+- Source: https://entrackr.com/fintrackr/the-souled-store-nears-rs-500-cr-revenue-in-fy25-profits-decline-38-10954507
+- Contact check: https://www.thesouledstore.com/contact-us is an official general contact page; no ecommerce-growth/vendor procurement route verified.
+- Audit hypothesis: size/fit confidence, category discovery, limited drops, product recommendations, mobile cart and exchange clarity.
+
+### 17. Snitch — PRIORITY A / contact route unverified
+- Website: https://www.snitch.com/
+- Signal: Entrackr reported FY26 operating revenue of ₹835 crore, up 67.7% YoY from ₹498 crore, based on RoC-sourced annual financial statements; the brand also operates offline stores.
+- Source: https://entrackr.com/fintrackr/snitch-revenue-grows-68-to-rs-835-cr-in-fy26-posts-rs-27-loss-12778648
+- Contact check: https://www.snitch.com/pages/contact-us returned no readable contact details in the current page scrape. No direct service-sales route verified.
+- Audit hypothesis: size/fit confidence, rapid product discovery, category filters, stock availability, store inventory and mobile checkout.
+
+### 18. Atomberg — PRIORITY B / contact route blocked
+- Website: https://atomberg.com/
+- Signal: Entrackr reported FY26 revenue growth of 34.8% to ₹1,294 crore, with home appliances as the largest revenue stream and kitchen appliances growing rapidly.
+- Source: https://entrackr.com/all-article/atombergs-revenue-nears-rs-1300-cr-in-fy26-losses-rise-27-12401676
+- Contact check: https://atomberg.com/pages/support lists support@atomberg.com for after-sales support and investors@atomberg.com for investor queries. Neither is appropriate for a service pitch.
+- Audit hypothesis: appliance finder by room/use case, specification comparison, warranty/installation clarity, cross-category discovery and service handoff.
+
+All five were added to the CRM as research-only. No outreach was sent. Customer-support, bulk-order, investor and unverified routes must not be used for unsolicited service pitches.
