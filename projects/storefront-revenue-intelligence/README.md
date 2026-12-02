@@ -15,15 +15,15 @@ A fixed-scope storefront revenue-friction audit using only public pages and any 
 4. Prioritised 10-item action plan with impact hypothesis, effort, dependencies and owner.
 5. Optional 30-day measurement plan. No uplift guarantee and no fabricated analytics.
 
-## Price hypotheses to test
-- Mini audit: ₹10,000–₹20,000 equivalent, fixed scope.
-- Full audit: ₹30,000–₹75,000 equivalent, fixed scope.
-- Monthly optimisation support: ₹40,000–₹1,00,000 equivalent, only after the first paid audit proves delivery and demand.
+## Initial pilot pricing displayed on the Business Studio page
+- Storefront Mini Audit: ₹4,900, one homepage + one product page + one cart/checkout journey, up to 10 evidence-backed observations, top three fixes; target delivery 3 business days after scope confirmation.
+- Full Journey Audit: ₹14,900, up to five key pages/steps, mobile and desktop observations, prioritised backlog and measurement plan; target delivery 5 business days after scope confirmation.
+- Monthly optimisation support: not priced or offered as a standing retainer yet; quote only after the first paid audit proves delivery capacity and buyer demand.
 
-These are test ranges, not published prices or promises. Confirm buyer willingness to pay before finalising.
+These are initial test prices, not validated market-clearing prices or performance promises. Final scope and any applicable taxes are confirmed in a written proposal. The public page does not collect payment.
 
 ## Delivery process
-Intake → permission for any private analytics → public storefront review → findings QA → report → 45-minute walkthrough → optional monthly plan. Collect payment before delivery. Use a standard template so each audit can be completed predictably.
+Enquiry → scope confirmation → written proposal and invoice → agreed payment milestone → public storefront review → findings QA → report and handoff → optional separately scoped implementation or monthly support. Use the reusable templates in `templates/paid-pilot-proposal-template.md` and `templates/mini-audit-delivery-template.md`.
 
 ## Acquisition
 - Build 2 public sample teardowns without claiming the brands are clients.
@@ -41,3 +41,10 @@ Intake → permission for any private analytics → public storefront review →
 
 ## Scoreboard
 Prospects researched, relevant contacts found, tailored drafts, approved outreach, positive replies, discovery calls, proposals, paid audits, delivery time, gross margin, repeat work and referrals. Impressions and email opens are not revenue.
+
+
+## Public sample audits
+- The Whole Truth Foods: `samples/the-whole-truth-public-storefront-sample.md`
+- Blue Tokai Coffee Roasters: `samples/blue-tokai-public-storefront-sample.md`
+
+Both are illustrative public-page reviews, not commissioned work, testimonials or measured conversion outcomes.
