@@ -21,6 +21,11 @@ const searches = [
   { query: '"The Souled Store" FY25 revenue growth 2026 India', category: "ecommerce_brand", company_name: "The Souled Store", website: "https://www.thesouledstore.com/", fit_score: 66 },
   { query: '"Snitch" FY25 revenue growth 2026 India', category: "ecommerce_brand", company_name: "Snitch", website: "https://www.snitch.com/", fit_score: 65 },
   { query: '"Atomberg" FY25 revenue growth 2026 India expansion', category: "ecommerce_brand", company_name: "Atomberg", website: "https://atomberg.com/", fit_score: 64 },
+
+  // Broad discovery catches new brands beyond the named-account watchlist.
+  { query: 'India D2C brand revenue growth expansion ecommerce 2026', category: "ecommerce_brand" },
+  { query: 'Indian consumer brand FY26 revenue growth online store expansion 2026', category: "ecommerce_brand" },
+  { query: 'D2C ecommerce brand India new stores funding growth 2026', category: "ecommerce_brand" },
 ];
 
 async function search(query) {
@@ -50,6 +55,16 @@ async function alreadyExists(companyName, category) {
   if (!response.ok) throw new Error(`Supabase dedupe check failed: ${response.status} ${await response.text()}`);
   const rows = await response.json();
   return Array.isArray(rows) && rows.length > 0;
+}
+
+function extractEcommerceBrand(title) {
+  const value = clean(title, 240);
+  const match = value.match(/^(.+?)(?:['’]s)?\\s+(?:revenue|sales|raises|raised|crosses|expands|expanded|opens|opened|launches|launched|acquires|acquired|targets|targeting|reports|reported|grows|grew|growth|plans|planned|adds|added|hits|doubles|doubled|surges|surged|secures|secured|closes|closed|reaches|reached|nears|unveils|unveiled|rolls|rolled|eyes|enters|entered)\\b/i);
+  if (!match) return null;
+  const name = match[1].replace(/['’]s$/i, "").replace(/[,:;|–—-]+$/, "").trim();
+  if (name.length < 2 || name.length > 80 || name.split(/\\s+/).length > 6) return null;
+  if (/^(india|indian|top|how|why|these|list|best|fastest|new|latest|d2c|consumer|ecommerce|e-commerce)\\b/i.test(name)) return null;
+  return name;
 }
 
 const seen = new Set();
@@ -98,6 +113,46 @@ for (const item of searches) {
     });
     if (!response.ok) throw new Error(`Supabase insert failed: ${response.status} ${await response.text()}`);
     saved++;
+    continue;
+  }
+
+  if (item.category === "ecommerce_brand") {
+    let addedForQuery = 0;
+    for (const result of results) {
+      const sourceUrl = clean(result.url, 1000);
+      const title = clean(result.title, 240);
+      const description = clean(result.description || result.snippet, 1200);
+      if (!sourceUrl || !title || !description || seen.has(sourceUrl)) continue;
+      const companyName = extractEcommerceBrand(title);
+      if (!companyName || await alreadyExists(companyName, item.category)) continue;
+      seen.add(sourceUrl);
+      const payload = {
+        company_name: companyName,
+        category: item.category,
+        website: null,
+        source_url: sourceUrl,
+        public_signal: `${title}: ${description}`,
+        public_contact_route: null,
+        fit_score: 32,
+        outreach_draft: null,
+        status: "researched",
+        notes: "Auto-extracted candidate from a recent public D2C/ecommerce headline. Verify exact company identity, official domain, source date and business contact route before outreach. Research only; no message sent and no conversion problem is asserted.",
+      };
+      const response = await fetch(`${SUPABASE}/rest/v1/selene_prospect_pipeline?on_conflict=source_url`, {
+        method: "POST",
+        headers: {
+          apikey: SERVICE_KEY,
+          Authorization: `Bearer ${SERVICE_KEY}`,
+          "Content-Type": "application/json",
+          Prefer: "resolution=ignore-duplicates,return=minimal",
+        },
+        body: JSON.stringify(payload),
+      });
+      if (!response.ok) throw new Error(`Supabase insert failed: ${response.status} ${await response.text()}`);
+      saved++;
+      addedForQuery++;
+      if (addedForQuery >= 2) break;
+    }
     continue;
   }
 
