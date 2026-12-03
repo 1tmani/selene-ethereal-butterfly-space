@@ -252,6 +252,20 @@ hr{border-color:#70cfff33}
 .intake-status{font-size:12px;color:#9fc3df;margin:0}
 .partner-intake{margin-top:24px}
 @media(max-width:680px){.intake-grid{grid-template-columns:1fr}.intake-form .intake-wide{grid-column:auto}.intake-shell{padding:17px;border-radius:17px}}
+
+/* SELENE QUESTS + REFERRAL REWARDS · additive member engagement layer */
+.quest-shell{position:relative;overflow:hidden;border:1px solid #79dfff66;border-radius:24px;padding:clamp(18px,3vw,30px);background:radial-gradient(circle at 88% 4%,#7958e933,transparent 34%),radial-gradient(circle at 8% 90%,#21b9d933,transparent 34%),linear-gradient(145deg,#102542ee,#0a1429f5);box-shadow:0 24px 70px #020817bb,inset 0 1px #e4faff22}
+.quest-shell:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 25%,#d9f8ff0a 48%,transparent 65%);animation:questShimmer 8s linear infinite}
+@keyframes questShimmer{0%{transform:translateX(-60%)}100%{transform:translateX(60%)}}
+.quest-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;position:relative;z-index:1}.quest-head h2{font:clamp(27px,4vw,42px)/1.05 "Space Grotesk",system-ui;margin:8px 0;color:#effcff;text-shadow:0 0 22px #62dfff55}.quest-head p{color:#b7d2eb;max-width:720px}
+.quest-balance{min-width:175px;padding:16px;border:1px solid #a8eaff66;border-radius:16px;background:#06162bd9;text-align:center;box-shadow:0 0 28px #39caff24}.quest-balance strong{display:block;font:32px Georgia,serif;color:#d8f7ff;text-shadow:0 0 15px #66dfff88}.quest-balance span{font-size:10px;color:#a9c8e2;letter-spacing:.1em;text-transform:uppercase}
+.quest-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:20px 0;position:relative;z-index:1}.quest-card{border:1px solid #72cfff42;border-radius:15px;padding:16px;background:linear-gradient(145deg,#163251dd,#0b1930ee);min-width:0;transition:transform .25s,border-color .25s,box-shadow .25s}.quest-card:hover{transform:translateY(-4px);border-color:#a4edff;box-shadow:0 0 24px #4bcaff30}.quest-card .q-icon{font-size:23px}.quest-card h3{font:19px Georgia,serif;margin:8px 0;color:#e9faff}.quest-card p{font-size:12px;color:#adc6df;min-height:54px}.quest-points{color:#c8f4ff;font-weight:850;font-size:12px}.quest-card button{width:100%;margin-top:10px;border:1px solid #83dfff88;border-radius:9px;padding:9px;background:linear-gradient(110deg,#1a80b4,#525fd0);color:white;font-weight:800}.quest-card button:disabled{opacity:.65;cursor:default;background:#173b50}
+.quest-progress{height:8px;border-radius:99px;background:#061326;border:1px solid #47789b66;overflow:hidden;margin:10px 0}.quest-progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#42d5ff,#a9a4ff,#f3d58e);box-shadow:0 0 14px #62dfff88;transition:width .4s}
+.referral-box{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}.ref-panel{border:1px solid #7bcfff4d;border-radius:15px;padding:17px;background:#07162bd9}.ref-panel h3{font:20px Georgia,serif;color:#e8faff;margin:0 0 8px}.ref-panel p{font-size:12px;color:#aec5dc}.ref-link{display:flex;gap:8px;margin-top:10px}.ref-link input{flex:1;min-width:0;background:#041021;border:1px solid #477da4;border-radius:8px;padding:10px;color:#e9faff;font-size:12px}.ref-link button,.quest-action{border:1px solid #9deaff;border-radius:8px;padding:9px 12px;background:linear-gradient(120deg,#2ba9d9,#5c63d9);color:white;font-weight:800}
+.quest-footnote{position:relative;z-index:1;border-top:1px solid #77cfff33;margin-top:18px;padding-top:13px;color:#9db8d2;font-size:10px;line-height:1.6}
+.quest-toast{color:#9ef7d7;font-size:12px;min-height:18px;margin-top:8px}
+@media(max-width:850px){.quest-grid{grid-template-columns:repeat(2,1fr)}.quest-head{flex-direction:column}.quest-balance{width:100%}}
+@media(max-width:560px){.quest-grid,.referral-box{grid-template-columns:1fr}.quest-card p{min-height:0}.ref-link{flex-direction:column}.ref-link button{width:100%}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Selene Prop Intelligence","url":"https://www.seleneetherealbutterfly.space/","description":"Independent prop firm offer tracking, free trial comparisons, trading competition monitoring and risk tools."}</script>
 <script type="application/ld+json">
@@ -268,7 +282,7 @@ hr{border-color:#70cfff33}
 <div class="topline">SELENE PROP · TRADER RESEARCH · <a href="business.html" style="color:var(--gold);text-decoration:underline">BUSINESS STUDIO · ECOMMERCE AUDITS & AUTOMATION ↗</a></div>
 <header class="wrap nav">
 <a class="brand" href="#"><span class="sigil">S</span><span>SELENE <span style="color:var(--gold)">PROP</span><small>TRADING PROGRAMMES · TRADER PROFILES · RISK INTELLIGENCE</small></span></a>
-<nav class="navlinks"><a href="#account-models">Programmes</a><a href="#offers">Competition Arena</a><a href="#founders-list">Early access</a><a href="#trader-wall">Trader wall</a><a href="#models">Trading routes</a><a href="#saas">Prop-firm SaaS</a><a href="#calculator">Risk tools</a><a href="#offers">Research</a><a href="business.html">Business Studio</a><a href="software.html">Selene Engine</a><a class="btn secondary" href="#member-access">Member access</a></nav>
+<nav class="navlinks"><a href="#account-models">Programmes</a><a href="#offers">Competition Arena</a><a href="#founders-list">Early access</a><a href="#trader-wall">Trader wall</a><a href="#models">Trading routes</a><a href="#saas">Prop-firm SaaS</a><a href="#calculator">Risk tools</a><a href="#offers">Research</a><a href="#weekly-rewards">Weekly quests</a><a href="business.html">Business Studio</a><a href="software.html">Selene Engine</a><a class="btn secondary" href="#member-access">Member access</a></nav>
 </header>
 <main>
 <div class="wrap hero">
@@ -589,6 +603,28 @@ hr{border-color:#70cfff33}
 <section class="wrap">
 <div class="automation"><div><div class="eyebrow">Important</div><h3>Research, not a funding guarantee</h3><p>Prop-firm accounts are generally simulated and rewards depend on the firm's contract, risk rules and payout review. A free trial is usually practice only. Never share your MT5, DXtrade, wallet or email password with a comparison website.</p></div><div><h3>Source library</h3><ul class="checklist"><li><a class="smalllink" href="https://proppasscheck.com/lists/prop-firms-with-free-trial" target="_blank" rel="noopener">Free trial comparison and firm-rule checks</a></li><li><a class="smalllink" href="https://propfirmreviews.net/free-trading-competitions/" target="_blank" rel="noopener">Free competitions open / upcoming tracker</a></li><li><a class="smalllink" href="https://bestprops.com/best-prop-firms-with-free-trials/" target="_blank" rel="noopener">Free trial and competition comparison</a></li><li><a class="smalllink" href="https://tradoshi.com/en/prop-firms/free" target="_blank" rel="noopener">Prop-firm transparency and free route research</a></li></ul></div></div>
 </section>
+
+<section class="wrap" id="weekly-rewards" style="padding:46px 0">
+ <div class="quest-shell">
+  <div class="quest-head">
+   <div><div class="eyebrow">✦ Selene weekly quests · member loyalty</div><h2>Return each week. Earn your place in the realm.</h2><p>Complete community tasks, invite real traders and unlock eligible Selene reward credits. New quests rotate weekly, with referral activity and verified participation tracked transparently.</p></div>
+   <div class="quest-balance"><strong id="quest-credit-balance">0</strong><span>Preview reward credits</span><div class="quest-progress"><span id="quest-week-progress"></span></div><small id="quest-week-count" style="color:#a9c8e2">0 / 4 weekly quests</small></div>
+  </div>
+  <div class="quest-grid">
+   <article class="quest-card"><div class="q-icon">🌙</div><div class="quest-points">+25 preview credits</div><h3>Visit the realm</h3><p>Explore the latest Selene competition, gold research and member updates.</p><button type="button" data-quest="visit">Complete visit</button></article>
+   <article class="quest-card"><div class="q-icon">🗝️</div><div class="quest-points">+40 preview credits</div><h3>Share your invitation</h3><p>Share your personal referral link. Reward eligibility depends on genuine, confirmed referrals.</p><button type="button" data-quest="share">Copy referral link</button></article>
+   <article class="quest-card"><div class="q-icon">🔥</div><div class="quest-points">+30 preview credits</div><h3>Join the conversation</h3><p>Follow Selene updates and participate in the weekly community discussion.</p><a class="quest-action" style="display:block;text-align:center;text-decoration:none;margin-top:10px" href="https://x.com/selenemaic" target="_blank" rel="noopener">Visit Selene on X ↗</a></article>
+   <article class="quest-card"><div class="q-icon">💎</div><div class="quest-points">+50 preview credits</div><h3>Discover an opportunity</h3><p>Review a listed trading competition or gold opportunity and open its official source.</p><button type="button" data-quest="research">Review opportunities</button></article>
+   <article class="quest-card"><div class="q-icon">🦋</div><div class="quest-points">+35 preview credits</div><h3>Invite a verified member</h3><p>Earn referral eligibility when a new member registers and confirms their email through your link.</p><button type="button" data-quest="referral">View referral rules</button></article>
+   <article class="quest-card"><div class="q-icon">👑</div><div class="quest-points">Weekly bonus · +100 preview credits</div><h3>Complete the weekly set</h3><p>Finish all eligible weekly quests. Bonus credits remain subject to anti-abuse checks and published reward terms.</p><button type="button" data-quest="weekly" disabled>Complete all quests first</button></article>
+  </div>
+  <div class="referral-box">
+   <div class="ref-panel"><div class="eyebrow">✦ Your personal invitation</div><h3>Grow the Selene circle</h3><p>Invite traders and collectors. Your link identifies the referral source; only confirmed, eligible registrations count. No spam, self-referrals or purchased signups.</p><div class="ref-link"><input id="selene-ref-link" readonly value="Sign in to create your personal link"><button type="button" id="selene-copy-ref">Copy link</button></div><div class="quest-toast" id="selene-ref-status" role="status" aria-live="polite"></div></div>
+   <div class="ref-panel"><div class="eyebrow">✦ Selene token rewards</div><h3>Collect credits. Unlock future benefits.</h3><p>Preview credits are loyalty points for eligible activity, not cash, not an investment and not transferable tokens. On-chain token rewards can activate only after the token contract, supply, treasury, distribution rules and applicable legal requirements are verified.</p><p style="color:#d8f7ff"><strong>Reference token value:</strong> not yet published or guaranteed. No fixed dollar value is promised.</p></div>
+  </div>
+  <div class="quest-footnote">Quest previews are stored on this device only and do not create an enforceable balance or token claim. Server-side member authentication, referral attribution, weekly resets, fraud checks and reward issuance must be activated before credits become redeemable. Rewards are never granted for fake accounts, spam, wash activity or misleading promotion. Existing Selene programme rules and payment restrictions remain unchanged.</div>
+ </div>
+</section>
 </main>
 <footer class="footer"><div class="wrap footrow"><div><strong style="color:var(--gold)">SELENE PROP</strong><br>Trading programmes, public opt-in trader profiles and risk intelligence.</div><div><a href="#offers">Offers</a> · <a href="#compare">Compare</a> · <a href="#calculator">Calculator</a> · <a href="#partners">Partners</a> · <a href="#monitor">Automation</a></div><div>© <span id="year"></span> Selene. Verify every offer before paying.</div></div></footer>
 <div class="toast" id="toast"></div>
@@ -800,6 +836,49 @@ try{const res=await fetch("https://twvizbytajcehvfeephj.supabase.co/functions/v1
  }
  connectForm("saas-partner-form","https://twvizbytajcehvfeephj.supabase.co/functions/v1/saas-lead-intake","saas-partner-status","Request a design-partner conversation");
  connectForm("selene-creator-form","https://twvizbytajcehvfeephj.supabase.co/functions/v1/partner-lead-intake","selene-creator-status","Apply to become a partner");
+})();
+</script>
+
+<script>
+/* Selene weekly quest preview. This is a transparent client-side preview, not a redeemable ledger. */
+(function(){
+ const section=document.getElementById("weekly-rewards");if(!section)return;
+ const weekKey=()=>{const d=new Date();const day=(d.getUTCDay()+6)%7;d.setUTCDate(d.getUTCDate()-day);return d.toISOString().slice(0,10);};
+ const key="selene_quest_preview_v1_"+weekKey();
+ const rewards={visit:25,share:40,research:50,referral:35};
+ let done={};try{done=JSON.parse(localStorage.getItem(key)||"{}")||{};}catch(e){}
+ const balance=document.getElementById("quest-credit-balance"),bar=document.getElementById("quest-week-progress"),count=document.getElementById("quest-week-count"),weekly=document.querySelector('[data-quest="weekly"]'),link=document.getElementById("selene-ref-link"),status=document.getElementById("selene-ref-status");
+ function update(){
+  const n=Object.keys(rewards).filter(k=>done[k]).length;
+  const points=Object.keys(rewards).reduce((a,k)=>a+(done[k]?rewards[k]:0),0)+(n===4?100:0);
+  balance.textContent=points.toLocaleString();count.textContent=n+" / 4 weekly quests";bar.style.width=(n/4*100)+"%";
+  document.querySelectorAll("[data-quest]").forEach(b=>{const k=b.dataset.quest;if(rewards[k]){b.disabled=!!done[k];b.textContent=done[k]?"Preview completed ✓":({visit:"Complete visit",share:"Copy referral link",research:"Review opportunities",referral:"View referral rules"}[k]);}});
+  weekly.disabled=n!==4;weekly.textContent=n===4?"Weekly set complete ✓":"Complete all quests first";
+ }
+ function mark(k){done[k]=true;try{localStorage.setItem(key,JSON.stringify(done));}catch(e){}update();}
+ function makeLink(user){const u=new URL(location.href);u.searchParams.set("ref",user.id.slice(0,10));u.hash="member-access";return u.toString();}
+ async function init(){
+  try{
+   if(window.supabase&&typeof window.supabase.auth?.getUser==="function"){
+    const {data}=await window.supabase.auth.getUser();if(data?.user){link.value=makeLink(data.user);status.textContent="Personal link generated. Referral confirmations are not yet connected to a server-side rewards ledger.";}
+   }
+  }catch(e){}
+  const ref=new URLSearchParams(location.search).get("ref");
+  if(ref){try{sessionStorage.setItem("selene_referral_source",ref);}catch(e){}}
+ }
+ document.querySelectorAll("[data-quest]").forEach(b=>b.addEventListener("click",()=>{
+  const k=b.dataset.quest;
+  if(k==="visit"){mark(k);return;}
+  if(k==="share"){if(link.value.startsWith("Sign in")){status.textContent="Sign in to generate your personal referral link.";return;}navigator.clipboard?.writeText(link.value).then(()=>{status.textContent="Referral link copied. Share it honestly with people who may genuinely value Selene.";mark(k);}).catch(()=>{status.textContent="Copy your referral link from the field above.";});return;}
+  if(k==="research"){document.getElementById("offers")?.scrollIntoView({behavior:"smooth"});mark(k);return;}
+  if(k==="referral"){status.textContent="A referral counts only after a new member confirms their email. Automatic verification and credits are not live yet.";return;}
+  if(k==="weekly"&&Object.keys(rewards).every(x=>done[x])){status.textContent="Weekly preview completed. No redeemable token or cash reward has been issued.";update();}
+ }));
+ document.getElementById("selene-copy-ref").addEventListener("click",()=>{
+  if(link.value.startsWith("Sign in")){status.textContent="Sign in to generate your personal referral link.";return;}
+  navigator.clipboard?.writeText(link.value).then(()=>status.textContent="Copied.").catch(()=>status.textContent="Select and copy the link manually.");
+ });
+ update();init();
 })();
 </script>
 </body>
