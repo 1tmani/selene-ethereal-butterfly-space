@@ -1,9 +1,185 @@
 {
   "product": "Selene Prop Intelligence",
-  "status": "Awaiting first scheduled run",
-  "checked_at": null,
-  "source_checks": [],
-  "discovery_leads": [],
+  "checked_at": "2026-12-03T01:06:17+00:00",
+  "timezone_display": "Asia/Kolkata",
+  "source_checks": [
+    {
+      "firm": "BrightFunded",
+      "url": "https://brightfunded.com/",
+      "final_url": "https://brightfunded.com/",
+      "http_status": 200,
+      "reachable": true,
+      "page_title": "BrightFunded | Top-Rated Prop Trading Experiences",
+      "checked_at": "2026-12-03T01:06:17+00:00",
+      "note": "Reachability only; offer terms and availability are NOT verified."
+    },
+    {
+      "firm": "Audacity Capital",
+      "url": "https://audacity.capital/",
+      "final_url": "https://audacity.capital/",
+      "http_status": 200,
+      "reachable": true,
+      "page_title": "Audacity Capital | Best Prop Trading Firm in 2026 : Empowering Traders Since 2012",
+      "checked_at": "2026-12-03T01:06:17+00:00",
+      "note": "Reachability only; offer terms and availability are NOT verified."
+    },
+    {
+      "firm": "FundedNext",
+      "url": "https://fundednext.com/",
+      "final_url": "https://fundednext.com/",
+      "http_status": 200,
+      "reachable": true,
+      "page_title": "FundedNext - Prop Trading Firm for CFDs and Futures",
+      "checked_at": "2026-12-03T01:06:18+00:00",
+      "note": "Reachability only; offer terms and availability are NOT verified."
+    },
+    {
+      "firm": "FundingPips",
+      "url": "https://fundingpips.com/",
+      "final_url": null,
+      "http_status": null,
+      "reachable": false,
+      "page_title": null,
+      "checked_at": "2026-12-03T01:06:18+00:00",
+      "note": "Page check failed: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "firm": "Alpha Capital Group",
+      "url": "https://alphacapitalgroup.uk/",
+      "final_url": "https://alphacapitalgroup.uk/",
+      "http_status": 200,
+      "reachable": true,
+      "page_title": "Alpha Capital | UK Prop Trading Firm | Evaluation up to $200K simulated funds",
+      "checked_at": "2026-12-03T01:06:18+00:00",
+      "note": "Reachability only; offer terms and availability are NOT verified."
+    },
+    {
+      "firm": "The5ers",
+      "url": "https://the5ers.com/",
+      "final_url": "https://the5ers.com/",
+      "http_status": 200,
+      "reachable": true,
+      "page_title": "The5ers: Forex Prop Firm Trusted Since 2016",
+      "checked_at": "2026-12-03T01:06:19+00:00",
+      "note": "Reachability only; offer terms and availability are NOT verified."
+    },
+    {
+      "firm": "FTMO",
+      "url": "https://ftmo.com/",
+      "final_url": "https://ftmo.com/en/",
+      "http_status": 200,
+      "reachable": true,
+      "page_title": "The Modern Prop Trading Firm since 2015 | FTMO",
+      "checked_at": "2026-12-03T01:06:20+00:00",
+      "note": "Reachability only; offer terms and availability are NOT verified."
+    },
+    {
+      "firm": "City Traders Imperium",
+      "url": "https://citytradersimperium.com/",
+      "final_url": "https://citytradersimperium.com/",
+      "http_status": 200,
+      "reachable": true,
+      "page_title": "Leading Prop Firm | Funded Accounts Up To $4M | Funding Traders",
+      "checked_at": "2026-12-03T01:06:20+00:00",
+      "note": "Reachability only; offer terms and availability are NOT verified."
+    },
+    {
+      "firm": "E8 Markets",
+      "url": "https://e8markets.com/",
+      "final_url": "https://e8markets.com/",
+      "http_status": 200,
+      "reachable": true,
+      "page_title": "SimFi™ Trading Platform — 150+ Markets, US-Based · E8Markets",
+      "checked_at": "2026-12-03T01:06:20+00:00",
+      "note": "Reachability only; offer terms and availability are NOT verified."
+    },
+    {
+      "firm": "Lux Trading Firm",
+      "url": "https://luxtradingfirm.com/",
+      "final_url": "https://luxtradingfirm.com/",
+      "http_status": 200,
+      "reachable": true,
+      "page_title": "Home - Lux Trading Firm - Prop Trading Firm & Funded Accounts",
+      "checked_at": "2026-12-03T01:06:21+00:00",
+      "note": "Reachability only; offer terms and availability are NOT verified."
+    },
+    {
+      "firm": "Funding Squad",
+      "url": "https://fundingsquad.com/",
+      "final_url": "https://fundingsquad.com/",
+      "http_status": 200,
+      "reachable": true,
+      "page_title": "fundingsquad.com - This website is for sale! - fundingsquad Resources and Information.",
+      "checked_at": "2026-12-03T01:06:24+00:00",
+      "note": "Reachability only; offer terms and availability are NOT verified."
+    },
+    {
+      "firm": "HFM",
+      "url": "https://www.hfm.com/",
+      "final_url": null,
+      "http_status": null,
+      "reachable": false,
+      "page_title": null,
+      "checked_at": "2026-12-03T01:06:24+00:00",
+      "note": "Page check failed: HTTP Error 403: Forbidden"
+    },
+    {
+      "firm": "XM",
+      "url": "https://www.xm.com/",
+      "final_url": null,
+      "http_status": null,
+      "reachable": false,
+      "page_title": null,
+      "checked_at": "2026-12-03T01:06:25+00:00",
+      "note": "Page check failed: HTTP Error 403: Forbidden"
+    },
+    {
+      "firm": "Funded Trading Plus",
+      "url": "https://fundedtradingplus.com/",
+      "final_url": null,
+      "http_status": null,
+      "reachable": false,
+      "page_title": null,
+      "checked_at": "2026-12-03T01:06:25+00:00",
+      "note": "Page check failed: HTTP Error 403: Forbidden"
+    },
+    {
+      "firm": "Topstep",
+      "url": "https://www.topstep.com/",
+      "final_url": "https://www.topstep.com/",
+      "http_status": 200,
+      "reachable": true,
+      "page_title": "Topstep: Futures trading, funded accounts & more.",
+      "checked_at": "2026-12-03T01:06:25+00:00",
+      "note": "Reachability only; offer terms and availability are NOT verified."
+    }
+  ],
+  "discovery_leads": [
+    {
+      "title": "Discovery feed unavailable",
+      "url": "https://www.bing.com/news/search?q=%22prop+firm%22+%22free+trial%22+funded+account&format=rss",
+      "summary": "not well-formed (invalid token): line 1, column 41",
+      "verification": "Feed error"
+    },
+    {
+      "title": "Discovery feed unavailable",
+      "url": "https://www.bing.com/news/search?q=%22no+deposit%22+%22prop+firm%22+challenge&format=rss",
+      "summary": "not well-formed (invalid token): line 1, column 41",
+      "verification": "Feed error"
+    },
+    {
+      "title": "Discovery feed unavailable",
+      "url": "https://www.bing.com/news/search?q=%22free+challenge%22+prop+trading+firm&format=rss",
+      "summary": "not well-formed (invalid token): line 1, column 41",
+      "verification": "Feed error"
+    },
+    {
+      "title": "Discovery feed unavailable",
+      "url": "https://www.bing.com/news/search?q=prop+firm+trading+competition+registration+2026&format=rss",
+      "summary": "not well-formed (invalid token): line 1, column 41",
+      "verification": "Feed error"
+    }
+  ],
   "new_leads_this_run": [],
-  "disclaimer": "Official page reachability does not prove an offer is open, free, eligible or payout-bearing. Leads require human verification."
+  "disclaimer": "Reachable does not mean an offer is open, free, India-eligible or payout-bearing. Every lead requires official-terms verification. No offer terms are changed automatically."
 }
