@@ -677,6 +677,7 @@ document.getElementById("year").textContent=new Date().getFullYear();renderOffer
 <script type="module">
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 const supabase=createClient("https://twvizbytajcehvfeephj.supabase.co","sb_publishable_C9a6_KaYJqTCgvnQ13ys2w_WqDCsMr4");
+window.supabase = supabase; // shared with the additive weekly quest widget
 const $=id=>document.getElementById(id);
 const authStatus=$("auth-status"),authHeading=$("member-heading"),email=$("member-email"),password=$("member-password");
 const signup=$("signup-btn"),login=$("login-btn"),logout=$("logout-btn"),editor=$("profile-editor");
