@@ -110,3 +110,41 @@ Never combine page views with signups, or pending submissions with published sup
 - Do not deploy, spend money, publish external posts, send outreach, or activate rewards without the required authorization.
 - Keep changes in isolated branches and reconcile against the latest main because other workstreams are committing concurrently.
 - Every handoff must include exact files, commit SHA, verification performed, blockers and next task.
+
+
+## Live Supabase configuration audit (2026-12-06)
+
+Project `twvizbytajcehvfeephj` was confirmed `ACTIVE_HEALTHY`. The live database was inspected read-only.
+
+### Network RLS policies observed
+
+- `network_posts`: anonymous and authenticated reads are limited to published rows; authors can read their own rows; admin claim can read all. Inserts require the caller's own `auth.uid()` and `status='pending'`. Updates are restricted to an author's pending rows or an admin.
+- `network_comments`: public reads require the comment and parent post to be published; authors can read their own rows; admin can read all. Inserts require the caller's own ID, pending status and a published parent post. Updates are admin-only.
+- `network_creator_profiles`: public reads require `is_published=true`; owners can read their own private row; admin can read all. Inserts require the caller's own ID and unpublished status. Updates are owner/admin only.
+- `network_service_listings`: public reads require published status; owners can read their own rows; admin can read all. Inserts require the caller's own ID and draft/pending status. Updates are owner/admin only.
+- `network_post_reactions`: reads are limited to reactions on published posts; insert/delete are owner-bound.
+- `network_referral_codes`: owner/admin read; inserts require matching owner ID.
+- `network_referral_events` and `network_reward_ledger`: read policies restrict records to the relevant owner or admin. No reward-issuance policy was observed in the inspected policies.
+
+Admin authorization in these policies uses the JWT `app_metadata.role='admin'` claim, not user-editable profile metadata. The dashboard performs a matching UI check. This is materially better than relying on a client-side check alone.
+
+### Analytics Edge Function observed
+
+- `selene-site-analytics` is active with JWT verification disabled, as expected for anonymous page analytics.
+- It allows only the two Selene production origins, accepts POST/OPTIONS, limits request size, allows a fixed event-name set, strips query strings from page paths, validates/sanitizes referrer host and UTM source, and inserts only event name, page path, referrer host and UTM source.
+- The browser script currently emits page views and CTA clicks. No account ID, email, raw IP or full referrer URL is included in the event insert.
+- The function uses the service-role key server-side to insert into `selene_site_events`; the key is not present in the browser script.
+- The rate limiter uses in-memory per-instance state and the forwarded IP header. Treat it as a lightweight abuse throttle, not a durable global limit. CORS origin checks are not authentication and do not stop non-browser clients from spoofing an Origin header.
+
+### Advisor findings requiring interpretation
+
+Supabase's security advisor reports GraphQL-schema visibility warnings for some public and authenticated tables, including several Network tables. These warnings mean the objects are discoverable through the GraphQL schema because the roles have SELECT grants; they do not, by themselves, prove that private rows bypass the RLS policies listed above. Keep row-level tests as the security gate and review whether GraphQL should be enabled for these tables at all.
+
+The advisor also reports 13 tables with RLS enabled and no policies, including `selene_site_events` and several finance/ledger-related tables. With RLS enabled and no policies, ordinary API roles are denied row access; this may be intentional for service-role-only tables. Confirm intended service access and keep those tables private.
+
+### Still not verified
+
+- No live anon/authenticated adversarial test was run against each table.
+- No privacy notice or retention schedule was verified.
+- No production analytics volume or acquisition conversion was inferred.
+- No database policies, grants, function code or production settings were changed by this audit.
