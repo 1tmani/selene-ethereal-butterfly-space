@@ -1,0 +1,3 @@
+-- See the matching Supabase migration network_revenue_referrals_and_service_inquiries.
+-- Adds private service inquiries, referral attribution uniqueness, guarded referral qualification,
+-- and non-cash pending community points. Checkout and cash rewards remain disabled.
