@@ -3,8 +3,9 @@
   const publishableKey = "sb_publishable_C9a6_KaYJqTCgvnQ13ys2w_WqDCsMr4";
   const currentUrl = new URL(window.location.href);
   const path = currentUrl.pathname || "/";
-  const utmSource = currentUrl.searchParams.get("utm_source") || "";
-  const referrer = document.referrer || "";
+  const rawUtmSource = currentUrl.searchParams.get("utm_source") || "";
+  const utmSource = rawUtmSource.replace(/[^a-zA-Z0-9._-]/g, "").slice(0, 80);
+  const referrer = (() => { try { return document.referrer ? new URL(document.referrer).origin : ""; } catch { return ""; } })();
 
   function track(eventName, suffix = "") {
     const safePath = (path + String(suffix || "")).slice(0, 160);
