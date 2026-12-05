@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T18:23:01.339Z",
+  "updated_at": "2026-12-05T18:25:09.337Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -670,6 +670,42 @@
       "source_published_at": "2026-06-18T07:00:00.000Z",
       "description": "How To Start a Wholesale Business in 2026 &nbsp;&nbsp; Shopify",
       "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": null,
+      "title": "Maven Surpasses 400,000 Traders as It Builds the Next Generation of Trading Education and Simulation",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://markets.businessinsider.com/news/stocks/maven-surpasses-400-000-traders-as-it-builds-the-next-generation-of-trading-education-and-simulation-1036799720",
+      "direct_source": true,
+      "source_published_at": "2026-11-25T01:10:00.000Z",
+      "description": "Conclusion Surpassing 400,000 traders marks an important stage in Maven's growth, but the firm is not stopping at its existing forex offering. With the launch of WenCrypto, its move into prediction ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": "Goat Funded",
+      "title": "Goat Funded Launches Perpetuals Prop Firm Powered by Hyperliquid",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://markets.businessinsider.com/news/stocks/goat-funded-launches-perpetuals-prop-firm-powered-by-hyperliquid-1036805064",
+      "direct_source": true,
+      "source_published_at": "2026-11-26T20:59:00.000Z",
+      "description": "Goat Funded enters the rapidly growing perpetual futures market with the launch of its fourth trading brand. Goat Funded today announced the launch of Goat Funded Perps, a perpetuals prop firm powered ...",
+      "signal_quality": "candidate"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": "ArcaTrader",
+      "title": "ArcaTrader Launches 24/7 Perpetuals for Brokers and Prop Firms, powered by Hyperliquid",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.ibtimes.com/press-release/20261118/arcatrader-launches-24-7-perpetuals-for-brokers-and-prop-firms-powered-by-hyperliquid",
+      "direct_source": true,
+      "source_published_at": "2026-11-18T08:52:00.000Z",
+      "description": "Limassol, Cyprus, November 18th, 2026, More than 10 prop firms are preparing to launch 24/7 Perpetuals products through ArcaTrader, a multi-asset trading platform already used by more than 10,000 ...",
+      "signal_quality": "candidate"
     }
   ],
   "note": "Historical RSS output retained for audit. These records are raw signals, not qualified prospects."

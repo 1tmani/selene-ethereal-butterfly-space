@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T18:23:01.340Z",
+  "updated_at": "2026-12-05T18:25:09.339Z",
   "records": [],
   "note": "Only named companies with direct source URLs, recent actionable signals and deduplication checks belong here. Raw RSS items belong in raw-source-signals.json."
 }
