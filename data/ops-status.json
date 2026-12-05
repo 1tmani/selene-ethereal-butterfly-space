@@ -1,7 +1,7 @@
 {
   "product": "Selene Ops Sentinel",
-  "checked_at": "2026-12-05T18:41:17+00:00",
-  "source_commit": "9d2a05f131280bb2e599d5bb4b7e5f404e36b3ab",
+  "checked_at": "2026-12-05T18:41:58+00:00",
+  "source_commit": "93f70f092ddfa557d2e7ce4893e2a62aab57ec34",
   "base_url": "https://www.seleneetherealbutterfly.space",
   "apex_domain": {
     "url": "https://seleneetherealbutterfly.space/",
@@ -138,6 +138,10 @@
       "source_exists": true
     },
     {
+      "path": "/space-guide.html",
+      "source_exists": true
+    },
+    {
       "path": "/space.html",
       "source_exists": true
     },
@@ -166,7 +170,7 @@
       "error": null
     }
   ],
-  "source_internal_link_count": 10,
+  "source_internal_link_count": 11,
   "live_internal_link_count": 10,
   "assets": [
     {
@@ -206,6 +210,7 @@
     "/insights/ai-agent-control-gap-2026.html: missing title"
   ],
   "warnings": [
+    "Production has fewer internal links than the current repository source; deployment may be behind.",
     "Apex domain serves different page content from www. Domain assignment needs owner review; no DNS change was made."
   ],
   "health": "needs_attention",

@@ -15,13 +15,14 @@ Checked: 2026-12-05T18:41+00:00 UTC
 - [200] /insights/ai-agent-control-gap-2026.html — title: ; mobile viewport: True
 
 ## Navigation audit
-- Repository source links: 10
+- Repository source links: 11
 - Live production links: 10
 - Source target: present — /business.html
 - Source target: present — /insights/ai-agent-control-gap-2026.html
 - Source target: present — /network-dashboard.html
 - Source target: present — /network.html
 - Source target: present — /software.html
+- Source target: present — /space-guide.html
 - Source target: present — /space.html
 - Source target: present — /static-vs-trailing-drawdown-prop-firm.html
 - Source target: present — /vault.html
@@ -46,6 +47,7 @@ Checked: 2026-12-05T18:41+00:00 UTC
 - Valid
 
 ## Warnings
+- Production has fewer internal links than the current repository source; deployment may be behind.
 - Apex domain serves different page content from www. Domain assignment needs owner review; no DNS change was made.
 
 ## Issues
