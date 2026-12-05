@@ -6,6 +6,11 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://www.seleneetherealbutterfly.space/vault.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://www.seleneetherealbutterfly.space/business.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
