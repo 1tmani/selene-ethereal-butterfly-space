@@ -19,6 +19,7 @@ This plan is an execution queue, not a claim that every listed capability is alr
 - The current Growth handoff explicitly says Vercel deployment was blocked by its daily API quota and that repository commits are not proof of production deployment.
 - Referral rewards remain disabled pending attribution and fraud controls. Offers, prizes, payments and payouts remain disabled until terms, eligibility and fulfillment are verified.
 - Selene Vault's $1 paid report checkout has been paused in the page source and at the Supabase Edge Function layer. The original checkout and verification function sources are archived under `operations/archive/`; existing order and payment-intent tables were checked and both contained zero rows at the time of the pause. Free calculator and print functionality remain available. The live endpoint response still needs an external POST smoke test.
+- Selene Prop's separate Solana order-creation path was inspected: all three programme plans are inactive, `purchase_enabled=false`, and pricing remains draft pending provider setup and cost validation. Its order and payment-intent tables also contained zero rows. The authenticated creation endpoint checks these server-side flags before creating an order.
 
 ## Execution tracks
 
