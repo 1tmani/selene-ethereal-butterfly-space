@@ -56,14 +56,14 @@ async function load(){
  const categories=Array.isArray(data.categories)?data.categories:[];
  const links=safeLinks(data.links);
  $('profile').innerHTML=
-  '<div class="eyebrow">Verified public listing · Selene Network</div>'+
+  '<div class="eyebrow">Approved public listing · Selene Network</div>'+
   '<h1>'+escapeHtml(data.display_name)+'</h1>'+
   (data.handle?'<span class="tag">@'+escapeHtml(data.handle)+'</span>':'')+
   (data.country_code?'<span class="tag">'+escapeHtml(data.country_code)+'</span>':'')+
   '<div class="headline">'+escapeHtml(data.headline)+'</div>'+
   '<p class="bio">'+escapeHtml(data.bio)+'</p>'+
   (categories.length?'<div>'+categories.map(x=>'<span class="pill">'+escapeHtml(x)+'</span>').join('')+'</div>':'')+
-  (links.length?'<div class="links">'+links.map((url,i)=>'<a href="'+escapeHtml(url.href)+'" target="_blank" rel="noopener noreferrer">External link '+(i+1)+' ↗</a>').join('')+'</div>':'');
+  (links.length?'<div class="links">'+links.map((url,i)=>'<a href="'+escapeHtml(url.href)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(url.hostname)+' ↗</a>').join('')+'</div>':'');
  $('share').hidden=false;
 }
 $('share').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);$('status').textContent='Profile link copied.'}catch{$('status').textContent='Copy this page address from your browser to share the profile.'}});
