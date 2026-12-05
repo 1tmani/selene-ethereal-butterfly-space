@@ -175,6 +175,31 @@ async function loadReferral(){
  $('ref-link').value=location.origin+location.pathname+'?ref='+encodeURIComponent(data.code);
  setStatus('ref-status','Your unique invite code is ready. Referral rewards are not active yet.');
 }
+async function attributePendingReferral(){
+ if(!session)return;
+ const code=localStorage.getItem('selene_pending_referral');
+ if(!code)return;
+ if(!/^[A-Za-z0-9]{10}$/.test(code)){
+  localStorage.removeItem('selene_pending_referral');
+  setStatus('ref-status','Referral link format was invalid. No reward was issued.');
+  return;
+ }
+ const {data,error}=await supabase.functions.invoke('network-referral-attribute',{body:{code}});
+ if(error){
+  setStatus('ref-status','Referral link saved. Attribution will retry after your next sign-in.');
+  return;
+ }
+ localStorage.removeItem('selene_pending_referral');
+ if(data?.attributed){
+  setStatus('ref-status','Referral recorded for review. Rewards are not active.');
+ }else if(data?.reason==='self_referral'){
+  setStatus('ref-status','Your own invite link cannot refer your account.');
+ }else if(data?.reason==='already_attributed'){
+  setStatus('ref-status','This account already has a referral record.');
+ }else{
+  setStatus('ref-status','Referral link could not be matched. No reward was issued.');
+ }
+}
 $('copy-ref').addEventListener('click',async()=>{if(!$('ref-link').value){setStatus('ref-status','Sign in to generate your personal invite link.');return}try{await navigator.clipboard.writeText($('ref-link').value);setStatus('ref-status','Invite link copied. Attribution and rewards are not yet activated.')}catch{$('ref-link').select();setStatus('ref-status','Select and copy the link manually.')}});
 const sparks=['Create a tiny portfolio piece and share the process.','Interview someone whose work you admire.','Publish one useful insight from your current project.','Offer a 20-minute skill swap with another creator.','Turn a recurring problem into a simple digital tool.','Find one independent business that could use your skills.','Write a short guide that makes a difficult topic clearer.','Invite a thoughtful collaborator into your next experiment.'];
 const dayKey='selene_daily_spark_'+new Date().toISOString().slice(0,10);let used=localStorage.getItem(dayKey);
@@ -182,8 +207,8 @@ if(used){$('spark-result').textContent=used;$('spark-button').disabled=true;$('s
 $('spark-button').addEventListener('click',()=>{if(localStorage.getItem(dayKey)){setStatus('spark-status','Your daily spark has already been revealed.');return}const pick=sparks[Math.floor(Math.random()*sparks.length)];$('spark-result').textContent=pick;localStorage.setItem(dayKey,pick);$('spark-button').disabled=true;$('spark-button').textContent="Today's spark revealed";setStatus('spark-status','A free creative prompt. No purchase, stake or cash prize.')});
 $('year').textContent=new Date().getFullYear();
 const refParam=new URLSearchParams(location.search).get('ref');if(refParam)localStorage.setItem('selene_pending_referral',refParam);
-const {data:{session:initialSession}}=await supabase.auth.getSession();session=initialSession;authUi();if(session)await loadReferral();await Promise.all([loadPosts(),loadCreatorDirectory(),loadServices()]);
-supabase.auth.onAuthStateChange(async(_event,nextSession)=>{session=nextSession;authUi();if(session)await loadReferral();});
+const {data:{session:initialSession}}=await supabase.auth.getSession();session=initialSession;authUi();if(session){await loadReferral();await attributePendingReferral()}await Promise.all([loadPosts(),loadCreatorDirectory(),loadServices()]);
+supabase.auth.onAuthStateChange(async(_event,nextSession)=>{session=nextSession;authUi();if(session){await loadReferral();await attributePendingReferral()}});
 </script>
 <script defer src="/selene-analytics.js"></script>
 </body></html>
