@@ -267,9 +267,10 @@ async function saveRecord(payload) {
       });
       if (!response.ok) throw new Error("Secure Supabase ingest returned " + response.status);
       const result = await response.json();
-      if (Number(result.inserted || 0) > 0 || Number(result.duplicates || 0) > 0) return "supabase";
+      if (Number(result.inserted || 0) > 0) return "supabase";
+      if (Number(result.duplicates || 0) > 0) return "duplicate";
       if (Number(result.rejected || 0) > 0) throw new Error("Supabase rejected the prospect record.");
-      return "supabase";
+      return "duplicate";
     } catch (error) {
       console.log("GitHub OIDC to Supabase unavailable; using local GitHub inbox: " + String(error));
     }
@@ -364,6 +365,7 @@ for (const item of searches) {
     };
     const saved = await saveRecord(payload);
     if (saved === "supabase") savedSupabase++;
+    else if (saved === "duplicate") skipped++;
     else savedGitHub++;
   }
 }
