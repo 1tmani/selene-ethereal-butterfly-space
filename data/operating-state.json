@@ -111,5 +111,54 @@
     "local_fallback_candidates": 0,
     "new_prospect_rows_net": 2,
     "new_raw_signal_rows": 3
+  },
+  "tinyfish_monitors": [
+    {
+      "id": "84ce7767-aca4-4bd7-a78f-349ba06e71aa",
+      "name": "Selene D2C Funding & Growth Signals",
+      "schedule": "CRON_TZ=Asia/Kolkata 0 9 * * *",
+      "status": "active"
+    },
+    {
+      "id": "fe0a2ce8-d5b2-4f7c-b1f6-390ac48bc9d4",
+      "name": "Selene MT5 Prop Technology Partnerships",
+      "schedule": "CRON_TZ=Asia/Kolkata 15 9 * * *",
+      "status": "active"
+    },
+    {
+      "id": "6fd2203f-14a9-4da3-9bf2-faa700c74802",
+      "name": "Selene Prop Firm Affiliate Opportunities",
+      "schedule": "CRON_TZ=Asia/Kolkata 30 9 * * *",
+      "status": "active"
+    }
+  ],
+  "resource_budget": {
+    "tinyfish_wallet_usd": 4.841,
+    "tinyfish_auto_reload": "off/unconfigured",
+    "tinyfish_free_routes": [
+      "Hobby Search $0/query",
+      "Hobby Fetch $0/URL"
+    ],
+    "tinyfish_monitor_rate_usd": 0.005,
+    "tinyfish_daily_monitor_budget_usd": 0.015,
+    "firecrawl_remaining_credits": 833,
+    "firecrawl_plan_credits": 1000,
+    "policy": "Free sources first; no top-up; no deep research/FastPass/paid browser or agent actions without prepayment or explicit approval."
+  },
+  "pipeline_snapshot": {
+    "prospects": 46,
+    "partner_applications": 0,
+    "affiliate_links": 5,
+    "vault_orders": 0,
+    "site_events": 16,
+    "site_events_are_not_unique_visitors": true
+  },
+  "next_product_experiment": {
+    "name": "Pocket Page + QR Kit",
+    "price_usd": 1,
+    "audience": "Creators, freelancers, small businesses",
+    "delivery": "Client-side mini-page, contact card and QR export",
+    "api_cost_policy": "Browser-side generation; no paid API calls",
+    "status": "hypothesis; prototype after first Vault checkout end-to-end test"
   }
 }
