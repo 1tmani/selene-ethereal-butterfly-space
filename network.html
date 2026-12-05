@@ -278,7 +278,7 @@ $('service-feed').addEventListener('click',async e=>{
  const {error}=await supabase.from('network_service_inquiries').insert({service_listing_id:b.dataset.contactService,buyer_user_id:session.user.id,provider_user_id:b.dataset.provider,brief:clean});
  b.disabled=false;
  if(error){setStatus('service-status',error.code==='23505'?'You have already contacted this provider about this listing.':'Request could not be sent: '+error.message);return}
- setStatus('service-status','Introduction request sent privately to the provider.');
+ setStatus('service-status','Introduction request sent privately to the provider.');window.SeleneAnalytics?.track('service_inquiry_submitted');
 });
 $('service-inquiries').addEventListener('click',async e=>{
  const message=e.target.closest('[data-message-user]');if(message){beginMessage(message.dataset.messageUser,message.dataset.messageName||'member');return}
@@ -314,7 +314,7 @@ async function loadReferral(){
  if(error){setStatus('ref-status',error.message);return}
  if(!data){const created=await supabase.from('network_referral_codes').insert({owner_user_id:session.user.id}).select('code').single();data=created.data;error=created.error}
  if(error){setStatus('ref-status',error.message);return}
- $('ref-link').value=location.origin+location.pathname+'?ref='+encodeURIComponent(data.code);
+ $('ref-link').value=location.origin+location.pathname+'?ref='+encodeURIComponent(data.code)+'&utm_source=member_referral';
  const [{count:referrals},{data:rewards}]=await Promise.all([
   supabase.from('network_referral_events').select('id',{count:'exact',head:true}).eq('referrer_user_id',session.user.id),
   supabase.from('network_reward_ledger').select('points,status').eq('user_id',session.user.id)
@@ -340,7 +340,7 @@ async function attributePendingReferral(){
  }
  localStorage.removeItem('selene_pending_referral');
  if(data?.attributed){
-  setStatus('ref-status','Referral recorded. Eligibility is reviewed manually; no automatic reward is issued.');
+  setStatus('ref-status','Referral recorded. Eligibility is reviewed manually; no automatic reward is issued.');window.SeleneAnalytics?.track('referral_attributed');
  }else if(data?.reason==='self_referral'){
   setStatus('ref-status','Your own invite link cannot refer your account.');
  }else if(data?.reason==='already_attributed'){
@@ -349,7 +349,7 @@ async function attributePendingReferral(){
   setStatus('ref-status','Referral link could not be matched. No reward was issued.');
  }
 }
-$('copy-ref').addEventListener('click',async()=>{if(!$('ref-link').value){setStatus('ref-status','Sign in to generate your personal invite link.');return}try{await navigator.clipboard.writeText($('ref-link').value);setStatus('ref-status','Invite link copied. Sign-ups are attributed once per account; community points require manual review.')}catch{$('ref-link').select();setStatus('ref-status','Select and copy the link manually.')}});
+$('copy-ref').addEventListener('click',async()=>{if(!$('ref-link').value){setStatus('ref-status','Sign in to generate your personal invite link.');return}try{await navigator.clipboard.writeText($('ref-link').value);setStatus('ref-status','Invite link copied. Sign-ups are attributed once per account; community points require manual review.');window.SeleneAnalytics?.track('referral_link_copied')}catch{$('ref-link').select();setStatus('ref-status','Select and copy the link manually.')}});
 const sparks=['Create a tiny portfolio piece and share the process.','Interview someone whose work you admire.','Publish one useful insight from your current project.','Offer a 20-minute skill swap with another creator.','Turn a recurring problem into a simple digital tool.','Find one independent business that could use your skills.','Write a short guide that makes a difficult topic clearer.','Invite a thoughtful collaborator into your next experiment.'];
 const dayKey='selene_daily_spark_'+new Date().toISOString().slice(0,10);let used=localStorage.getItem(dayKey);
 if(used){$('spark-result').textContent=used;$('spark-button').disabled=true;$('spark-button').textContent="Today's spark revealed"}
