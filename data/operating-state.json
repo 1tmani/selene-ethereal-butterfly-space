@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-05",
+  "repository": "1tmani/selene-ethereal-butterfly-space",
+  "branch": "main",
+  "supabase_project_ref": "twvizbytajcehvfeephj",
+  "current_engines": {
+    "website_conversion": "active",
+    "organic_acquisition": "active",
+    "qualified_customer_discovery": "active",
+    "affiliate_partner_research": "active",
+    "resilience_and_recovery": "active"
+  },
+  "failover": {
+    "primary_discovery": "Google News RSS and Bing News RSS",
+    "optional_fallback": "Firecrawl, only when RSS returns fewer than two results",
+    "primary_storage": "Supabase selene_prospect_pipeline",
+    "storage_fallback": "GitHub data/prospect-inbox.json",
+    "deduplication": [
+      "source_url",
+      "company_name+category"
+    ]
+  },
+  "constraints": {
+    "no_paid_topups": true,
+    "no_paid_enrichment": true,
+    "no_unsolicited_bulk_outreach": true,
+    "no_dns_or_domain_changes_without_approval": true
+  },
+  "handover": "Read docs/OPERATING-CONTROL.md, latest reports, prospect inbox, Supabase pipeline, and latest Vercel deployment before continuing."
+}
