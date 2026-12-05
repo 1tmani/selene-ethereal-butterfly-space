@@ -8,6 +8,8 @@ The website guide widget is deployed and uses selene-site-guide. It has a curate
 
 Create a Resend account: https://resend.com/signup
 
+Resend currently lists a $0 Free plan with 3,000 emails per month and a 100-email daily limit. Keep pay-as-you-go / overages disabled and do not upgrade. See https://resend.com/pricing.
+
 Add and verify the sending domain: https://resend.com/domains
 
 Use the domain: seleneetherealbutterfly.space
@@ -36,7 +38,7 @@ After the secrets are saved, submit one test signup with an email address you co
 Create a Gemini API key in Google AI Studio:
 https://aistudio.google.com/app/apikey
 
-Use a free-tier project if Google offers one to your account. Do not enable billing or paid usage for this setup.
+Gemini 3.5 Flash-Lite has a published Free Tier. Use it only if your Google AI Studio project is eligible for free API access. Do not enable billing or paid usage for this setup; if Google denies free-tier access, leave the guide on its built-in FAQ fallback.
 
 In the same Supabase Edge Function secrets page, add:
 
