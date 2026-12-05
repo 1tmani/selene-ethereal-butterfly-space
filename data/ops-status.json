@@ -1,6 +1,6 @@
 {
   "product": "Selene Ops Sentinel",
-  "checked_at": "2026-12-05T17:25:45+00:00",
+  "checked_at": "2026-12-05T17:42:30+00:00",
   "base_url": "https://www.seleneetherealbutterfly.space",
   "pages": [
     {
@@ -100,7 +100,9 @@
     }
   ],
   "sitemap_ok": true,
-  "issues": [],
-  "health": "healthy",
+  "issues": [
+    "/: multiple H1 headings (2); use one primary page heading"
+  ],
+  "health": "needs_attention",
   "note": "Automated HTTP and HTML checks only. This does not measure visitors, conversions, rankings, or revenue."
 }
