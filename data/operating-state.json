@@ -70,5 +70,46 @@
   "raw_research_archive": "data/raw-source-signals.json",
   "prospect_inbox": "data/prospect-inbox.json",
   "worker_policy": "Only recent named-company signals with direct publisher URLs enter the prospect inbox; generic lists/reviews stay in raw archive.",
-  "workflow_write_policy": "GitHub Actions workers fetch/rebase/retry before pushing shared repository updates."
+  "workflow_write_policy": "GitHub Actions workers fetch/rebase/retry before pushing shared repository updates.",
+  "utility_vault": {
+    "route": "/vault.html",
+    "product": "prop_payout_passport_v1",
+    "price_usd": 1,
+    "payment_chain": "Solana mainnet",
+    "payment_status": "deployed_edge_functions_pending_live_end_to_end_test",
+    "website_deployment": "dpl_5VJ8uFPoSd5CFmQnxGBCNdWwMSJh",
+    "website_deployment_state": "READY",
+    "production_alias": "www.seleneetherealbutterfly.space",
+    "partner_model": "two_sided_referral_pilot",
+    "approved_referral_programs": [
+      "FTMO Global",
+      "FundedSquad"
+    ],
+    "approved_but_payout_route_unverified": [
+      "AWeber"
+    ],
+    "researched_partner_candidates": [
+      "Goat Funded Perps"
+    ],
+    "no_customer_orders_yet": true
+  },
+  "research_resilience": {
+    "ingest_function": "selene-prospect-ingest",
+    "authentication": "GitHub Actions OIDC JWT",
+    "repository": "1tmani/selene-ethereal-butterfly-space",
+    "branch": "main",
+    "workflow": ".github/workflows/selene-customer-research.yml",
+    "primary_sources": [
+      "Google News RSS",
+      "Bing News RSS"
+    ],
+    "optional_provider": "Firecrawl",
+    "fallback_storage": "data/prospect-inbox.json",
+    "last_verified_run": "2026-12-05",
+    "last_verified_run_status": "success",
+    "candidates_sent_to_supabase": 4,
+    "local_fallback_candidates": 0,
+    "new_prospect_rows_net": 2,
+    "new_raw_signal_rows": 3
+  }
 }
