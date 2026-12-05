@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07101d">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="description" content="Discover an independent creator on Selene Network.">
+<link rel="canonical" href="https://www.seleneetherealbutterfly.space/creator.html">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Selene Network">
+<meta property="og:title" content="Creator profile | Selene Network">
+<meta property="og:description" content="Discover independent creators and collaborators on Selene Network.">
+<meta property="og:url" content="https://www.seleneetherealbutterfly.space/creator.html">
+<meta name="twitter:card" content="summary">
+<title>Creator profile | Selene Network</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07101d;--panel:#122139c9;--line:#8be7f544;--text:#eff8ff;--muted:#a9bbcf;--cyan:#8be7f5;--violet:#b79aff;--gold:#f1d08c}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--text);font:15px/1.65 'DM Sans',sans-serif;background:radial-gradient(ellipse at 15% 0%,#1b486477,transparent 35%),radial-gradient(ellipse at 90% 20%,#4b2d6766,transparent 32%),var(--bg)}
+a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}.shell{width:min(920px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);gap:12px}.brand{font:700 15px 'Space Grotesk';letter-spacing:.1em}.sigil{color:var(--cyan);font-size:24px;margin-right:8px}.nav a{font-size:13px;color:var(--muted)}.hero{padding:62px 0 30px}.eyebrow{color:var(--cyan);font-size:10px;font-weight:800;letter-spacing:.22em;text-transform:uppercase}.hero h1{font:clamp(38px,7vw,64px)/1.04 'Space Grotesk';letter-spacing:-.05em;margin:12px 0}.hero h1 span{background:linear-gradient(100deg,#fff,var(--cyan),var(--violet));color:transparent;background-clip:text}.panel{padding:clamp(20px,5vw,38px);border:1px solid var(--line);border-radius:24px;background:linear-gradient(145deg,#14243bd9,#0a1729e8);box-shadow:0 22px 70px #0007,inset 0 0 60px #8be7f50a;backdrop-filter:blur(18px)}.pill,.tag{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:5px 10px;color:#c9e7f6;font-size:11px;margin:3px}.headline{font:22px 'Space Grotesk';color:#dff7ff;margin:16px 0 8px}.bio{color:#c3d1df;white-space:pre-wrap;overflow-wrap:anywhere}.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.links a,.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 15px;border:1px solid var(--line);border-radius:10px;background:#12243a;color:var(--cyan);font-weight:700}.btn{cursor:pointer}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}.muted{color:var(--muted);font-size:13px}.status{min-height:24px;color:var(--cyan);margin-top:12px}.empty{padding:25px;text-align:center;border:1px dashed var(--line);border-radius:14px;color:var(--muted)}.footer{padding:28px 0;color:var(--muted);font-size:12px;text-align:center}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="nav"><div class="brand"><span class="sigil">✧</span>SELENE NETWORK</div><a href="/network.html">← Explore the network</a></header>
+<main>
+<section class="hero"><div class="eyebrow">Independent people · Shared possibilities</div><h1>Meet a <span>creator.</span></h1><p class="muted">A public profile shared by its creator and approved for discovery on Selene Network.</p></section>
+<section class="panel" id="profile" aria-live="polite"><div class="empty">Loading creator profile…</div></section>
+<div class="actions"><a class="btn" href="/network.html">Explore Selene Network</a><button class="btn" id="share" type="button" hidden>Copy profile link</button></div>
+<div class="status" id="status" role="status" aria-live="polite"></div>
+</main>
+<footer class="footer">Only creator-approved public profile details appear here. Private account details are not displayed.</footer>
+</div>
+<script type="module">
+import {createClient} from 'https://esm.sh/@supabase/supabase-js@2';
+const supabase=createClient('https://twvizbytajcehvfeephj.supabase.co','sb_publishable_C9a6_KaYJqTCgvnQ13ys2w_WqDCsMr4');
+const $=id=>document.getElementById(id);
+const escapeHtml=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const handle=new URLSearchParams(location.search).get('handle')?.trim().toLowerCase()||'';
+function showEmpty(message){$('profile').innerHTML='<div class="empty">'+escapeHtml(message)+'</div>'}
+function safeLinks(value){
+ if(!Array.isArray(value))return [];
+ return value.map(item=>{try{const url=new URL(String(item));return url.protocol==='https:'?url:null}catch{return null}}).filter(Boolean);
+}
+async function load(){
+ if(!/^[a-z0-9_]{3,24}$/.test(handle)){showEmpty('This profile link is incomplete or invalid. Browse the network to discover creators.');return}
+ const {data,error}=await supabase.from('network_creator_profiles')
+  .select('handle,display_name,headline,bio,categories,links,country_code')
+  .eq('handle',handle).eq('is_published',true).maybeSingle();
+ if(error){showEmpty('The creator directory is temporarily unavailable. Please try again later.');return}
+ if(!data){showEmpty('This profile is not public yet. It may still be under review, or the link may be outdated.');return}
+ document.title=data.display_name+' | Selene Network';
+ const categories=Array.isArray(data.categories)?data.categories:[];
+ const links=safeLinks(data.links);
+ $('profile').innerHTML=
+  '<div class="eyebrow">Verified public listing · Selene Network</div>'+
+  '<h1>'+escapeHtml(data.display_name)+'</h1>'+
+  (data.handle?'<span class="tag">@'+escapeHtml(data.handle)+'</span>':'')+
+  (data.country_code?'<span class="tag">'+escapeHtml(data.country_code)+'</span>':'')+
+  '<div class="headline">'+escapeHtml(data.headline)+'</div>'+
+  '<p class="bio">'+escapeHtml(data.bio)+'</p>'+
+  (categories.length?'<div>'+categories.map(x=>'<span class="pill">'+escapeHtml(x)+'</span>').join('')+'</div>':'')+
+  (links.length?'<div class="links">'+links.map((url,i)=>'<a href="'+escapeHtml(url.href)+'" target="_blank" rel="noopener noreferrer">External link '+(i+1)+' ↗</a>').join('')+'</div>':'');
+ $('share').hidden=false;
+}
+$('share').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(location.href);$('status').textContent='Profile link copied.'}catch{$('status').textContent='Copy this page address from your browser to share the profile.'}});
+load();
+</script>
+<script defer src="/selene-analytics.js"></script>
+</body>
+</html>
