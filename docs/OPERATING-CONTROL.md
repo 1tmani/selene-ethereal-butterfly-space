@@ -102,3 +102,13 @@ Three search monitors are active on the existing USD 4.856 wallet. Their baselin
 - The Prop Payout Passport is a narrow first product for prop traders, not a million-user product by itself.
 - Next broad-market hypothesis: a one-dollar Pocket Page + QR Kit for creators, freelancers and small businesses. Free browser-side preview; $1 one-time unlock for an exportable mini-page, contact card and QR assets. Keep generation local to avoid API cost; use partner links for optional hosting, email, payments and print services. Prototype only after the current Solana checkout receives a full end-to-end test.
 - For any external research/tool action sold through the site, require customer payment before provider spend; show the price and output scope first, cap provider cost, use free Hobby sources first, and never expose API keys.
+
+
+## Free API and lead-source resource lab (2026-12-05)
+Official provider pages were checked through TinyFish Hobby Fetch. These are free-tier opportunities, not yet connected to Selene's backend; no account was created and no API key was requested or stored.
+- Context.dev: 1,000 credits/month, no card; search, scraping, crawl, map, monitor and company/people data APIs. Official pricing: `https://www.context.dev/pricing`.
+- Spicrawl: free beta with 1,000 monthly credits, no card; 1 credit plain scrape, 3 JS render, 8 browser; failed requests cost zero. Official docs: `https://docs.spicrawl.com`.
+- APIFreaks: 10,000 credits on signup, no card; 100+ first-party APIs across 20+ categories, including commodity prices, currency, domain, IP, screenshots and web scraping. Official signup: `https://apifreaks.com/signup`.
+- Mantis AI: public India funded-startup list and provider-advertised 500 one-time free credits on signup, no card. Treat as an optional lead source, not an approved Selene partner.
+- Lightning AI: free CPU workspace, up to 80 GPU hours after phone verification and 5 free credits. Use only if cloud compute becomes necessary; the user is tablet-first.
+- The Vault's free-resource section now links these providers. This is a directory, not a live API integration. Before connecting an API, create a provider account only with user approval, verify current quota/terms, store keys server-side, and use the provider only after cost/usage controls are implemented.
