@@ -76,6 +76,7 @@ def main():
             if len(p.description)<70: issues.append(f"{path}: meta description is missing or too short")
             if not p.viewport: issues.append(f"{path}: missing mobile viewport")
             if p.h1<1: issues.append(f"{path}: missing H1")
+            if p.h1>1: issues.append(f"{path}: multiple H1 headings ({p.h1}); use one primary page heading")
             if p.duplicate_ids: issues.append(f"{path}: duplicate IDs {p.duplicate_ids[:5]}")
             for href in p.links:
                 if href.startswith("/") and not href.startswith("//"):
