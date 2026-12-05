@@ -1,6 +1,6 @@
 # Selene Ops Sentinel
 
-Checked: 2026-12-05T18:38+00:00 UTC
+Checked: 2026-12-05T18:40+00:00 UTC
 
 **Health:** needs_attention
 
@@ -11,6 +11,8 @@ Checked: 2026-12-05T18:38+00:00 UTC
 - [200] /business.html — title: Selene Business Studio | Ecommerce Audits & Automation; mobile viewport: True
 - [200] /software.html — title: Selene Engine | Prop Firm Software; mobile viewport: True
 - [200] /network.html — title: ; mobile viewport: True
+- [200] /space.html — title: ; mobile viewport: True
+- [200] /insights/ai-agent-control-gap-2026.html — title: ; mobile viewport: True
 
 ## Navigation audit
 - Repository source links: 10
@@ -24,9 +26,7 @@ Checked: 2026-12-05T18:38+00:00 UTC
 - Source target: present — /static-vs-trailing-drawdown-prop-firm.html
 - Source target: present — /vault.html
 - Source target: present — /xauusd-mt5-prop-firm-checklist.html
-- Live route: [200] /insights/ai-agent-control-gap-2026.html
 - Live route: [200] /network-dashboard.html
-- Live route: [200] /space.html
 - Live route: [200] /vault.html
 
 ## Domain routing
@@ -50,5 +50,9 @@ Checked: 2026-12-05T18:38+00:00 UTC
 
 ## Issues
 - /network.html: missing title
+- /space.html: missing first-party analytics client
+- /space.html: missing title
+- /insights/ai-agent-control-gap-2026.html: missing first-party analytics client
+- /insights/ai-agent-control-gap-2026.html: missing title
 
 This report measures technical reachability and source structure only. It does not claim visitor counts, search rankings, leads, conversions or revenue.

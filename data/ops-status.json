@@ -1,7 +1,7 @@
 {
   "product": "Selene Ops Sentinel",
-  "checked_at": "2026-12-05T18:38:49+00:00",
-  "source_commit": "d8e3cbf89ce129bd2e169e0680865d413161c547",
+  "checked_at": "2026-12-05T18:40:55+00:00",
+  "source_commit": "4fc8a093c8f122ffcc6a9516b3047a6a033037a3",
   "base_url": "https://www.seleneetherealbutterfly.space",
   "apex_domain": {
     "url": "https://seleneetherealbutterfly.space/",
@@ -88,6 +88,32 @@
       "h1_count": 1,
       "internal_links": 6,
       "duplicate_ids": []
+    },
+    {
+      "path": "/space.html",
+      "url": "https://www.seleneetherealbutterfly.space/space.html",
+      "http_status": 200,
+      "final_url": "https://www.seleneetherealbutterfly.space/space.html",
+      "title": "",
+      "description_length": 116,
+      "canonical": "https://www.seleneetherealbutterfly.space/space.html",
+      "mobile_viewport": true,
+      "h1_count": 1,
+      "internal_links": 3,
+      "duplicate_ids": []
+    },
+    {
+      "path": "/insights/ai-agent-control-gap-2026.html",
+      "url": "https://www.seleneetherealbutterfly.space/insights/ai-agent-control-gap-2026.html",
+      "http_status": 200,
+      "final_url": "https://www.seleneetherealbutterfly.space/insights/ai-agent-control-gap-2026.html",
+      "title": "",
+      "description_length": 165,
+      "canonical": "https://www.seleneetherealbutterfly.space/insights/ai-agent-control-gap-2026.html",
+      "mobile_viewport": true,
+      "h1_count": 1,
+      "internal_links": 3,
+      "duplicate_ids": []
     }
   ],
   "source_internal_links": [
@@ -130,17 +156,7 @@
   ],
   "live_internal_links": [
     {
-      "path": "/insights/ai-agent-control-gap-2026.html",
-      "http_status": 200,
-      "error": null
-    },
-    {
       "path": "/network-dashboard.html",
-      "http_status": 200,
-      "error": null
-    },
-    {
-      "path": "/space.html",
       "http_status": 200,
       "error": null
     },
@@ -183,7 +199,11 @@
   ],
   "sitemap_ok": true,
   "issues": [
-    "/network.html: missing title"
+    "/network.html: missing title",
+    "/space.html: missing first-party analytics client",
+    "/space.html: missing title",
+    "/insights/ai-agent-control-gap-2026.html: missing first-party analytics client",
+    "/insights/ai-agent-control-gap-2026.html: missing title"
   ],
   "warnings": [
     "Apex domain serves different page content from www. Domain assignment needs owner review; no DNS change was made."
