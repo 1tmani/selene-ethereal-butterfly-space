@@ -26,6 +26,14 @@ Exactly three ChatGPT scheduled tasks are enabled: Autonomous Revenue Builder, A
 ## Production/source drift
 The 2026-12-05 Ops Sentinel report showed live /network.html and /space.html without titles, and missing analytics on /space.html and the AI-agent insight page. Current source files contain titles and load `/selene-analytics.js`. Treat this as production/source drift until a newer deployment is live and public routes are rechecked. Do not add duplicate title or analytics tags.
 
+## Referral attribution status (read-only audit)
+- Supabase Edge Function `network-referral-attribute` is ACTIVE, version 1, with JWT verification enabled.
+- `network.html` invokes the function after an authenticated session when a pending invite code exists in local storage.
+- Referral code, referral event and reward ledger tables exist with RLS enabled. A unique constraint on `referred_user_id` prevents multiple referral attributions per account.
+- Current row counts: referral codes 0, referral events 0, reward ledger 0.
+- The endpoint records attribution as `pending`; it does not issue rewards. Self-referrals are rejected.
+- Keep rewards and payouts disabled. Before activation, add/verify account-abuse controls, qualification rules, admin review, idempotency and published terms; run end-to-end tests.
+
 ## Chat 8 change
 - Branch: `chat-8/creator-onboarding-final-v2`.
 - Commit: `e12a90cd6ce3a72f4809746a99aef82c3363d257`.
