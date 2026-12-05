@@ -1,6 +1,6 @@
 {
   "product": "Selene Ops Sentinel",
-  "checked_at": "2026-12-05T16:54:18+00:00",
+  "checked_at": "2026-12-05T17:02:50+00:00",
   "base_url": "https://www.seleneetherealbutterfly.space",
   "pages": [
     {
@@ -24,6 +24,19 @@
       "title": "XAUUSD Prop Firm Rules: 9 Checks Before You Pay | Selene Prop",
       "description_length": 155,
       "canonical": "https://www.seleneetherealbutterfly.space/xauusd-mt5-prop-firm-checklist.html",
+      "mobile_viewport": true,
+      "h1_count": 1,
+      "internal_links": 0,
+      "duplicate_ids": []
+    },
+    {
+      "path": "/static-vs-trailing-drawdown-prop-firm.html",
+      "url": "https://www.seleneetherealbutterfly.space/static-vs-trailing-drawdown-prop-firm.html",
+      "http_status": 200,
+      "final_url": "https://www.seleneetherealbutterfly.space/static-vs-trailing-drawdown-prop-firm.html",
+      "title": "Static vs Trailing Drawdown: Prop-Firm Rules Explained | Selene",
+      "description_length": 162,
+      "canonical": "https://www.seleneetherealbutterfly.space/static-vs-trailing-drawdown-prop-firm.html",
       "mobile_viewport": true,
       "h1_count": 1,
       "internal_links": 0,

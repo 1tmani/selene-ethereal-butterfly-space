@@ -1,12 +1,13 @@
 # Selene Ops Sentinel
 
-Checked: 2026-12-05T16:54+00:00 UTC
+Checked: 2026-12-05T17:02+00:00 UTC
 
 **Health:** healthy
 
 ## Production pages
 - [200] / — title: Selene Prop Intelligence | Free Trials, Prop Offers & Risk Tools; mobile viewport: True
 - [200] /xauusd-mt5-prop-firm-checklist.html — title: XAUUSD Prop Firm Rules: 9 Checks Before You Pay | Selene Prop; mobile viewport: True
+- [200] /static-vs-trailing-drawdown-prop-firm.html — title: Static vs Trailing Drawdown: Prop-Firm Rules Explained | Selene; mobile viewport: True
 - [200] /business.html — title: Selene Business Studio | Ecommerce Audits & Automation; mobile viewport: True
 
 ## Internal links
