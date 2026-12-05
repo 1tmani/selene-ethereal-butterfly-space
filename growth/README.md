@@ -30,3 +30,9 @@ Traffic, customer acquisition, SEO, creator recruitment and partnerships.
 
 ## Handoff format
 Every department should report: completed work, exact repository paths/commit links, verification status, blockers, and the next actionable task.
+
+
+## Latest growth assets
+- `growth/ACQUISITION-ENGINE.md`: zero-budget weekly acquisition cadence and funnel metrics.
+- `growth/DISTRIBUTION-PROSPECTS.md`: sourced organic channels and constraints.
+- `growth/FOUNDER-DISTRIBUTION-DRAFTS.md`: transparent drafts for Indie Hackers, X and LinkedIn; not published.
