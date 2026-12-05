@@ -42,6 +42,12 @@ Act as Selene's operations and technical development lead. Coordinate product in
 - Verified RLS is enabled on both messaging tables and policies restrict reads and inserts to conversation participants.
 - Verification limits: no authenticated two-account end-to-end test has been run; no block/report/moderation or attachment support exists; production website deployment has not been confirmed.
 
+## Release verification update
+
+- Checked the linked Vercel production project `selene_omega_final_fixed`: latest recorded production deployment is READY but points to older commit `b3c1e53ea11a2f19d8d51c4e27a6ff62de82c812`.
+- Attempted a production deployment of current main commit `891dfb0873cbb85960332e1d7e4b46de4e8aa774`. Vercel rejected the request with HTTP 402, quota `api-deployments-free-per-day`, retry after 24 hours. No project plan, billing, or security settings were changed.
+- Current source and database changes remain committed/applied; the public production site does not yet include the latest Network changes.
+
 ## Priority queue
 ### P0 — Integrity and release readiness
 - Inspect all existing Network SQL migrations and RLS policies before schema changes.
