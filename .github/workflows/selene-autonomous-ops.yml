@@ -13,6 +13,12 @@ on:
       - "software.html"
       - "xauusd-mt5-prop-firm-checklist.html"
       - "static-vs-trailing-drawdown-prop-firm.html"
+      - "network.html"
+      - "network-dashboard.html"
+      - "space.html"
+      - "insights/**"
+      - "sitemap.xml"
+      - "robots.txt"
       - "*.css"
       - "*.js"
 
