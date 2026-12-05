@@ -71,7 +71,7 @@ async function loadCreatorDirectory(){
  const {data,error}=await supabase.from('network_creator_profiles').select('user_id,handle,display_name,headline,bio,categories,links,country_code').eq('is_published',true).order('created_at',{ascending:false}).limit(30);
  if(error){target.innerHTML='<div class="empty">Creator directory unavailable.</div>';return}
  if(!data?.length){target.innerHTML='<div class="empty">No public creator profiles yet.</div>';return}
- target.innerHTML=data.map(p=>'<article class="card"><span class="pill">'+safe((p.categories||[]).join(', ')||'Creator')+'</span><h3>'+safe(p.display_name)+'</h3><p>'+safe(p.headline)+'</p><p>'+safe(p.bio)+'</p>'+(p.handle?'<span class="tag">@'+safe(p.handle)+'</span>':'')+(p.country_code?'<span class="tag">'+safe(p.country_code)+'</span>':'')+'</article>').join('');
+ target.innerHTML=data.map(p=>'<article class="card"><span class="pill">'+safe((p.categories||[]).join(', ')||'Creator')+'</span><h3>'+(p.handle?'<a href="/creator.html?handle='+encodeURIComponent(p.handle)+'">'+safe(p.display_name)+'</a>':safe(p.display_name))+'</h3><p>'+safe(p.headline)+'</p><p>'+safe(p.bio)+'</p>'+(p.handle?'<span class="tag">@'+safe(p.handle)+'</span>':'')+(p.country_code?'<span class="tag">'+safe(p.country_code)+'</span>':'')+'</article>').join('');
 }
 async function loadServices(){
  const target=$('service-feed');if(!target)return;
@@ -80,8 +80,8 @@ async function loadServices(){
  if(!data?.length){target.innerHTML='<div class="empty">No approved services yet. Submit the first listing.</div>';return}
  const ids=[...new Set(data.map(x=>x.owner_user_id))];
  const {data:profiles}=await supabase.from('network_creator_profiles').select('user_id,display_name,handle').in('user_id',ids);
- const names=new Map((profiles||[]).map(p=>[p.user_id,p.display_name+(p.handle?' · @'+p.handle:'')]));
- target.innerHTML=data.map(x=>'<article class="post"><b>'+safe(x.category)+' · '+safe(names.get(x.owner_user_id)||'Independent professional')+'</b><h3>'+safe(x.title)+'</h3><p>'+safe(x.description)+'</p><small class="muted">'+safe(x.pricing_model==='quote'?'Request a quote':(x.price_minor===null?'Price on request':(x.price_minor/100).toFixed(2)+' '+x.currency+(x.pricing_model==='hourly'?' / hour':'')))+'</small></article>').join('');
+ const names=new Map((profiles||[]).map(p=>[p.user_id,{displayName:p.display_name,handle:p.handle}]));
+ target.innerHTML=data.map(x=>{const owner=names.get(x.owner_user_id);const ownerLabel=owner?.handle?'<a href="/creator.html?handle='+encodeURIComponent(owner.handle)+'">'+safe(owner.displayName)+'</a>':safe(owner?.displayName||'Independent professional');return '<article class="post"><b>'+safe(x.category)+' · '+ownerLabel+'</b><h3>'+safe(x.title)+'</h3><p>'+safe(x.description)+'</p><small class="muted">'+safe(x.pricing_model==='quote'?'Request a quote':(x.price_minor===null?'Price on request':(x.price_minor/100).toFixed(2)+' '+x.currency+(x.pricing_model==='hourly'?' / hour':'')))+'</small></article>'}).join('');
 }
 async function loadPosts(){
  const feed=$('post-feed');setStatus('feed-status','Loading shared posts…');
