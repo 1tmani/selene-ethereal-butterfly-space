@@ -44,7 +44,7 @@ In the same Supabase Edge Function secrets page, add:
 |---|---|
 | GEMINI_API_KEY | Your Google AI Studio API key |
 
-The function defaults to gemini-3.8-flash. The key stays server-side in Supabase and is never placed in the public website.
+The function defaults to gemini-3.5-flash-lite, Google's stable lower-cost Flash-Lite model with a published free tier. Do not enable billing; free-tier quotas and availability are controlled by Google. The key stays server-side in Supabase and is never placed in the public website.
 
 Then open the live homepage and test the floating Ask Selene Guide assistant with questions about membership, rewards, payments and Business Studio services.
 
