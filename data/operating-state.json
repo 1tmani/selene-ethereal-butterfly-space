@@ -130,6 +130,12 @@
       "name": "Selene Prop Firm Affiliate Opportunities",
       "schedule": "CRON_TZ=Asia/Kolkata 30 9 * * *",
       "status": "active"
+    },
+    {
+      "id": "6208abb7-3566-4443-ae5d-d9984430965b",
+      "name": "Selene Free Resource & API Credits Watch",
+      "schedule": "CRON_TZ=Asia/Kolkata 45 9 * * *",
+      "status": "active"
     }
   ],
   "resource_budget": {
@@ -140,10 +146,11 @@
       "Hobby Fetch $0/URL"
     ],
     "tinyfish_monitor_rate_usd": 0.005,
-    "tinyfish_daily_monitor_budget_usd": 0.015,
+    "tinyfish_daily_monitor_budget_usd": 0.02,
     "firecrawl_remaining_credits": 833,
     "firecrawl_plan_credits": 1000,
-    "policy": "Free sources first; no top-up; no deep research/FastPass/paid browser or agent actions without prepayment or explicit approval."
+    "policy": "Free sources first; no top-up; no deep research/FastPass/paid browser or agent actions without prepayment or explicit approval.",
+    "tinyfish_monitor_count": 4
   },
   "pipeline_snapshot": {
     "prospects": 46,
@@ -160,5 +167,42 @@
     "delivery": "Client-side mini-page, contact card and QR export",
     "api_cost_policy": "Browser-side generation; no paid API calls",
     "status": "hypothesis; prototype after first Vault checkout end-to-end test"
-  }
+  },
+  "free_resource_providers": [
+    {
+      "name": "Context.dev",
+      "free_quota": "1,000 credits/month",
+      "no_card": true,
+      "official_url": "https://www.context.dev/pricing",
+      "status": "verified offer; account not created"
+    },
+    {
+      "name": "Spicrawl",
+      "free_quota": "1,000 credits/month during beta",
+      "no_card": true,
+      "official_url": "https://docs.spicrawl.com",
+      "status": "verified offer; account not created"
+    },
+    {
+      "name": "APIFreaks",
+      "free_quota": "10,000 signup credits",
+      "no_card": true,
+      "official_url": "https://apifreaks.com/signup",
+      "status": "verified offer; account not created"
+    },
+    {
+      "name": "Mantis AI",
+      "free_quota": "500 one-time credits advertised",
+      "no_card": true,
+      "official_url": "https://mantisai.in/funded-startups-india",
+      "status": "public lead-source; account not created"
+    },
+    {
+      "name": "Lightning AI",
+      "free_quota": "5 credits and up to 80 GPU hours after phone verification",
+      "no_card": true,
+      "official_url": "https://lightning.ai/docs/platform/build/ai-studio",
+      "status": "verified offer; account not created"
+    }
+  ]
 }
