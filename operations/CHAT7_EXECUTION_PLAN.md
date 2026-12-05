@@ -1,0 +1,55 @@
+# Chat 7 — Selene Operations & Engineering Plan
+
+Last updated: 2026-12-06
+
+## Operating role
+Act as Selene's operations and technical development lead. Coordinate product integrity, engineering, growth, partnerships and research as one portfolio. Prefer small, reversible, testable changes. Preserve the existing brand, routes, assets and working functionality.
+
+## Repository baseline
+- Repository: `1tmani/selene-ethereal-butterfly-space`
+- Branch: `main`
+- Public website: https://www.seleneetherealbutterfly.space/
+- Main entry points: `index.html`, `network.html`, `network-dashboard.html`, `business.html`, `software.html`, `vault.html`, `space.html`, `guide.html`, `space-guide.html`.
+- Selene Network uses Supabase project `twvizbytajcehvfeephj` with a public publishable key in the browser. Never expose service-role credentials or private secrets.
+- Existing Network page implements member authentication, moderated posts/comments, reactions, creator profile submissions, approved service listings, referral-code creation, and a daily creative prompt.
+- Owner workspace checks the server-managed `app_metadata.role = admin` claim and provides moderation queues for posts, comments, creators, services, and referral/reward records.
+
+## Chat 7 code-audit findings
+1. The referral query parameter is saved in browser local storage as `selene_pending_referral`, but the inspected Network page does not consume that value to create a referral-attribution event. Referral links/codes exist; end-to-end attribution is not yet verified.
+2. Referral rewards are correctly described as inactive pending attribution and fraud controls. Keep rewards disabled.
+3. Creator profiles are submitted unpublished and require owner review. Preserve this moderation boundary.
+4. Service listings are submitted with pending status and only published listings appear in the public directory. Preserve this moderation boundary.
+5. The owner workspace says access is protected by Supabase app metadata and database RLS. Verify the actual database policies before adding any new private tables or actions.
+6. Private messaging is not present in the inspected public Network page or owner workspace. Treat it as a new feature, not an existing live capability.
+7. The previous Vercel quota blocker is recorded in earlier handoff notes. A source commit is not proof of deployment; independently verify production after any future release.
+
+## Priority queue
+### P0 — Integrity and release readiness
+- Inspect all existing Network SQL migrations and RLS policies before schema changes.
+- Confirm owner-role enforcement, profile privacy, and service/post moderation policies.
+- Run route/link, mobile layout, console, form-validation and accessibility checks.
+- Keep built, configured, tested, deployed and production-verified as separate statuses.
+
+### P1 — Network completion
+- Finish referral attribution with server-side validation, self-referral prevention, duplicate protection, event auditability and abuse review. Do not enable rewards until the full lifecycle and public terms are verified.
+- Design private messaging only with participant-scoped RLS, block/report controls, abuse limits, retention rules and safe notification behavior.
+- Complete creator profile review and searchable service discovery.
+- Define storefront product, seller, fulfillment, refunds and support models before enabling transactions.
+
+### P2 — Growth and revenue
+- Improve useful SEO pages and internal discovery without thin or duplicate content.
+- Maintain a sourced partner register: official programme, eligibility, contact source, status, personal link/code, terms verification and follow-up state.
+- Prepare outreach drafts only; do not send without approval.
+- Test buyer demand for a clearly scoped digital deliverable before building payment complexity.
+- Count only verified analytics events and conversions.
+
+### P3 — Selene Prop and Space Network
+- Maintain dated, official-source prop-firm research and clearly label estimates/simulations.
+- Keep account provisioning, checkout, rewards and payout claims disabled until integrations, terms, eligibility and fulfillment are verified.
+- Preserve Space Network tools and validate source freshness, units, coordinates and error states.
+
+## Autonomy and safety boundaries
+- Routine reversible code and documentation changes in this repository may proceed without repeated approval.
+- No spending, billing changes, external messages, applications, KYC, purchases, financial/legal commitments, credential exposure, trading-account changes, or activation of payments/rewards without explicit approval.
+- Never claim a task is running continuously in the background. Resume work when an active session or scheduled automation invokes it.
+- Report exact paths and commit IDs, tests actually run, deployment state, blockers and next priority.
