@@ -25,6 +25,17 @@ The Selene website is a multi-area static web experience for creator opportuniti
 | `guide.html` | Website-wide product and technical handbook |
 | `space-guide.html` | Space Network technical field guide |
 
+## Selene Network growth workflows
+
+- Public service directory with moderation before publication.
+- Private service inquiries routed to the listing owner, with provider-side status updates and a rolling inquiry limit.
+- Member referral links with one-time account attribution and conversion analytics.
+- Referral qualification and non-cash community points require explicit owner review; points are not redeemable and no payout flow is enabled.
+- Owner workspace includes referral review, points review, service moderation and customer inquiry visibility.
+- Network member blocking, private reports and server-side message throttling are enforced in Supabase.
+
+These are implemented workflows, not evidence of active customers, earnings, commissions or production website deployment.
+
 ## Implementation notes
 
 - Public pages are primarily HTML, CSS and browser JavaScript.
