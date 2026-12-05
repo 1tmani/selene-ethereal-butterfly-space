@@ -1,0 +1,51 @@
+{
+  "product": "Selene Ops Sentinel",
+  "checked_at": "2026-12-05T16:54:18+00:00",
+  "base_url": "https://www.seleneetherealbutterfly.space",
+  "pages": [
+    {
+      "path": "/",
+      "url": "https://www.seleneetherealbutterfly.space/",
+      "http_status": 200,
+      "final_url": "https://www.seleneetherealbutterfly.space/",
+      "title": "Selene Prop Intelligence | Free Trials, Prop Offers & Risk Tools",
+      "description_length": 178,
+      "canonical": "https://www.seleneetherealbutterfly.space/",
+      "mobile_viewport": true,
+      "h1_count": 2,
+      "internal_links": 0,
+      "duplicate_ids": []
+    },
+    {
+      "path": "/xauusd-mt5-prop-firm-checklist.html",
+      "url": "https://www.seleneetherealbutterfly.space/xauusd-mt5-prop-firm-checklist.html",
+      "http_status": 200,
+      "final_url": "https://www.seleneetherealbutterfly.space/xauusd-mt5-prop-firm-checklist.html",
+      "title": "XAUUSD Prop Firm Rules: 9 Checks Before You Pay | Selene Prop",
+      "description_length": 155,
+      "canonical": "https://www.seleneetherealbutterfly.space/xauusd-mt5-prop-firm-checklist.html",
+      "mobile_viewport": true,
+      "h1_count": 1,
+      "internal_links": 0,
+      "duplicate_ids": []
+    },
+    {
+      "path": "/business.html",
+      "url": "https://www.seleneetherealbutterfly.space/business.html",
+      "http_status": 200,
+      "final_url": "https://www.seleneetherealbutterfly.space/business.html",
+      "title": "Selene Business Studio | Ecommerce Audits & Automation",
+      "description_length": 150,
+      "canonical": "https://www.seleneetherealbutterfly.space/business.html",
+      "mobile_viewport": true,
+      "h1_count": 1,
+      "internal_links": 0,
+      "duplicate_ids": []
+    }
+  ],
+  "internal_links": [],
+  "sitemap_ok": true,
+  "issues": [],
+  "health": "healthy",
+  "note": "Automated HTTP and HTML checks only. This does not measure visitors, conversions, rankings, or revenue."
+}
