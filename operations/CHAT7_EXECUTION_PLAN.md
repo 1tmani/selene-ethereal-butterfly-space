@@ -23,6 +23,15 @@ Act as Selene's operations and technical development lead. Coordinate product in
 6. Private messaging is not present in the inspected public Network page or owner workspace. Treat it as a new feature, not an existing live capability.
 7. The previous Vercel quota blocker is recorded in earlier handoff notes. A source commit is not proof of deployment; independently verify production after any future release.
 
+## Chat 7 implementation update
+
+- Added `supabase/functions/network-referral-attribute/index.ts` and deployed Edge Function `network-referral-attribute` (active, version 1, JWT verification enabled).
+- Updated `network.html` to retain a referral code from the landing URL and submit it after the member has an authenticated session.
+- The endpoint validates the user JWT server-side, resolves the referral code using server credentials, rejects self-referrals, and inserts a single pending attribution event. The database unique index on `referred_user_id` prevents multiple referral attributions for one account.
+- Referral events remain pending. No rewards, cash, prizes, credits or payouts are issued or enabled by this change.
+- Source commits: `5de43084cd28e62ad1105d5fa4daf96c6c70c021` (function source), `7ea5c2127c449132bc3134166eb3e58abf9061b3` (Network integration).
+- Verification: Supabase reports the Edge Function active at version 1 with JWT verification enabled; the deployed function source was returned by the Supabase control plane. End-to-end browser signup/referral testing and production website deployment have not yet been verified.
+
 ## Priority queue
 ### P0 — Integrity and release readiness
 - Inspect all existing Network SQL migrations and RLS policies before schema changes.
