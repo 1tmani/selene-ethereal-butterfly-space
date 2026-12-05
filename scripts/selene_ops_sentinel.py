@@ -7,7 +7,7 @@ from html.parser import HTMLParser
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://www.seleneetherealbutterfly.space"
-PAGES = ["/", "/xauusd-mt5-prop-firm-checklist.html", "/business.html"]
+PAGES = ["/", "/xauusd-mt5-prop-firm-checklist.html", "/static-vs-trailing-drawdown-prop-firm.html", "/business.html"]
 UA = "SeleneOpsSentinel/1.0 (+https://www.seleneetherealbutterfly.space)"
 
 class Audit(HTMLParser):
