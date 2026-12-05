@@ -29,3 +29,7 @@ Traffic, customer acquisition, SEO, creator recruitment and partnerships.
 
 ## Handoff format
 Every department should report: completed work, exact repository paths/commit links, verification status, blockers, and the next actionable task.
+
+- Added `growth/ACQUISITION-ENGINE.md`: zero-budget audience focus, acquisition cadence and measurable funnel.
+- Added `growth/DISTRIBUTION-PROSPECTS.md`: researched community and launch-channel prospects with source links and no implied partnerships.
+- Added `growth/FOUNDER-DISTRIBUTION-DRAFTS.md`: transparent, unpublished founder post drafts for X, LinkedIn and maker communities.
