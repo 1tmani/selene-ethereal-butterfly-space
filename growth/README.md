@@ -29,3 +29,5 @@ Traffic, customer acquisition, SEO, creator recruitment and partnerships.
 
 ## Handoff format
 Every department should report: completed work, exact repository paths/commit links, verification status, blockers, and the next actionable task.
+
+- Added `growth/CREATOR-RETENTION-AND-TRUST.md`: creator activation/retention roadmap, live Supabase RLS and analytics audit, and the verified creator self-publication policy fix.
