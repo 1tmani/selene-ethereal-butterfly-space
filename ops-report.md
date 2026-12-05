@@ -1,6 +1,6 @@
 # Selene Ops Sentinel
 
-Checked: 2026-12-05T19:16+00:00 UTC
+Checked: 2026-12-05T19:17+00:00 UTC
 
 **Health:** needs_attention
 
@@ -15,9 +15,10 @@ Checked: 2026-12-05T19:16+00:00 UTC
 - [200] /insights/ai-agent-control-gap-2026.html — title: ; mobile viewport: True
 
 ## Navigation audit
-- Repository source links: 12
+- Repository source links: 13
 - Live production links: 10
 - Source target: present — /business.html
+- Source target: present — /ecommerce-storefront-audit-checklist.html
 - Source target: present — /guide.html
 - Source target: present — /insights/ai-agent-control-gap-2026.html
 - Source target: present — /network-dashboard.html
