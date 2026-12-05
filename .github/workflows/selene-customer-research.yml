@@ -1,5 +1,10 @@
 name: Selene Customer Research
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/discover-prospects.mjs"
+      - ".github/workflows/selene-customer-research.yml"
   schedule:
     - cron: "30 2 * * *"
   workflow_dispatch:

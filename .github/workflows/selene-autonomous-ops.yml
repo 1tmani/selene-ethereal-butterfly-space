@@ -8,6 +8,13 @@ on:
     paths:
       - "scripts/selene_ops_sentinel.py"
       - ".github/workflows/selene-autonomous-ops.yml"
+      - "index.html"
+      - "business.html"
+      - "software.html"
+      - "xauusd-mt5-prop-firm-checklist.html"
+      - "static-vs-trailing-drawdown-prop-firm.html"
+      - "*.css"
+      - "*.js"
 
 permissions:
   contents: write
