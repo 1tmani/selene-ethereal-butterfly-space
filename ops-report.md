@@ -1,6 +1,6 @@
 # Selene Ops Sentinel
 
-Checked: 2026-12-05T17:02+00:00 UTC
+Checked: 2026-12-05T17:17+00:00 UTC
 
 **Health:** healthy
 
@@ -12,6 +12,15 @@ Checked: 2026-12-05T17:02+00:00 UTC
 
 ## Internal links
 - No additional root-relative links found.
+
+## Client assets
+- [200] /selene-experience.css
+- [200] /selene-guide.js
+- [200] /selene-analytics.js
+
+## Public Edge Function preflight
+- [200] selene-site-guide
+- [200] selene-site-analytics
 
 ## Sitemap
 - Valid
