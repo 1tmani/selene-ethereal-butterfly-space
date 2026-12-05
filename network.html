@@ -357,7 +357,7 @@ $('spark-button').addEventListener('click',()=>{if(localStorage.getItem(dayKey))
 $('year').textContent=new Date().getFullYear();
 const refParam=new URLSearchParams(location.search).get('ref');if(refParam)localStorage.setItem('selene_pending_referral',refParam);
 const {data:{session:initialSession}}=await supabase.auth.getSession();session=initialSession;authUi();if(session){await loadReferral();await attributePendingReferral();await loadInbox();await loadServiceInquiries()}await Promise.all([loadPosts(),loadCreatorDirectory(),loadServices()]);
-supabase.auth.onAuthStateChange(async(_event,nextSession)=>{session=nextSession;authUi();activeConversation=null;pendingRecipient=null;activeOtherUser=null;if(session){await loadReferral();await attributePendingReferral();await loadInbox();await loadServiceInquiries()}else{ $('conversation-list').innerHTML='<div class="empty">Sign in to view your inbox.</div>';$('message-thread').innerHTML='<div class="empty">Your private messages will appear here.</div>';$('message-text').disabled=true;$('message-send').disabled=true; }});
+supabase.auth.onAuthStateChange(async(_event,nextSession)=>{session=nextSession;authUi();activeConversation=null;pendingRecipient=null;activeOtherUser=null;if(session){await loadReferral();await attributePendingReferral();await loadInbox();await loadServiceInquiries()}else{ $('conversation-list').innerHTML='<div class="empty">Sign in to view your inbox.</div>';$('message-thread').innerHTML='<div class="empty">Your private messages will appear here.</div>';$('message-text').disabled=true;$('message-send').disabled=true;await loadServiceInquiries(); }});
 </script>
 <script defer src="/selene-analytics.js"></script>
 </body></html>
