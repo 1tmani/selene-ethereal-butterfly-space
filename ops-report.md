@@ -1,8 +1,8 @@
 # Selene Ops Sentinel
 
-Checked: 2026-12-05T17:25+00:00 UTC
+Checked: 2026-12-05T17:42+00:00 UTC
 
-**Health:** healthy
+**Health:** needs_attention
 
 ## Production pages
 - [200] / — title: Selene Prop Intelligence | Free Trials, Prop Offers & Risk Tools; mobile viewport: True
@@ -27,6 +27,6 @@ Checked: 2026-12-05T17:25+00:00 UTC
 - Valid
 
 ## Issues
-- None detected.
+- /: multiple H1 headings (2); use one primary page heading
 
 This report measures technical reachability and basic page structure only. It does not claim visitor counts, search rankings, leads, conversions or revenue.

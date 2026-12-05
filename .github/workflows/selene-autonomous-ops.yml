@@ -5,6 +5,7 @@ on:
     - cron: "30 3 * * *"
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - "scripts/selene_ops_sentinel.py"
       - ".github/workflows/selene-autonomous-ops.yml"
