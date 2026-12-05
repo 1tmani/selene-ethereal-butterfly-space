@@ -68,6 +68,10 @@ def main():
             row.update({"title":title,"description_length":len(p.description),"canonical":p.canonical,
                         "mobile_viewport":p.viewport,"h1_count":p.h1,"internal_links":0,
                         "duplicate_ids":p.duplicate_ids})
+            if 'id="selene-guide"' not in html: issues.append(f"{path}: missing Selene Guide widget")
+            if 'selene-analytics.js' not in html: issues.append(f"{path}: missing first-party analytics client")
+            if path=="/" and "PREVIEW ONLY" not in html: issues.append("Homepage: reward preview disclosure missing")
+            if path=="/business.html" and "Landing Page Launch Pack" not in html: issues.append("Business Studio: landing-page offer missing")
             if not title: issues.append(f"{path}: missing title")
             if len(p.description)<70: issues.append(f"{path}: meta description is missing or too short")
             if not p.viewport: issues.append(f"{path}: missing mobile viewport")
