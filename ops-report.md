@@ -9,6 +9,7 @@ Checked: 2026-12-05T17:17+00:00 UTC
 - [200] /xauusd-mt5-prop-firm-checklist.html — title: XAUUSD Prop Firm Rules: 9 Checks Before You Pay | Selene Prop; mobile viewport: True
 - [200] /static-vs-trailing-drawdown-prop-firm.html — title: Static vs Trailing Drawdown: Prop-Firm Rules Explained | Selene; mobile viewport: True
 - [200] /business.html — title: Selene Business Studio | Ecommerce Audits & Automation; mobile viewport: True
+- [200] /software.html — title: Selene Engine | Prop Firm Software; mobile viewport: True
 
 ## Internal links
 - No additional root-relative links found.
