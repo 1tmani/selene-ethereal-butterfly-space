@@ -71,7 +71,7 @@ function xmlAttribute(block, tag, attribute) {
   const expression = new RegExp("<" + tag + "\\b([^>]*)>", "i");
   const match = block.match(expression);
   if (!match) return "";
-  const attr = new RegExp(attribute + '=["\\']([^"\\']+)["\\']', "i").exec(match[1]);
+  const attr = new RegExp(attribute + "=[\"']([^\"']+)[\"']", "i").exec(match[1]);
   return attr ? attr[1] : "";
 }
 
