@@ -39,8 +39,10 @@
 <article class="card"><div class="icon">🌱</div><h3>Founder Garden</h3><p>Early-stage founders can share ideas, seek feedback, find partners and publish launch updates.</p><span class="tag">Startups</span><span class="tag">Partnerships</span></article>
 <article class="card"><div class="icon">🌐</div><h3>Open Communities</h3><p>Topic-based spaces for learning, culture, technology, design, business, gaming and more.</p><span class="tag">Global</span><span class="tag">Member-led</span></article>
 </div></section>
-<section id="community"><div class="head"><div><div class="eyebrow">A place for voices</div><h2>Community signal.</h2></div><p>Post a public idea or question in this local preview. Shared, cross-device publishing will be enabled when the community database and moderation controls are connected.</p></div><div class="split"><div class="panel"><h3>Leave a message</h3><p class="muted">Introduce a project, ask a question or share a useful discovery.</p><input class="field" id="post-name" maxlength="40" placeholder="Display name"><select class="field" id="post-space"><option>General</option><option>Creators</option><option>Freelance</option><option>Research</option><option>Founders</option><option>Marketplace</option></select><textarea class="field" id="post-text" maxlength="500" placeholder="What would you like the network to know?"></textarea><button class="btn" id="post-submit">Publish preview post</button><div class="status" id="post-status" aria-live="polite"></div><div class="fine">Preview posts stay in this browser only. Do not share private information.</div></div><div class="panel"><h3>Latest community notes</h3><p class="muted">A sample feed to preview the interaction layout.</p><div class="feed" id="post-feed"><div class="post"><b>Selene Network · Welcome</b><p>What are you building, learning or looking for this month?</p></div><div class="post"><b>Creator Constellation · Collaboration</b><p>Share a portfolio and describe the kind of project you want to collaborate on.</p></div></div></div></div></section>
-<section id="creators"><div class="head"><div><div class="eyebrow">Build with us</div><h2>Creator & partner circle.</h2></div><p>Creators can introduce their work, refer relevant people and propose useful network spaces. No paid placement is promised.</p></div><div class="split"><div class="panel"><h3>Creator introduction</h3><p class="muted">Tell the network what you make and what kind of collaboration you seek.</p><div class="row"><input class="field" id="creator-name" maxlength="60" placeholder="Name / studio"><input class="field" id="creator-email" type="email" maxlength="120" placeholder="Contact email"></div><select class="field" id="creator-niche"><option>Art & design</option><option>Writing & media</option><option>Software & AI</option><option>Research & education</option><option>Marketing & growth</option><option>Commerce & products</option><option>Other</option></select><textarea class="field" id="creator-about" maxlength="500" placeholder="Your work, links and collaboration idea"></textarea><button class="btn" id="creator-submit">Save introduction preview</button><div class="status" id="creator-status" aria-live="polite"></div></div><div class="panel"><h3>Referral constellation</h3><p class="muted">Invite a creator or collaborator using your own share link. Referral tracking and rewards will only become active after server-side attribution and anti-abuse checks are implemented.</p><input class="field" id="ref-link" readonly><button class="btn ghost" id="copy-ref">Copy network link</button><div class="status" id="ref-status" aria-live="polite"></div><p class="fine">No referral earnings or gifts are guaranteed. Any future rewards will have published eligibility and redemption rules.</p></div></div></section>
+<section id="community"><div class="head"><div><div class="eyebrow">A place for voices</div><h2>Community signal.</h2></div><p>Create an account to publish ideas, join discussions and build a visible creator profile. New posts enter moderation before appearing publicly.</p></div>
+<div class="panel" id="member-access"><h3>Member access</h3><p class="muted">Sign in or create a free account to use the shared network.</p><div class="row"><input class="field" id="auth-email" type="email" maxlength="180" autocomplete="email" placeholder="Email address"><input class="field" id="auth-password" type="password" minlength="8" autocomplete="current-password" placeholder="Password (8+ characters)"></div><div class="actions"><button class="btn" id="auth-signin">Sign in</button><button class="btn ghost" id="auth-signup">Create free account</button><button class="btn ghost" id="auth-signout" hidden>Sign out</button></div><div class="status" id="auth-status" aria-live="polite">Connecting securely…</div><div class="fine">Use a real email address. If email confirmation is enabled, verify your inbox before signing in.</div></div>
+<div class="split"><div class="panel"><h3>Publish to the network</h3><p class="muted">Introduce a project, ask a question or share a useful discovery.</p><select class="field" id="post-space"><option value="general">General</option><option value="creators">Creators</option><option value="freelance">Freelance</option><option value="research">Research</option><option value="founders">Founders</option><option value="marketplace">Marketplace</option><option value="technology">Technology</option><option value="education">Education</option></select><textarea class="field" id="post-text" maxlength="1500" placeholder="What would you like the network to know?"></textarea><button class="btn" id="post-submit">Submit for review</button><div class="status" id="post-status" aria-live="polite"></div><div class="fine">Posts are reviewed before public display. Never publish private information.</div></div><div class="panel"><div class="head"><div><h3>Latest community posts</h3><p class="muted">Shared public posts from Selene members.</p></div><button class="btn ghost" id="feed-refresh">Refresh</button></div><div class="feed" id="post-feed"><div class="post"><b>Selene Network · Welcome</b><p>What are you building, learning or looking for this month?</p></div></div><div class="status" id="feed-status" aria-live="polite"></div></div></div></section>
+<section id="creators"><div class="head"><div><div class="eyebrow">Build with us</div><h2>Creator & partner circle.</h2></div><p>Create a public-facing professional profile and share a referral link. Your private email is never displayed on your public profile.</p></div><div class="split"><div class="panel"><h3>Creator profile</h3><p class="muted">Your profile stays unpublished until you choose to publish it from a future review flow.</p><input class="field" id="creator-name" maxlength="60" placeholder="Display name / studio"><div class="row"><input class="field" id="creator-handle" maxlength="24" placeholder="Public handle (optional)"><input class="field" id="creator-headline" maxlength="120" placeholder="What do you do?"></div><select class="field" id="creator-niche"><option>Art & design</option><option>Writing & media</option><option>Software & AI</option><option>Research & education</option><option>Marketing & growth</option><option>Commerce & products</option><option>Other</option></select><textarea class="field" id="creator-about" maxlength="1200" placeholder="Your work, experience and collaboration interests"></textarea><input class="field" id="creator-links" maxlength="500" placeholder="Portfolio / website URLs, separated by commas (optional)"><button class="btn" id="creator-submit">Save creator profile</button><div class="status" id="creator-status" aria-live="polite"></div></div><div class="panel"><h3>Referral constellation</h3><p class="muted">Your personal invite code is stored in the network database. Reward eligibility and gifts remain disabled until the attribution and fraud-review system is launched with published terms.</p><input class="field" id="ref-link" readonly placeholder="Sign in to generate your invite link"><button class="btn ghost" id="copy-ref">Copy network link</button><div class="status" id="ref-status" aria-live="polite"></div><p class="fine">No earnings, cash prizes or referral credits are guaranteed.</p></div></div></section>
 <section id="opportunities"><div class="head"><div><div class="eyebrow">Skills meet real needs</div><h2>Opportunity exchange.</h2></div><p>Example categories for the network's future service directory. Listings below are illustrative, not verified providers or active job offers.</p></div><div class="directory">
 <article class="card"><span class="pill">Creative</span><h3>Brand & visual design</h3><p>Identity systems, packaging, social creatives, illustrations and product mockups.</p></article>
 <article class="card"><span class="pill">Technology</span><h3>Websites & automation</h3><p>Landing pages, ecommerce, integrations, dashboards and workflow automation.</p></article>
@@ -52,22 +54,102 @@
 <section id="rewards"><div class="head"><div><div class="eyebrow">A little discovery ritual</div><h2>Daily spark.</h2></div><p>A free, playful surprise that can reveal a community prompt or creator feature. This is not a lottery, wager, cash prize or paid chance game.</p></div><div class="panel drawbox"><div class="wheel">✧</div><h3>Reveal today's spark</h3><p class="muted">One free reveal per browser per day. The result is a creative prompt, not money or a redeemable reward.</p><div class="prize" id="spark-result">Your next idea awaits.</div><button class="btn" id="spark-button">Reveal my spark ✨</button><div class="status" id="spark-status" aria-live="polite"></div></div></section>
 <footer class="footer"><div class="footerrow"><span>© <span id="year"></span> Selene Network · A growing independent ecosystem.</span><span><a href="/">Selene Prop Intelligence</a> · <a href="#spaces">Explore spaces</a></span></div><p class="fine">This page is an early interactive concept. Posts and introductions are stored only in this browser preview. Global profiles, messaging, payments, referrals, moderation and rewards require connected backend services and published terms. No financial, employment or earnings outcome is promised.</p></footer>
 </div>
-<script>
+<script type="module">
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+const SUPABASE_URL='https://twvizbytajcehvfeephj.supabase.co';
+const SUPABASE_KEY='sb_publishable_C9a6_KaYJqTCgvnQ13ys2w_WqDCsMr4';
+const supabase=createClient(SUPABASE_URL,SUPABASE_KEY);
 const $=id=>document.getElementById(id);
-const safe=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const feedKey='selene_network_preview_posts_v1',creatorKey='selene_network_creator_preview_v1';
-function read(k){try{return JSON.parse(localStorage.getItem(k)||'[]')}catch{return []}}
-function save(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch{return false}}
-function renderPosts(){const posts=read(feedKey);if(!posts.length)return; $('post-feed').innerHTML=posts.slice(0,8).map(p=>'<div class="post"><b>'+safe(p.name)+' · '+safe(p.space)+' · '+safe(p.time)+'</b><p>'+safe(p.text)+'</p></div>').join('')}
-$('post-submit').addEventListener('click',()=>{const name=$('post-name').value.trim()||'Guest',text=$('post-text').value.trim(),space=$('post-space').value;if(text.length<3){$('post-status').textContent='Write a little more before publishing.';return}const posts=read(feedKey);posts.unshift({name,space,text,time:new Date().toLocaleString()});if(!save(feedKey,posts)){ $('post-status').textContent='Browser storage is unavailable.';return}$('post-text').value='';$('post-status').textContent='Preview post saved on this device.';renderPosts()});
-$('creator-submit').addEventListener('click',()=>{const name=$('creator-name').value.trim(),email=$('creator-email').value.trim(),about=$('creator-about').value.trim();if(!name||!/^\S+@\S+\.\S+$/.test(email)||about.length<8){$('creator-status').textContent='Add a name, valid email and a short introduction.';return}const items=read(creatorKey);items.unshift({name,email,niche:$('creator-niche').value,about,created:new Date().toISOString()});if(save(creatorKey,items)){$('creator-status').textContent='Introduction saved in this browser preview. It has not been submitted to Selene.';$('creator-about').value=''}else $('creator-status').textContent='Browser storage is unavailable.'});
-const ref=new URLSearchParams(location.search).get('ref');const base=location.origin+location.pathname;$('ref-link').value=base+(ref?'?ref='+encodeURIComponent(ref):'?ref=YOUR-CREATOR-CODE');
-$('copy-ref').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('ref-link').value);$('ref-status').textContent='Link copied. Replace YOUR-CREATOR-CODE with your assigned code when referral tracking launches.'}catch{$('ref-link').select();$('ref-status').textContent='Select and copy the link manually.'}});
+const safe=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let session=null;
+const spaceNames={general:'General',creators:'Creators',freelance:'Freelance',research:'Research',founders:'Founders',marketplace:'Marketplace',technology:'Technology',education:'Education'};
+function setStatus(id,msg){const el=$(id);if(el)el.textContent=msg}
+function authUi(){const signed=!!session;$('auth-signin').hidden=signed;$('auth-signup').hidden=signed;$('auth-signout').hidden=!signed;$('auth-status').textContent=signed?'Signed in as '+(session.user.email||'Selene member')+'. Shared network features are enabled.':'Sign in or create a free account to publish and save your profile.'}
+async function loadPosts(){
+ const feed=$('post-feed');setStatus('feed-status','Loading shared posts…');
+ const {data:posts,error}=await supabase.from('network_posts').select('id,author_id,space,body,created_at').eq('status','published').order('created_at',{ascending:false}).limit(25);
+ if(error){feed.innerHTML='<div class="empty">The shared feed is temporarily unavailable. Please refresh shortly.</div>';setStatus('feed-status',error.message);return}
+ if(!posts?.length){feed.innerHTML='<div class="empty">No public posts yet. Be among the first to contribute.</div>';setStatus('feed-status','');return}
+ const ids=[...new Set(posts.map(p=>p.author_id))];
+ const [{data:profiles},{data:reactions}]=await Promise.all([
+  supabase.from('network_creator_profiles').select('user_id,display_name,handle').in('user_id',ids),
+  supabase.from('network_post_reactions').select('post_id').in('post_id',posts.map(p=>p.id))
+ ]);
+ const names=new Map((profiles||[]).map(p=>[p.user_id,p.display_name+(p.handle?' · @'+p.handle:'')]));
+ const counts={};(reactions||[]).forEach(r=>counts[r.post_id]=(counts[r.post_id]||0)+1);
+ feed.innerHTML=posts.map(p=>'<article class="post"><b>'+safe(names.get(p.author_id)||'Selene member')+' · '+safe(spaceNames[p.space]||p.space)+' · '+safe(new Date(p.created_at).toLocaleDateString())+'</b><p>'+safe(p.body)+'</p><div class="actions"><button class="btn ghost" data-like="'+safe(p.id)+'">♡ '+(counts[p.id]||0)+' support</button></div><div class="row"><input class="field" data-comment="'+safe(p.id)+'" maxlength="1000" placeholder="Write a thoughtful comment"><button class="btn ghost" data-comment-send="'+safe(p.id)+'">Comment</button></div></article>').join('');
+ setStatus('feed-status','Showing '+posts.length+' public posts.');
+}
+async function handleAuth(kind){
+ const email=$('auth-email').value.trim(),password=$('auth-password').value;
+ if(!/^\S+@\S+\.\S+$/.test(email)||password.length<8){setStatus('auth-status','Enter a valid email and a password with at least 8 characters.');return}
+ setStatus('auth-status',kind==='signup'?'Creating your account…':'Signing in…');
+ const result=kind==='signup'
+  ? await supabase.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname}})
+  : await supabase.auth.signInWithPassword({email,password});
+ if(result.error){setStatus('auth-status',result.error.message);return}
+ session=result.data.session;
+ if(kind==='signup'&&!session){setStatus('auth-status','Account created. Check your email to confirm the address, then sign in.');return}
+ authUi();setStatus('auth-status','Signed in. Your shared network account is ready.');await loadReferral();
+}
+$('auth-signin').addEventListener('click',()=>handleAuth('signin'));
+$('auth-signup').addEventListener('click',()=>handleAuth('signup'));
+$('auth-signout').addEventListener('click',async()=>{const {error}=await supabase.auth.signOut();if(error){setStatus('auth-status',error.message);return}session=null;authUi();setStatus('auth-status','You are signed out.');$('ref-link').value='';});
+$('post-submit').addEventListener('click',async()=>{
+ if(!session){setStatus('post-status','Sign in before submitting a post.');return}
+ const body=$('post-text').value.trim(),space=$('post-space').value;
+ if(body.length<3){setStatus('post-status','Write at least 3 characters.');return}
+ const {error}=await supabase.from('network_posts').insert({author_id:session.user.id,space,body,status:'pending'});
+ if(error){setStatus('post-status',error.message);return}
+ $('post-text').value='';setStatus('post-status','Submitted successfully. Your post is in the moderation queue.');
+});
+$('feed-refresh').addEventListener('click',loadPosts);
+$('post-feed').addEventListener('click',async e=>{
+ const like=e.target.closest('[data-like]');if(like){
+  if(!session){setStatus('feed-status','Sign in to support a post.');return}
+  const postId=like.dataset.like;
+  const {data:existing,error:readError}=await supabase.from('network_post_reactions').select('id').eq('post_id',postId).eq('user_id',session.user.id).maybeSingle();
+  if(readError){setStatus('feed-status',readError.message);return}
+  const result=existing?await supabase.from('network_post_reactions').delete().eq('id',existing.id):await supabase.from('network_post_reactions').insert({post_id:postId,user_id:session.user.id,reaction:'support'});
+  if(result.error)setStatus('feed-status',result.error.message);else await loadPosts();
+  return;
+ }
+ const send=e.target.closest('[data-comment-send]');if(send){
+  if(!session){setStatus('feed-status','Sign in to comment.');return}
+  const postId=send.dataset.commentSend,input=$('post-feed').querySelector('[data-comment="'+postId+'"]'),body=input?.value.trim()||'';
+  if(body.length<2){setStatus('feed-status','Write a little more before commenting.');return}
+  const {error}=await supabase.from('network_comments').insert({post_id:postId,author_id:session.user.id,body,status:'pending'});
+  setStatus('feed-status',error?error.message:'Comment submitted for moderation.');if(!error)input.value='';
+ }
+});
+$('creator-submit').addEventListener('click',async()=>{
+ if(!session){setStatus('creator-status','Sign in before saving a creator profile.');return}
+ const display_name=$('creator-name').value.trim(),handle=$('creator-handle').value.trim().toLowerCase(),headline=$('creator-headline').value.trim(),bio=$('creator-about').value.trim(),niche=$('creator-niche').value;
+ const linksRaw=$('creator-links').value.split(',').map(x=>x.trim()).filter(Boolean);
+ if(display_name.length<1||bio.length<8){setStatus('creator-status','Add a display name and at least 8 characters about your work.');return}
+ if(handle&&!/^[a-z0-9_]{3,24}$/.test(handle)){setStatus('creator-status','Handle must be 3–24 characters: lowercase letters, numbers or underscores.');return}
+ const links=[];for(const value of linksRaw){try{const u=new URL(value);if(u.protocol!=='https:')throw new Error();links.push(u.toString())}catch{setStatus('creator-status','Use complete HTTPS links separated by commas.');return}}
+ const {error}=await supabase.from('network_creator_profiles').upsert({user_id:session.user.id,display_name,handle:handle||null,headline,bio,categories:[niche],links,is_published:false},{onConflict:'user_id'});
+ setStatus('creator-status',error?error.message:'Creator profile saved privately. Public publishing will follow the review workflow.');
+});
+async function loadReferral(){
+ if(!session)return;
+ let {data,error}=await supabase.from('network_referral_codes').select('code').eq('owner_user_id',session.user.id).maybeSingle();
+ if(error){setStatus('ref-status',error.message);return}
+ if(!data){const created=await supabase.from('network_referral_codes').insert({owner_user_id:session.user.id}).select('code').single();data=created.data;error=created.error}
+ if(error){setStatus('ref-status',error.message);return}
+ $('ref-link').value=location.origin+location.pathname+'?ref='+encodeURIComponent(data.code);
+ setStatus('ref-status','Your unique invite code is ready. Referral rewards are not active yet.');
+}
+$('copy-ref').addEventListener('click',async()=>{if(!$('ref-link').value){setStatus('ref-status','Sign in to generate your personal invite link.');return}try{await navigator.clipboard.writeText($('ref-link').value);setStatus('ref-status','Invite link copied. Attribution and rewards are not yet activated.')}catch{$('ref-link').select();setStatus('ref-status','Select and copy the link manually.')}});
 const sparks=['Create a tiny portfolio piece and share the process.','Interview someone whose work you admire.','Publish one useful insight from your current project.','Offer a 20-minute skill swap with another creator.','Turn a recurring problem into a simple digital tool.','Find one independent business that could use your skills.','Write a short guide that makes a difficult topic clearer.','Invite a thoughtful collaborator into your next experiment.'];
 const dayKey='selene_daily_spark_'+new Date().toISOString().slice(0,10);let used=localStorage.getItem(dayKey);
-if(used){$('spark-result').textContent=used;$('spark-button').disabled=true;$('spark-button').textContent='Today's spark revealed'};
-$('spark-button').addEventListener('click',()=>{if(localStorage.getItem(dayKey)){ $('spark-status').textContent='Your daily spark has already been revealed.';return}const pick=sparks[Math.floor(Math.random()*sparks.length)];$('spark-result').textContent=pick;localStorage.setItem(dayKey,pick);$('spark-button').disabled=true;$('spark-button').textContent='Today's spark revealed';$('spark-status').textContent='A free creative prompt. No purchase, stake or cash prize.'});
-$('year').textContent=new Date().getFullYear();renderPosts();
+if(used){$('spark-result').textContent=used;$('spark-button').disabled=true;$('spark-button').textContent="Today's spark revealed"}
+$('spark-button').addEventListener('click',()=>{if(localStorage.getItem(dayKey)){setStatus('spark-status','Your daily spark has already been revealed.');return}const pick=sparks[Math.floor(Math.random()*sparks.length)];$('spark-result').textContent=pick;localStorage.setItem(dayKey,pick);$('spark-button').disabled=true;$('spark-button').textContent="Today's spark revealed";setStatus('spark-status','A free creative prompt. No purchase, stake or cash prize.')});
+$('year').textContent=new Date().getFullYear();
+const refParam=new URLSearchParams(location.search).get('ref');if(refParam)localStorage.setItem('selene_pending_referral',refParam);
+const {data:{session:initialSession}}=await supabase.auth.getSession();session=initialSession;authUi();if(session)await loadReferral();await loadPosts();
+supabase.auth.onAuthStateChange(async(_event,nextSession)=>{session=nextSession;authUi();if(session)await loadReferral();});
 </script>
 <script defer src="/selene-analytics.js"></script>
 </body></html>
