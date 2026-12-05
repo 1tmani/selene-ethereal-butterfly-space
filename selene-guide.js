@@ -23,6 +23,7 @@
   }
   function openGuide() {
     root.classList.add("open");
+    window.SeleneAnalytics?.track("guide_open");
     toggle.setAttribute("aria-expanded", "true");
     if (!welcomed) {
       addMessage("assistant", "Welcome to Selene. I can guide you through free membership, prop-firm research, XAUUSD and MT5 rules, member rewards, Selene Engine and business services. Ask me what you need.");
@@ -49,6 +50,7 @@
     const question = String(raw || "").trim();
     if (!question || send.disabled) return;
     addMessage("user", question);
+    window.SeleneAnalytics?.track("guide_question");
     history.push({ role: "user", parts: [{ text: question }] });
     while (history.length > 10) history.shift();
     input.value = "";
