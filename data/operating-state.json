@@ -27,5 +27,44 @@
     "no_unsolicited_bulk_outreach": true,
     "no_dns_or_domain_changes_without_approval": true
   },
-  "handover": "Read docs/OPERATING-CONTROL.md, latest reports, prospect inbox, Supabase pipeline, and latest Vercel deployment before continuing."
+  "handover": "Read docs/OPERATING-CONTROL.md, latest reports, prospect inbox, Supabase pipeline, and latest Vercel deployment before continuing.",
+  "affiliate_link_ledger": "public.selene_affiliate_links",
+  "active_affiliate_programs": [
+    {
+      "brand": "FTMO",
+      "status": "approved",
+      "routes": [
+        "Global",
+        "US-specific"
+      ]
+    },
+    {
+      "brand": "FundedSquad",
+      "status": "approved",
+      "routes": [
+        "Personal referral link"
+      ]
+    },
+    {
+      "brand": "AWeber",
+      "status": "approved",
+      "routes": [
+        "Advocate referral link"
+      ]
+    }
+  ],
+  "pending_affiliate_opportunities": [
+    {
+      "brand": "Clarity Traders",
+      "status": "application available",
+      "personal_link": false,
+      "important_rule": "60-second minimum trade hold; no HFT or cross-account hedging"
+    },
+    {
+      "brand": "FundedNext",
+      "status": "researched",
+      "personal_link": false
+    }
+  ],
+  "last_website_refinement": "2026-12-05: added cross-navigation, AWeber advocate disclosure, Clarity Traders application card and FTMO US route."
 }

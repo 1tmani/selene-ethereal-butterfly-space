@@ -9,6 +9,7 @@ This repository and the connected Supabase project are the durable project memor
 - Supabase project: `twvizbytajcehvfeephj` (Asia-Pacific region).
 - Qualified prospect pipeline: `public.selene_prospect_pipeline`.
 - Outreach history: `public.selene_outreach_activity`.
+- Approved and pending affiliate URLs: `public.selene_affiliate_links` (RLS enabled; no public/anon access).
 - Partner leads: `public.selene_partner_leads`.
 - Privacy-minimal traffic events: `public.selene_site_events`.
 - Website health: `data/ops-status.json` and `ops-report.md`.
@@ -52,4 +53,6 @@ At the start of every new conversation or automation run:
 - The repository already has scheduled workflows for operations checks, prop-offer monitoring, customer research and risk-engine tests.
 - The customer research workflow previously required all three credentials (Firecrawl, Supabase URL and Supabase service key), so a missing Firecrawl key stopped the whole lead-discovery run. This has been changed to a free-first RSS fallback and local Git inbox.
 - The www domain is attached to Vercel project `selene_omega_final_fixed`; the apex domain is attached to `the-chrysalis-lounge`. Treat this as a live routing mismatch requiring owner approval before changing domain assignment.
+- FTMO affiliate approval email confirms Global and US tracking URLs; FundedSquad affiliate application acceptance is confirmed; AWeber Advocate welcome email confirms a unique referral URL. These are stored in `selene_affiliate_links` and displayed in the appropriate site sections.
+- Clarity Traders is only a researched application opportunity, not an approved Selene partner. Its official terms require at least 60 seconds per trade and prohibit HFT/hedging; make this caveat prominent.
 - The latest observed operations report showed HTTP 200 for the five primary pages and mobile viewport metadata. It did not measure traffic or conversions.
