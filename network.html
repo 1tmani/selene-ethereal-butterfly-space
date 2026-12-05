@@ -94,7 +94,7 @@ async function loadInbox(){
  list.innerHTML=rows.map(c=>{
   const other=c.participant_one===session.user.id?c.participant_two:c.participant_one;
   const preview=previews.get(c.id);
-  return '<button class="btn ghost" style="width:100%;justify-content:flex-start;margin:4px 0;text-align:left" data-conversation="'+safe(c.id)+'"><span><b>'+safe(profileNameCache.get(other)||'Selene member')+'</b><br><small>'+safe(preview?.body||'Conversation started')+'</small></span></button>';
+  return '<button class="btn ghost" style="width:100%;justify-content:flex-start;margin:4px 0;text-align:left" data-conversation="'+safe(c.id)+'" data-other-user="'+safe(other)+'"><span><b>'+safe(profileNameCache.get(other)||'Selene member')+'</b><br><small>'+safe(preview?.body||'Conversation started')+'</small></span></button>';
  }).join('');
  if(activeConversation&&rows.some(c=>c.id===activeConversation))await openConversation(activeConversation);
 }
