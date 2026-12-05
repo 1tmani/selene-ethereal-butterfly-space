@@ -10,6 +10,30 @@ const FIRECRAWL = "https://api.firecrawl.dev/v1/search";
 const SUPABASE = process.env.SUPABASE_URL;
 const SERVICE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY;
 const FIRECRAWL_KEY = process.env.FIRECRAWL_API_KEY;
+const INGEST_URL = process.env.SELENE_INGEST_URL;
+const ANON_KEY = process.env.SELENE_SUPABASE_ANON_KEY;
+const OIDC_URL = process.env.ACTIONS_ID_TOKEN_REQUEST_URL;
+const OIDC_REQUEST_TOKEN = process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN;
+let oidcTokenPromise = null;
+
+async function getGitHubOidcToken() {
+  if (!OIDC_URL || !OIDC_REQUEST_TOKEN) throw new Error("GitHub Actions OIDC is unavailable.");
+  if (!oidcTokenPromise) {
+    oidcTokenPromise = (async () => {
+      const endpoint = new URL(OIDC_URL);
+      endpoint.searchParams.set("audience", "selene-prospect-ingest");
+      const response = await fetch(endpoint, {
+        headers: { Authorization: "bearer " + OIDC_REQUEST_TOKEN },
+      });
+      if (!response.ok) throw new Error("GitHub OIDC token request returned " + response.status);
+      const data = await response.json();
+      if (!data.value) throw new Error("GitHub OIDC response contained no token.");
+      return data.value;
+    })();
+  }
+  return oidcTokenPromise;
+}
+
 const LEADS_PATH = "data/prospect-inbox.json";
 const RAW_PATH = "data/raw-source-signals.json";
 const MAX_AGE_DAYS = 180;
@@ -229,6 +253,28 @@ async function alreadyExists(companyName, category, sourceUrl) {
 }
 
 async function saveRecord(payload) {
+  if (INGEST_URL && ANON_KEY) {
+    try {
+      const token = await getGitHubOidcToken();
+      const response = await fetch(INGEST_URL, {
+        method: "POST",
+        headers: {
+          apikey: ANON_KEY,
+          Authorization: "Bearer " + token,
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({ records: [payload] }),
+      });
+      if (!response.ok) throw new Error("Secure Supabase ingest returned " + response.status);
+      const result = await response.json();
+      if (Number(result.inserted || 0) > 0 || Number(result.duplicates || 0) > 0) return "supabase";
+      if (Number(result.rejected || 0) > 0) throw new Error("Supabase rejected the prospect record.");
+      return "supabase";
+    } catch (error) {
+      console.log("GitHub OIDC to Supabase unavailable; using local GitHub inbox: " + String(error));
+    }
+  }
+
   if (SUPABASE && SERVICE_KEY) {
     try {
       const response = await fetch(SUPABASE + "/rest/v1/selene_prospect_pipeline?on_conflict=source_url", {
@@ -242,11 +288,12 @@ async function saveRecord(payload) {
         body: JSON.stringify(payload),
       });
       if (response.ok) return "supabase";
-      console.log("Supabase insert unavailable (" + response.status + "); saving to GitHub inbox.");
+      console.log("Direct Supabase insert unavailable (" + response.status + "); saving to GitHub inbox.");
     } catch (error) {
-      console.log("Supabase insert unavailable; saving to GitHub inbox: " + String(error));
+      console.log("Direct Supabase insert unavailable; saving to GitHub inbox: " + String(error));
     }
   }
+
   if (!localLeadUrls.has(payload.source_url)) {
     leadQueue.records.push(payload);
     localLeadUrls.add(payload.source_url);

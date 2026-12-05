@@ -31,7 +31,20 @@ jobs:
           git add data/monitor-status.json data/seen-leads.json monitor-report.md
           if ! git diff --cached --quiet; then
             git commit -m "Update daily prop-firm monitoring report"
-            git push
+            for attempt in 1 2 3 4; do
+              git fetch origin main
+              if ! git rebase origin/main; then
+                git rebase --abort || true
+                echo "Rebase conflict; preserving the report for the next run."
+                exit 1
+              fi
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push race on attempt $attempt; retrying after fetch/rebase."
+              sleep $((attempt * 2))
+            done
+            exit 1
           fi
       - name: Create review issue for new discovery leads
         if: steps.scan.outputs.new_leads != '0'

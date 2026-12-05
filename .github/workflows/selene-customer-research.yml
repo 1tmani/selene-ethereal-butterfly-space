@@ -11,6 +11,7 @@ on:
 permissions:
   contents: write
   actions: read
+  id-token: write
 concurrency:
   group: selene-customer-research
   cancel-in-progress: false
@@ -29,7 +30,8 @@ jobs:
         env:
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
           SUPABASE_URL: https://twvizbytajcehvfeephj.supabase.co
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SELENE_INGEST_URL: https://twvizbytajcehvfeephj.supabase.co/functions/v1/selene-prospect-ingest
+          SELENE_SUPABASE_ANON_KEY: sb_publishable_C9a6_KaYJqTCgvnQ13ys2w_WqDCsMr4
         run: node scripts/discover-prospects.mjs
 
       - name: Persist local fallback prospect inbox
