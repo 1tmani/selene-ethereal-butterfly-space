@@ -8,7 +8,7 @@ from html.parser import HTMLParser
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://www.seleneetherealbutterfly.space"
 APEX = "https://seleneetherealbutterfly.space"
-PAGES = ["/", "/xauusd-mt5-prop-firm-checklist.html", "/static-vs-trailing-drawdown-prop-firm.html", "/business.html", "/software.html", "/network.html"]
+PAGES = ["/", "/xauusd-mt5-prop-firm-checklist.html", "/static-vs-trailing-drawdown-prop-firm.html", "/business.html", "/software.html", "/network.html", "/space.html", "/insights/ai-agent-control-gap-2026.html"]
 ASSETS = ["/selene-experience.css", "/selene-guide.js", "/selene-analytics.js"]
 PUBLIC_ENDPOINTS = ["https://twvizbytajcehvfeephj.supabase.co/functions/v1/selene-site-guide", "https://twvizbytajcehvfeephj.supabase.co/functions/v1/selene-site-analytics"]
 UA = "SeleneOpsSentinel/1.1 (+https://www.seleneetherealbutterfly.space)"
@@ -81,7 +81,7 @@ def main():
             row.update({"title":title,"description_length":len(p.description),"canonical":p.canonical,
                         "mobile_viewport":p.viewport,"h1_count":p.h1,"internal_links":0,
                         "duplicate_ids":p.duplicate_ids})
-            if path != "/network.html" and 'id="selene-guide"' not in html: issues.append(f"{path}: missing Selene Guide widget")
+            if path in {"/", "/xauusd-mt5-prop-firm-checklist.html", "/static-vs-trailing-drawdown-prop-firm.html", "/business.html", "/software.html"} and 'id="selene-guide"' not in html: issues.append(f"{path}: missing Selene Guide widget")
             if 'selene-analytics.js' not in html: issues.append(f"{path}: missing first-party analytics client")
             if path=="/" and "PREVIEW ONLY" not in html: issues.append("Homepage: reward preview disclosure missing")
             if path=="/business.html" and "Landing Page Launch Pack" not in html: issues.append("Business Studio: landing-page offer missing")
