@@ -32,6 +32,16 @@ Act as Selene's operations and technical development lead. Coordinate product in
 - Source commits: `5de43084cd28e62ad1105d5fa4daf96c6c70c021` (function source), `7ea5c2127c449132bc3134166eb3e58abf9061b3` (Network integration).
 - Verification: Supabase reports the Edge Function active at version 1 with JWT verification enabled; the deployed function source was returned by the Supabase control plane. End-to-end browser signup/referral testing and production website deployment have not yet been verified.
 
+## Chat 7 messaging implementation update
+
+- Applied Supabase migration `selene_network_private_messaging`: private 1:1 conversations and messages, participant-only RLS, message length constraints, unique participant pairs, and authenticated RPCs to create a conversation and mark incoming messages read.
+- Applied `selene_network_message_activity_timestamp`: new messages automatically update conversation activity ordering.
+- Added repository migrations under `supabase/migrations/` for both changes.
+- Added a member inbox to `network.html`: list conversations, open a thread, send messages, start a private conversation from a published creator profile, and mark incoming messages read.
+- Verified live table grants: authenticated members can read conversations/messages and insert messages; anonymous users cannot read messages or invoke the create-conversation RPC.
+- Verified RLS is enabled on both messaging tables and policies restrict reads and inserts to conversation participants.
+- Verification limits: no authenticated two-account end-to-end test has been run; no block/report/moderation or attachment support exists; production website deployment has not been confirmed.
+
 ## Priority queue
 ### P0 — Integrity and release readiness
 - Inspect all existing Network SQL migrations and RLS policies before schema changes.
