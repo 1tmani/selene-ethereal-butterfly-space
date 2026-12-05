@@ -27,7 +27,7 @@ Traffic, customer acquisition, SEO, creator recruitment and partnerships.
 3. Add a creator onboarding landing page only after confirming the exact live profile publishing and moderation flow.
 4. Recheck the seven researched Shopify-agency contact routes and send only individually approved, relevant partner enquiries; drafts are stored but not sent.
 5. Continue building a qualified D2C prospect list with current public buying signals and official business contact routes.
-5. Review organic search query data before creating more SEO pages; avoid thin or duplicate content.
+6. Review organic search query data before creating more SEO pages; avoid thin or duplicate content.
 6. Keep offers, rewards, prizes, payments and payouts disabled until terms, eligibility and fulfillment are verified.
 
 ## Handoff format
