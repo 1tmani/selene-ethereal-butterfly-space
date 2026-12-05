@@ -1,6 +1,6 @@
 # Selene Ops Sentinel
 
-Checked: 2026-12-05T18:35+00:00 UTC
+Checked: 2026-12-05T18:38+00:00 UTC
 
 **Health:** needs_attention
 
@@ -10,11 +10,11 @@ Checked: 2026-12-05T18:35+00:00 UTC
 - [200] /static-vs-trailing-drawdown-prop-firm.html — title: Static vs Trailing Drawdown: Prop-Firm Rules Explained | Selene; mobile viewport: True
 - [200] /business.html — title: Selene Business Studio | Ecommerce Audits & Automation; mobile viewport: True
 - [200] /software.html — title: Selene Engine | Prop Firm Software; mobile viewport: True
-- [ERROR] /network.html — title: not read; mobile viewport: False
+- [200] /network.html — title: ; mobile viewport: True
 
 ## Navigation audit
 - Repository source links: 10
-- Live production links: 6
+- Live production links: 10
 - Source target: present — /business.html
 - Source target: present — /insights/ai-agent-control-gap-2026.html
 - Source target: present — /network-dashboard.html
@@ -24,6 +24,9 @@ Checked: 2026-12-05T18:35+00:00 UTC
 - Source target: present — /static-vs-trailing-drawdown-prop-firm.html
 - Source target: present — /vault.html
 - Source target: present — /xauusd-mt5-prop-firm-checklist.html
+- Live route: [200] /insights/ai-agent-control-gap-2026.html
+- Live route: [200] /network-dashboard.html
+- Live route: [200] /space.html
 - Live route: [200] /vault.html
 
 ## Domain routing
@@ -43,10 +46,9 @@ Checked: 2026-12-05T18:35+00:00 UTC
 - Valid
 
 ## Warnings
-- Production has fewer internal links than the current repository source; deployment may be behind.
 - Apex domain serves different page content from www. Domain assignment needs owner review; no DNS change was made.
 
 ## Issues
-- /network.html: unreachable (HTTP Error 404: Not Found)
+- /network.html: missing title
 
 This report measures technical reachability and source structure only. It does not claim visitor counts, search rankings, leads, conversions or revenue.

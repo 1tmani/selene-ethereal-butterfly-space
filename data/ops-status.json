@@ -1,7 +1,7 @@
 {
   "product": "Selene Ops Sentinel",
-  "checked_at": "2026-12-05T18:35:01+00:00",
-  "source_commit": "aef216adc5a4b254bcad5fd864349037517855c0",
+  "checked_at": "2026-12-05T18:38:16+00:00",
+  "source_commit": "1553026bfe76700bd11c90dc263f9556fbc43dd5",
   "base_url": "https://www.seleneetherealbutterfly.space",
   "apex_domain": {
     "url": "https://seleneetherealbutterfly.space/",
@@ -21,7 +21,7 @@
       "canonical": "https://www.seleneetherealbutterfly.space/",
       "mobile_viewport": true,
       "h1_count": 2,
-      "internal_links": 11,
+      "internal_links": 15,
       "duplicate_ids": []
     },
     {
@@ -79,9 +79,15 @@
     {
       "path": "/network.html",
       "url": "https://www.seleneetherealbutterfly.space/network.html",
-      "http_status": null,
+      "http_status": 200,
       "final_url": "https://www.seleneetherealbutterfly.space/network.html",
-      "error": "HTTP Error 404: Not Found"
+      "title": "",
+      "description_length": 111,
+      "canonical": "https://www.seleneetherealbutterfly.space/network.html",
+      "mobile_viewport": true,
+      "h1_count": 1,
+      "internal_links": 6,
+      "duplicate_ids": []
     }
   ],
   "source_internal_links": [
@@ -124,13 +130,28 @@
   ],
   "live_internal_links": [
     {
+      "path": "/insights/ai-agent-control-gap-2026.html",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "path": "/network-dashboard.html",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "path": "/space.html",
+      "http_status": 200,
+      "error": null
+    },
+    {
       "path": "/vault.html",
       "http_status": 200,
       "error": null
     }
   ],
   "source_internal_link_count": 10,
-  "live_internal_link_count": 6,
+  "live_internal_link_count": 10,
   "assets": [
     {
       "asset": "/selene-experience.css",
@@ -162,10 +183,9 @@
   ],
   "sitemap_ok": true,
   "issues": [
-    "/network.html: unreachable (HTTP Error 404: Not Found)"
+    "/network.html: missing title"
   ],
   "warnings": [
-    "Production has fewer internal links than the current repository source; deployment may be behind.",
     "Apex domain serves different page content from www. Domain assignment needs owner review; no DNS change was made."
   ],
   "health": "needs_attention",
