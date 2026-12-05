@@ -46,6 +46,7 @@ body{background:radial-gradient(ellipse at 85% -10%,#74532638 0,transparent 35%)
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Selene Business Studio","url":"https://www.seleneetherealbutterfly.space/business.html","description":"Evidence-led ecommerce storefront audits, workflow automation discovery and trading-operations software pilots."}
 </script>
   <script src="/selene-analytics.js?v=1" defer></script>
+  <link rel="stylesheet" href="/selene-experience.css?v=1">
 </head>
 <body>
 <div class="top">SELENE BUSINESS STUDIO · PRACTICAL SYSTEMS · CLEAR SCOPE · HONEST DELIVERY</div>
@@ -143,7 +144,7 @@ body{background:radial-gradient(ellipse at 85% -10%,#74532638 0,transparent 35%)
 </div>
 </section>
 </main>
-<footer class="footer"><div class="wrap">© <span id="year"></span> Selene Business Studio · <a href="index.html">Selene Prop</a> · <a href="software.html">Selene Engine</a> · <a href="#request">Business enquiries</a></div></footer>
+<footer class="footer"><div class="wrap">© <span id="year"></span> Selene Business Studio · <a href="index.html">Selene Prop</a> · <a href="software.html">Selene Engine</a> · <a href="#request">Business enquiries</a></div><p style="font-size:11px;line-height:1.6;color:#8fa4bd;margin:14px 0">Privacy note: Selene's first-party analytics records page paths, referring domains and campaign source only. It does not store IP addresses, email addresses or chat text. Form details are stored when you submit an enquiry or signup.</p></footer>
 <script>
 (function(){
 const form=document.getElementById("business-lead-form");
@@ -169,5 +170,21 @@ finally{button.disabled=false;button.textContent="Send business enquiry ↗";}
 });
 })();
 </script>
+<aside id="selene-guide" aria-label="Selene website guide">
+ <button id="selene-guide-toggle" type="button" aria-expanded="false" aria-controls="selene-guide-panel"><span class="guide-orb">✦</span><span>Ask Selene Guide</span></button>
+ <section id="selene-guide-panel" role="dialog" aria-label="Selene Guide assistant">
+  <div class="guide-head"><div><strong>SELENE GUIDE</strong><small>Membership · rewards · research · services</small></div><button id="selene-guide-close" type="button" aria-label="Close guide">✕</button></div>
+  <div id="selene-guide-messages" aria-live="polite"></div>
+  <div class="guide-chips">
+   <button class="guide-chip" type="button" data-guide-prompt="What do I get if I join for free?">Free membership</button>
+   <button class="guide-chip" type="button" data-guide-prompt="How do Selene rewards work?">Rewards</button>
+   <button class="guide-chip" type="button" data-guide-prompt="Can I pay by Solana and get a funded account today?">Payments</button>
+   <button class="guide-chip" type="button" data-guide-prompt="How can I hire Selene for a website or ecommerce audit?">Hire Selene</button>
+  </div>
+  <form id="selene-guide-form"><input id="selene-guide-input" type="text" maxlength="700" autocomplete="off" placeholder="Ask about Selene…" aria-label="Ask Selene Guide"><button id="selene-guide-send" type="submit">Ask</button></form>
+  <div class="guide-footer">When AI mode is enabled, your question and recent chat context are sent to Google Gemini for a reply; Selene does not store chat text. Do not share passwords, wallet seed phrases or private account credentials.</div>
+ </section>
+</aside>
+<script src="/selene-guide.js?v=1" defer></script>
 </body>
 </html>
