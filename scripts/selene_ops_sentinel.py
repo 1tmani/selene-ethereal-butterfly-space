@@ -7,7 +7,7 @@ from html.parser import HTMLParser
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://www.seleneetherealbutterfly.space"
-PAGES = ["/", "/xauusd-mt5-prop-firm-checklist.html", "/static-vs-trailing-drawdown-prop-firm.html", "/business.html"]
+PAGES = ["/", "/xauusd-mt5-prop-firm-checklist.html", "/static-vs-trailing-drawdown-prop-firm.html", "/business.html", "/software.html"]
 ASSETS = ["/selene-experience.css", "/selene-guide.js", "/selene-analytics.js"]
 PUBLIC_ENDPOINTS = ["https://twvizbytajcehvfeephj.supabase.co/functions/v1/selene-site-guide", "https://twvizbytajcehvfeephj.supabase.co/functions/v1/selene-site-analytics"]
 UA = "SeleneOpsSentinel/1.0 (+https://www.seleneetherealbutterfly.space)"
