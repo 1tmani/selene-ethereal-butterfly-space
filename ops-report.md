@@ -1,8 +1,8 @@
 # Selene Ops Sentinel
 
-Checked: 2026-12-05T18:08+00:00 UTC
+Checked: 2026-12-05T18:35+00:00 UTC
 
-**Health:** healthy
+**Health:** needs_attention
 
 ## Production pages
 - [200] / — title: Selene Prop Intelligence | Free Trials, Prop Offers & Risk Tools; mobile viewport: True
@@ -10,9 +10,25 @@ Checked: 2026-12-05T18:08+00:00 UTC
 - [200] /static-vs-trailing-drawdown-prop-firm.html — title: Static vs Trailing Drawdown: Prop-Firm Rules Explained | Selene; mobile viewport: True
 - [200] /business.html — title: Selene Business Studio | Ecommerce Audits & Automation; mobile viewport: True
 - [200] /software.html — title: Selene Engine | Prop Firm Software; mobile viewport: True
+- [ERROR] /network.html — title: not read; mobile viewport: False
 
-## Internal links
-- No additional root-relative links found.
+## Navigation audit
+- Repository source links: 10
+- Live production links: 6
+- Source target: present — /business.html
+- Source target: present — /insights/ai-agent-control-gap-2026.html
+- Source target: present — /network-dashboard.html
+- Source target: present — /network.html
+- Source target: present — /software.html
+- Source target: present — /space.html
+- Source target: present — /static-vs-trailing-drawdown-prop-firm.html
+- Source target: present — /vault.html
+- Source target: present — /xauusd-mt5-prop-firm-checklist.html
+- Live route: [200] /vault.html
+
+## Domain routing
+- www: https://www.seleneetherealbutterfly.space
+- apex: [200] https://seleneetherealbutterfly.space/ — Selene Prop Intelligence | Free Prop Firm Offers & Trials
 
 ## Client assets
 - [200] /selene-experience.css
@@ -26,7 +42,11 @@ Checked: 2026-12-05T18:08+00:00 UTC
 ## Sitemap
 - Valid
 
-## Issues
-- None detected.
+## Warnings
+- Production has fewer internal links than the current repository source; deployment may be behind.
+- Apex domain serves different page content from www. Domain assignment needs owner review; no DNS change was made.
 
-This report measures technical reachability and basic page structure only. It does not claim visitor counts, search rankings, leads, conversions or revenue.
+## Issues
+- /network.html: unreachable (HTTP Error 404: Not Found)
+
+This report measures technical reachability and source structure only. It does not claim visitor counts, search rankings, leads, conversions or revenue.
