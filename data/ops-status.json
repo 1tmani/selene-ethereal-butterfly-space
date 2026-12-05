@@ -1,7 +1,7 @@
 {
   "product": "Selene Ops Sentinel",
-  "checked_at": "2026-12-05T18:50:31+00:00",
-  "source_commit": "e7efb8a17b5e43d23ff65bb17b848a9ffe399658",
+  "checked_at": "2026-12-05T18:52:40+00:00",
+  "source_commit": "241e982e3dce50f6d94f657b1661bad6878d2f97",
   "base_url": "https://www.seleneetherealbutterfly.space",
   "apex_domain": {
     "url": "https://seleneetherealbutterfly.space/",
