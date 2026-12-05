@@ -79,3 +79,26 @@ At the start of every new conversation or automation run:
 - First verified run on 2026-12-05 completed successfully: syntax preflight passed, four candidate records routed to Supabase (including duplicate responses), zero candidates fell back to the Git inbox, and three new raw signal records were archived. Database count rose from 37 to 39 prospects, indicating two net new records after deduplication.
 - Push race recovery was exercised: the first push attempt hit a non-fast-forward race; the workflow fetched/rebased and completed successfully. Prop monitor now also retries fetch/rebase/push.
 - Do not count duplicate responses as new leads. Keep separate counts for inserted, duplicate, rejected and locally queued records.
+
+
+## TinyFish free-first monitoring network (2026-12-05)
+Three search monitors are active on the existing USD 4.856 wallet. Their baseline runs used USD 0.015 total; current wallet is USD 4.841. Schedules use Asia/Kolkata local time:
+- `84ce7767-aca4-4bd7-a78f-349ba06e71aa` — India D2C funding and growth signals, daily 09:00.
+- `fe0a2ce8-d5b2-4f7c-b1f6-390ac48bc9d4` — MT5 prop technology partnerships, daily 09:15.
+- `6fd2203f-14a9-4da3-9bf2-faa700c74802` — prop-firm affiliate opportunities, daily 09:30.
+- TinyFish pricing observed: Hobby Search USD 0/query; Hobby Fetch USD 0/URL; Monitor USD 0.005/run; Browser USD 0.002/min; Agent USD 0.016/step; Deep Research USD 2/run; FastPass USD 3/pass.
+- Use Hobby search/fetch first. The three monitors cost approximately USD 0.015/day at one run each, or about USD 0.45 per 30 days if no extra paid usage. Do not use Deep Research, FastPass or paid browser/agent workflows unless a customer has prepaid for that task or the user explicitly approves.
+- Current TinyFish wallet: USD 4.841. Auto-reload remains unconfigured. No top-up.
+- Firecrawl current balance: 833 / 1,000 plan credits. Conserve; use only for narrow official-source verification when free Hobby routes are insufficient.
+
+## Additional verified pipeline records (2026-12-05)
+- Current prospect pipeline count: 46.
+- New verified public-source records include Blur India Cosmetics (fresh seed round and official marketing/PR route), Match-Prop (high-ticket business-in-a-box; referral terms not published), Match-Trader (MT5 Prop CRM and CRM API integration), OctoFunded (30% affiliate terms but proprietary platform, not MT5), QATS Prop (10-50% assigned partner range but $100 default payout minimum and no-fee status not met), and Crystal Ball Markets (20% prop challenge referral but MT7 and India eligibility not verified).
+- OctoFunded, QATS and Crystal Ball Markets are researched candidates, not approved partners. Do not publish as approved or recommend to Indian residents until country/legal eligibility and exact partner terms are confirmed.
+- Two Gmail drafts were created, not sent: a focused ecommerce review offer to Blur India's published marketing/PR contact, and a Match-Prop referral partnership enquiry. No cold outreach has been sent.
+- Site analytics table currently has 16 events; this is an event count, not a unique visitor count. Vault order count is zero; no paid customer is claimed.
+
+## Next broad-market product experiment
+- The Prop Payout Passport is a narrow first product for prop traders, not a million-user product by itself.
+- Next broad-market hypothesis: a one-dollar Pocket Page + QR Kit for creators, freelancers and small businesses. Free browser-side preview; $1 one-time unlock for an exportable mini-page, contact card and QR assets. Keep generation local to avoid API cost; use partner links for optional hosting, email, payments and print services. Prototype only after the current Solana checkout receives a full end-to-end test.
+- For any external research/tool action sold through the site, require customer payment before provider spend; show the price and output scope first, cap provider cost, use free Hobby sources first, and never expose API keys.
