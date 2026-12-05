@@ -59,3 +59,23 @@ At the start of every new conversation or automation run:
 - The latest observed operations report showed HTTP 200 for the five primary pages and mobile viewport metadata. It did not measure traffic or conversions.
 - GitHub Actions ran the free-first discovery worker successfully on 5 Dec 2026: 19 raw RSS signals were archived locally, but no Supabase records were written because the GitHub Actions service-role secret was empty. Those 19 signals were reclassified as raw/unverified, not qualified leads.
 - The operations and customer-research workflows previously raced while committing reports; both now use full-history checkout and fetch/rebase/retry before pushing.
+
+
+## Selene Utility Vault (2026-12-05)
+- Public route: `/vault.html`; linked from the homepage navigation and sitemap.
+- Offer: free browser-side MT5/prop drawdown calculator; paid `prop_payout_passport_v1` printable report at USD 1.00 one time.
+- Payment tables: `selene_vault_orders`, `selene_vault_payment_intents`; RLS enabled, service-role access only.
+- Edge functions: `selene-vault-checkout` (fixed USD 1.00, live SOL/USD quote with CoinGecko then Binance fallback, unique Solana Pay reference and 20-minute expiry) and `selene-vault-verify` (finalized transaction verification, destination, amount, reference, timestamp, and one-time atomic order confirmation).
+- Payment uses the already-configured Selene recipient in the payment backend. Do not expose the address in logs or public docs. Never request seed phrases/private keys.
+- The paid report is unlocked in the browser after server verification. It is a user-input risk calculation, not a trading signal or payout guarantee. No customer has purchased it yet as of the latest database check.
+- Partner application form calls the existing `partner-lead-intake` function. Partner terms describe a two-sided pilot: partners can refer Selene products, and Selene can refer approved partner products. Each direction requires written commission, attribution, refund, threshold and payout terms before approval.
+- Approved referral links in the Vault: FTMO Global and FundedSquad. AWeber is approved but not promoted because India payout availability remains unverified. Goat Funded Perps is a researched partner candidate; no application or approval yet.
+- The page commit containing the first Vault release was deployed to production as Vercel deployment `dpl_5VJ8uFPoSd5CFmQnxGBCNdWwMSJh`, state READY, with production aliases including `www.seleneetherealbutterfly.space`. A later GitHub edit added approved partner cards; that later commit has not yet been confirmed in a production deployment.
+
+## Research-worker secretless database ingestion
+- Edge function: `selene-prospect-ingest`. It validates GitHub Actions OIDC JWTs against GitHub's published JWKS and restricts writes to repository `1tmani/selene-ethereal-butterfly-space`, branch `main`, and workflow `.github/workflows/selene-customer-research.yml`.
+- Customer research workflow now requests `id-token: write` and uses the public Supabase publishable key plus OIDC; it no longer requires a Supabase service-role key stored in GitHub secrets.
+- Free Google News RSS and Bing News RSS are primary sources. Firecrawl is optional when RSS returns fewer than two results. Local GitHub inbox remains fallback.
+- First verified run on 2026-12-05 completed successfully: syntax preflight passed, four candidate records routed to Supabase (including duplicate responses), zero candidates fell back to the Git inbox, and three new raw signal records were archived. Database count rose from 37 to 39 prospects, indicating two net new records after deduplication.
+- Push race recovery was exercised: the first push attempt hit a non-fast-forward race; the workflow fetched/rebased and completed successfully. Prop monitor now also retries fetch/rebase/push.
+- Do not count duplicate responses as new leads. Keep separate counts for inserted, duplicate, rejected and locally queued records.
