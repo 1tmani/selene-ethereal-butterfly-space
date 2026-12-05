@@ -22,10 +22,11 @@ Traffic, customer acquisition, SEO, creator recruitment and partnerships.
 ## Next work
 1. Verify the new page metadata and sitemap on production after deployment resumes.
 2. Review first-party analytics events and ensure consent/privacy disclosures match actual collection.
-3. Add a creator onboarding landing page only after confirming the exact live profile publishing and moderation flow.
-4. Build a qualified partner prospect list with official contact sources and clear fit criteria.
+3. Creator onboarding is already present on `network.html`; its copy reflects private-save and owner-review. Next, verify public profile sharing and moderation permissions.
+4. Use `growth/ACQUISITION-ENGINE.md` for the zero-budget acquisition cadence and `growth/DISTRIBUTION-PROSPECTS.md` for sourced organic channels.
 5. Review organic search query data before creating more SEO pages; avoid thin or duplicate content.
 6. Keep offers, rewards, prizes, payments and payouts disabled until terms, eligibility and fulfillment are verified.
+7. Deploy the creator-copy correction and growth plans after the Vercel quota resets; verify production before calling them live.
 
 ## Handoff format
 Every department should report: completed work, exact repository paths/commit links, verification status, blockers, and the next actionable task.
