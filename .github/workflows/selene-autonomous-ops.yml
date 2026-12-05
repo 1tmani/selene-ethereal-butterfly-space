@@ -29,6 +29,8 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -46,5 +48,18 @@ jobs:
           git add data/ops-status.json ops-report.md
           if ! git diff --cached --quiet; then
             git commit -m "Refresh Selene autonomous operations report"
-            git push
+            for attempt in 1 2 3 4; do
+              git fetch origin main
+              if ! git rebase origin/main; then
+                git rebase --abort || true
+                echo "Rebase conflict; preserving the report for the next run."
+                exit 1
+              fi
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push race on attempt $attempt; retrying after fetch/rebase."
+              sleep $((attempt * 2))
+            done
+            exit 1
           fi

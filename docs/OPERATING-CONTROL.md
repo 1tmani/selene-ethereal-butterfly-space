@@ -14,7 +14,8 @@ This repository and the connected Supabase project are the durable project memor
 - Privacy-minimal traffic events: `public.selene_site_events`.
 - Website health: `data/ops-status.json` and `ops-report.md`.
 - Prop research: `data/monitor-status.json`, `data/seen-leads.json`, and `monitor-report.md`.
-- Offline prospect fallback: `data/prospect-inbox.json`.
+- Offline prospect fallback: `data/prospect-inbox.json` (company candidates only).
+- Raw public research archive: `data/raw-source-signals.json` (not qualified leads).
 - Research and website source: this repository's `main` branch.
 
 ## Independent execution lanes
@@ -27,8 +28,8 @@ This repository and the connected Supabase project are the durable project memor
 ## Research failover policy
 - Free public RSS (Google News RSS and Bing News RSS) is the first discovery route.
 - Firecrawl is optional enrichment/fallback, never a hard dependency. If its key is missing, quota is exhausted, or the endpoint fails, continue with RSS.
-- If Supabase is available, store records in `selene_prospect_pipeline`. If it is unavailable, append records to `data/prospect-inbox.json` and commit that file from the GitHub Actions worker.
-- Local and database deduplication must run before saving. Store source URL and publication date when available.
+- If Supabase is available, store candidates in `selene_prospect_pipeline`. If the service-role key is unavailable, append only named-company candidates with direct publisher URLs and recent actionable signals to `data/prospect-inbox.json`; commit raw RSS separately to `data/raw-source-signals.json`. Never promote generic rankings, reviews, lists or article titles into company records.
+- Local and database deduplication must run before saving. Store source URL, publisher and publication date when available. Prefer direct publisher URLs from Bing RSS; Google News aggregator links are raw signals only.
 - A source failure must not cancel unrelated research, site checks, partner review or inbox processing.
 
 ## Cost and safety guardrails
@@ -56,3 +57,5 @@ At the start of every new conversation or automation run:
 - FTMO affiliate approval email confirms Global and US tracking URLs; FundedSquad affiliate application acceptance is confirmed; AWeber Advocate welcome email confirms a unique referral URL. These are stored in `selene_affiliate_links` and displayed in the appropriate site sections.
 - Clarity Traders is only a researched application opportunity, not an approved Selene partner. Its official terms require at least 60 seconds per trade and prohibit HFT/hedging; make this caveat prominent.
 - The latest observed operations report showed HTTP 200 for the five primary pages and mobile viewport metadata. It did not measure traffic or conversions.
+- GitHub Actions ran the free-first discovery worker successfully on 5 Dec 2026: 19 raw RSS signals were archived locally, but no Supabase records were written because the GitHub Actions service-role secret was empty. Those 19 signals were reclassified as raw/unverified, not qualified leads.
+- The operations and customer-research workflows previously raced while committing reports; both now use full-history checkout and fetch/rebase/retry before pushing.

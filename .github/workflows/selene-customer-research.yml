@@ -20,6 +20,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -35,8 +37,21 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/prospect-inbox.json
+          git add data/prospect-inbox.json data/raw-source-signals.json
           if ! git diff --cached --quiet; then
-            git commit -m "Persist free-first prospect research fallback"
-            git push
+            git commit -m "Persist free-first prospect research and raw signals"
+            for attempt in 1 2 3 4; do
+              git fetch origin main
+              if ! git rebase origin/main; then
+                git rebase --abort || true
+                echo "Rebase conflict; preserving the committed artifacts for the next run."
+                exit 1
+              fi
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push race on attempt $attempt; retrying after fetch/rebase."
+              sleep $((attempt * 2))
+            done
+            exit 1
           fi

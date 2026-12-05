@@ -66,5 +66,9 @@
       "personal_link": false
     }
   ],
-  "last_website_refinement": "2026-12-05: added cross-navigation, AWeber advocate disclosure, Clarity Traders application card and FTMO US route."
+  "last_website_refinement": "2026-12-05: added cross-navigation, AWeber advocate disclosure, Clarity Traders application card and FTMO US route.",
+  "raw_research_archive": "data/raw-source-signals.json",
+  "prospect_inbox": "data/prospect-inbox.json",
+  "worker_policy": "Only recent named-company signals with direct publisher URLs enter the prospect inbox; generic lists/reviews stay in raw archive.",
+  "workflow_write_policy": "GitHub Actions workers fetch/rebase/retry before pushing shared repository updates."
 }
