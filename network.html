@@ -41,6 +41,16 @@
 </div></section>
 <section id="community"><div class="head"><div><div class="eyebrow">A place for voices</div><h2>Community signal.</h2></div><p>Create an account to publish ideas, join discussions and build a visible creator profile. New posts enter moderation before appearing publicly.</p></div>
 <div class="panel" id="member-access"><h3>Member access</h3><p class="muted">Sign in or create a free account to use the shared network.</p><div class="row"><input class="field" id="auth-email" type="email" maxlength="180" autocomplete="email" placeholder="Email address"><input class="field" id="auth-password" type="password" minlength="8" autocomplete="current-password" placeholder="Password (8+ characters)"></div><div class="actions"><button class="btn" id="auth-signin">Sign in</button><button class="btn ghost" id="auth-signup">Create free account</button><button class="btn ghost" id="auth-signout" hidden>Sign out</button></div><div class="status" id="auth-status" aria-live="polite">Connecting securely…</div><div class="fine">Use a real email address. If email confirmation is enabled, verify your inbox before signing in.</div></div>
+<div class="panel" id="network-inbox" style="margin:18px 0">
+ <div class="head"><div><div class="eyebrow">Private member space</div><h3>Messages</h3><p class="muted">Direct conversations between signed-in members. Only participants can read them.</p></div><button class="btn ghost" id="inbox-refresh">Refresh inbox</button></div>
+ <div class="split" style="grid-template-columns:minmax(220px,.8fr) minmax(0,1.5fr)">
+  <div><div class="eyebrow">Your conversations</div><div id="conversation-list" class="feed"><div class="empty">Sign in to view your inbox.</div></div></div>
+  <div><div class="eyebrow" id="message-heading">Select a conversation</div><div id="message-thread" class="feed" style="min-height:220px;max-height:420px;overflow:auto"><div class="empty">Your private messages will appear here.</div></div>
+   <div id="message-compose" style="margin-top:12px"><textarea class="field" id="message-text" maxlength="4000" placeholder="Write a private message…" disabled></textarea><button class="btn" id="message-send" disabled>Send message</button><div class="status" id="message-status" aria-live="polite"></div></div>
+  </div>
+ </div>
+ <div class="fine">Keep sensitive information, passwords, wallet recovery phrases and identity documents out of messages. Report/block tools are not yet available, so contact details are shared at your own discretion.</div>
+</div>
 <div class="split"><div class="panel"><h3>Publish to the network</h3><p class="muted">Introduce a project, ask a question or share a useful discovery.</p><select class="field" id="post-space"><option value="general">General</option><option value="creators">Creators</option><option value="freelance">Freelance</option><option value="research">Research</option><option value="founders">Founders</option><option value="marketplace">Marketplace</option><option value="technology">Technology</option><option value="education">Education</option></select><textarea class="field" id="post-text" maxlength="1500" placeholder="What would you like the network to know?"></textarea><button class="btn" id="post-submit">Submit for review</button><div class="status" id="post-status" aria-live="polite"></div><div class="fine">Posts are reviewed before public display. Never publish private information.</div></div><div class="panel"><div class="head"><div><h3>Latest community posts</h3><p class="muted">Shared public posts from Selene members.</p></div><button class="btn ghost" id="feed-refresh">Refresh</button></div><div class="feed" id="post-feed"><div class="post"><b>Selene Network · Welcome</b><p>What are you building, learning or looking for this month?</p></div></div><div class="status" id="feed-status" aria-live="polite"></div></div></div></section>
 <section id="creators"><div class="head"><div><div class="eyebrow">Build with us</div><h2>Creator & partner circle.</h2></div><p>Create a professional profile for review, then share your network invite link. Your private email is never displayed on your public profile.</p></div><div class="split"><div class="panel"><h3>Creator profile</h3><p class="muted">Your profile is saved privately first. The network owner reviews submissions and can publish approved profiles.</p><input class="field" id="creator-name" maxlength="60" placeholder="Display name / studio"><div class="row"><input class="field" id="creator-handle" maxlength="24" placeholder="Public handle (optional)"><input class="field" id="creator-headline" maxlength="120" placeholder="What do you do?"></div><select class="field" id="creator-niche"><option>Art & design</option><option>Writing & media</option><option>Software & AI</option><option>Research & education</option><option>Marketing & growth</option><option>Commerce & products</option><option>Other</option></select><textarea class="field" id="creator-about" maxlength="1200" placeholder="Your work, experience and collaboration interests"></textarea><input class="field" id="creator-links" maxlength="500" placeholder="Portfolio / website URLs, separated by commas (optional)"><button class="btn" id="creator-submit">Save profile privately for review</button><div class="status" id="creator-status" aria-live="polite"></div></div><div class="panel"><h3>Referral constellation</h3><p class="muted">Your personal invite code is stored in the network database. Reward eligibility and gifts remain disabled until the attribution and fraud-review system is launched with published terms.</p><input class="field" id="ref-link" readonly placeholder="Sign in to generate your invite link"><button class="btn ghost" id="copy-ref">Copy network link</button><div class="status" id="ref-status" aria-live="polite"></div><p class="fine">No earnings, cash prizes or referral credits are guaranteed.</p></div></div><div class="panel"><h3>Creator directory</h3><p class="muted">Profiles approved for public discovery.</p><div class="directory" id="creator-feed"><div class="empty">Loading creator profiles…</div></div></div></section>
 <section id="opportunities"><div class="head"><div><div class="eyebrow">Skills meet real needs</div><h2>Opportunity exchange.</h2></div><p>Example categories for the network's future service directory. Listings below are illustrative, not verified providers or active job offers.</p></div><div class="directory">
@@ -66,12 +76,77 @@ let session=null;
 const spaceNames={general:'General',creators:'Creators',freelance:'Freelance',research:'Research',founders:'Founders',marketplace:'Marketplace',technology:'Technology',education:'Education'};
 function setStatus(id,msg){const el=$(id);if(el)el.textContent=msg}
 function authUi(){const signed=!!session;$('auth-signin').hidden=signed;$('auth-signup').hidden=signed;$('auth-signout').hidden=!signed;$('auth-status').textContent=signed?'Signed in as '+(session.user.email||'Selene member')+'. Shared network features are enabled.':'Sign in or create a free account to publish and save your profile.'}
+let activeConversation=null;
+let pendingRecipient=null;
+const profileNameCache=new Map();
+async function loadInbox(){
+ const list=$('conversation-list'),thread=$('message-thread');
+ if(!session){list.innerHTML='<div class="empty">Sign in to view your inbox.</div>';return}
+ const {data:rows,error}=await supabase.from('network_conversations').select('id,participant_one,participant_two,updated_at').order('updated_at',{ascending:false}).limit(50);
+ if(error){list.innerHTML='<div class="empty">Inbox temporarily unavailable.</div>';setStatus('message-status',error.message);return}
+ if(!rows?.length){list.innerHTML='<div class="empty">No conversations yet. Open a creator profile and choose Message to start one.</div>';return}
+ const otherIds=rows.map(c=>c.participant_one===session.user.id?c.participant_two:c.participant_one);
+ const {data:profiles}=await supabase.from('network_creator_profiles').select('user_id,display_name,handle').in('user_id',otherIds);
+ (profiles||[]).forEach(p=>profileNameCache.set(p.user_id,p.display_name+(p.handle?' · @'+p.handle:'')));
+ const {data:latest}=await supabase.from('network_messages').select('conversation_id,body,created_at,sender_id,read_at').in('conversation_id',rows.map(c=>c.id)).order('created_at',{ascending:false}).limit(100);
+ const previews=new Map();(latest||[]).forEach(m=>{if(!previews.has(m.conversation_id))previews.set(m.conversation_id,m)});
+ list.innerHTML=rows.map(c=>{
+  const other=c.participant_one===session.user.id?c.participant_two:c.participant_one;
+  const preview=previews.get(c.id);
+  return '<button class="btn ghost" style="width:100%;justify-content:flex-start;margin:4px 0;text-align:left" data-conversation="'+safe(c.id)+'"><span><b>'+safe(profileNameCache.get(other)||'Selene member')+'</b><br><small>'+safe(preview?.body||'Conversation started')+'</small></span></button>';
+ }).join('');
+ if(activeConversation&&rows.some(c=>c.id===activeConversation))await openConversation(activeConversation);
+}
+async function openConversation(id){
+ if(!session)return;
+ activeConversation=id;pendingRecipient=null;
+ $('message-text').disabled=false;$('message-send').disabled=false;
+ const row=$('conversation-list').querySelector('[data-conversation="'+id+'"]');
+ $('message-heading').textContent=row?row.textContent.split('\n')[0].trim():'Private conversation';
+ const {data,error}=await supabase.from('network_messages').select('id,sender_id,body,created_at,read_at').eq('conversation_id',id).order('created_at',{ascending:true}).limit(100);
+ if(error){setStatus('message-status',error.message);return}
+ $('message-thread').innerHTML=(data||[]).map(m=>'<article class="post" style="margin:6px 0"><b>'+ (m.sender_id===session.user.id?'You':'Member')+'</b><p>'+safe(m.body)+'</p><small class="muted">'+safe(new Date(m.created_at).toLocaleString())+(m.sender_id===session.user.id?'':(m.read_at?' · Read':' · Sent'))+'</small></article>').join('')||'<div class="empty">No messages yet.</div>';
+ await supabase.rpc('network_mark_conversation_read',{target_conversation_id:id});
+ $('message-thread').scrollTop=$('message-thread').scrollHeight;
+ setStatus('message-status','Private conversation loaded.');
+}
+async function beginMessage(userId,displayName){
+ if(!session){setStatus('auth-status','Sign in before messaging another member.');return}
+ if(userId===session.user.id){setStatus('message-status','You cannot message your own profile.');return}
+ pendingRecipient=userId;activeConversation=null;
+ $('message-heading').textContent='New message to '+displayName;
+ $('message-thread').innerHTML='<div class="empty">Write your first message to start this private conversation.</div>';
+ $('message-text').disabled=false;$('message-send').disabled=false;$('message-text').focus();
+ setStatus('message-status','Your message will create a private conversation.');
+}
+async function sendNetworkMessage(){
+ if(!session){setStatus('message-status','Sign in to send messages.');return}
+ const body=$('message-text').value.trim();
+ if(!body){setStatus('message-status','Write a message first.');return}
+ $('message-send').disabled=true;
+ try{
+  if(pendingRecipient){
+   const {data,error}=await supabase.rpc('network_create_conversation',{target_user_id:pendingRecipient,first_message:body});
+   if(error)throw error;
+   activeConversation=data;pendingRecipient=null;
+  }else if(activeConversation){
+   const {error}=await supabase.from('network_messages').insert({conversation_id:activeConversation,sender_id:session.user.id,body});
+   if(error)throw error;
+  }else{throw new Error('Choose a creator or conversation first.')}
+  $('message-text').value='';await loadInbox();if(activeConversation)await openConversation(activeConversation);
+ }catch(error){setStatus('message-status',error.message||'Message could not be sent.')}
+ finally{$('message-send').disabled=false}
+}
+$('inbox-refresh').addEventListener('click',loadInbox);
+$('message-send').addEventListener('click',sendNetworkMessage);
+$('conversation-list').addEventListener('click',e=>{const b=e.target.closest('[data-conversation]');if(b)openConversation(b.dataset.conversation)});
+$('creator-feed').addEventListener('click',e=>{const b=e.target.closest('[data-message-user]');if(b)beginMessage(b.dataset.messageUser,b.dataset.messageName||'creator')});
 async function loadCreatorDirectory(){
  const target=$('creator-feed');if(!target)return;
  const {data,error}=await supabase.from('network_creator_profiles').select('user_id,handle,display_name,headline,bio,categories,links,country_code').eq('is_published',true).order('created_at',{ascending:false}).limit(30);
  if(error){target.innerHTML='<div class="empty">Creator directory unavailable.</div>';return}
  if(!data?.length){target.innerHTML='<div class="empty">No public creator profiles yet.</div>';return}
- target.innerHTML=data.map(p=>'<article class="card"><span class="pill">'+safe((p.categories||[]).join(', ')||'Creator')+'</span><h3>'+(p.handle?'<a href="/creator.html?handle='+encodeURIComponent(p.handle)+'">'+safe(p.display_name)+'</a>':safe(p.display_name))+'</h3><p>'+safe(p.headline)+'</p><p>'+safe(p.bio)+'</p>'+(p.handle?'<span class="tag">@'+safe(p.handle)+'</span>':'')+(p.country_code?'<span class="tag">'+safe(p.country_code)+'</span>':'')+'</article>').join('');
+ target.innerHTML=data.map(p=>'<article class="card"><span class="pill">'+safe((p.categories||[]).join(', ')||'Creator')+'</span><h3>'+(p.handle?'<a href="/creator.html?handle='+encodeURIComponent(p.handle)+'">'+safe(p.display_name)+'</a>':safe(p.display_name))+'</h3><p>'+safe(p.headline)+'</p><p>'+safe(p.bio)+'</p>'+(p.handle?'<span class="tag">@'+safe(p.handle)+'</span>':'')+(p.country_code?'<span class="tag">'+safe(p.country_code)+'</span>':'')+'<p><button class="btn ghost" data-message-user="'+safe(p.user_id)+'" data-message-name="'+safe(p.display_name)+'">Message creator</button></p></article>').join('');
 }
 async function loadServices(){
  const target=$('service-feed');if(!target)return;
@@ -207,8 +282,8 @@ if(used){$('spark-result').textContent=used;$('spark-button').disabled=true;$('s
 $('spark-button').addEventListener('click',()=>{if(localStorage.getItem(dayKey)){setStatus('spark-status','Your daily spark has already been revealed.');return}const pick=sparks[Math.floor(Math.random()*sparks.length)];$('spark-result').textContent=pick;localStorage.setItem(dayKey,pick);$('spark-button').disabled=true;$('spark-button').textContent="Today's spark revealed";setStatus('spark-status','A free creative prompt. No purchase, stake or cash prize.')});
 $('year').textContent=new Date().getFullYear();
 const refParam=new URLSearchParams(location.search).get('ref');if(refParam)localStorage.setItem('selene_pending_referral',refParam);
-const {data:{session:initialSession}}=await supabase.auth.getSession();session=initialSession;authUi();if(session){await loadReferral();await attributePendingReferral()}await Promise.all([loadPosts(),loadCreatorDirectory(),loadServices()]);
-supabase.auth.onAuthStateChange(async(_event,nextSession)=>{session=nextSession;authUi();if(session){await loadReferral();await attributePendingReferral()}});
+const {data:{session:initialSession}}=await supabase.auth.getSession();session=initialSession;authUi();if(session){await loadReferral();await attributePendingReferral();await loadInbox()}await Promise.all([loadPosts(),loadCreatorDirectory(),loadServices()]);
+supabase.auth.onAuthStateChange(async(_event,nextSession)=>{session=nextSession;authUi();activeConversation=null;pendingRecipient=null;if(session){await loadReferral();await attributePendingReferral();await loadInbox()}else{ $('conversation-list').innerHTML='<div class="empty">Sign in to view your inbox.</div>';$('message-thread').innerHTML='<div class="empty">Your private messages will appear here.</div>';$('message-text').disabled=true;$('message-send').disabled=true; }});
 </script>
 <script defer src="/selene-analytics.js"></script>
 </body></html>
