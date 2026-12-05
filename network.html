@@ -69,4 +69,5 @@ if(used){$('spark-result').textContent=used;$('spark-button').disabled=true;$('s
 $('spark-button').addEventListener('click',()=>{if(localStorage.getItem(dayKey)){ $('spark-status').textContent='Your daily spark has already been revealed.';return}const pick=sparks[Math.floor(Math.random()*sparks.length)];$('spark-result').textContent=pick;localStorage.setItem(dayKey,pick);$('spark-button').disabled=true;$('spark-button').textContent='Today's spark revealed';$('spark-status').textContent='A free creative prompt. No purchase, stake or cash prize.'});
 $('year').textContent=new Date().getFullYear();renderPosts();
 </script>
+<script defer src="/selene-analytics.js"></script>
 </body></html>
