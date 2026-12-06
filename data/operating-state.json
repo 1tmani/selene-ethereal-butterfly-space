@@ -64,6 +64,13 @@
       "brand": "FundedNext",
       "status": "researched",
       "personal_link": false
+    },
+    {
+      "brand": "Evercrest Funding",
+      "status": "researched; pending official clarification",
+      "personal_link": false,
+      "application_url": "https://checkout.evercrestfunding.com/affiliates/",
+      "gaps": "India eligibility, payout threshold, exact tier thresholds, self-referral and paid-ad rules"
     }
   ],
   "last_website_refinement": "2026-12-06: redesigned homepage art direction and compact navigation; unified Business Studio and Utility Vault visual styling; Vercel production deployment READY; live text/metadata fetch passed.",
@@ -340,5 +347,14 @@
       "Free Funding & Partner Hunter"
     ],
     "note": "Existing automations operate through ChatGPT task schedules and GitHub Actions; they are not yet represented as a user-facing dashboard on the website."
+  },
+  "last_research_run": {
+    "checked_at": "2026-12-06T09:57:31+05:30",
+    "report": "data/daily-run-2026-12-06.md",
+    "qualifying_free_offers": 0,
+    "new_affiliate_candidates": [
+      "Evercrest Funding"
+    ],
+    "status": "completed; four TinyFish monitors successful; official offer verification remains strict"
   }
 }
