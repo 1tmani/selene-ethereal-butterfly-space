@@ -37,7 +37,7 @@ No registrations, purchases, deposits, trading, or automatic changes to publishe
 
 ## 6 December 2026 — current run
 - Checked at 09:57 Asia/Kolkata. Four existing TinyFish monitors completed successfully, each returning 10 discovery signals. These are discovery results, not 40 site audits.
-- Four distinct public websites were fetched in detail: Evercrest Funding, Audacity Capital, Secret Alchemist and Selene production. Official Gmail evidence was also checked for FTMO, Blue Guardian, BrightFunded, FundingTraders, FundedSquad and AIFO.
+- Seven distinct public websites were fetched in detail: Evercrest Funding, Audacity Capital, Secret Alchemist, Selene production, Propper, TradeTools Technology and FXUP. Official Gmail evidence was also checked for FTMO, Blue Guardian, BrightFunded, FundingTraders, FundedSquad and AIFO.
 - New qualifying free self-paced India/XAUUSD/MT5 offers: **0**. BrightFunded's offer remains subject to country/global daily caps, but BrightFunded confirmed an account already exists for the user's email, so a second claim must not be attempted. FundingTraders support confirmed on 5 Dec that Try Out is no longer available and has no known return date.
 - Blue Guardian confirmed gold leverage maxes at 1:20 on 1-Step evaluation and 1:10 on 2-Step/Instant/funded CFD models; no CFD model offers 1:100. FTMO confirmed XAUUSD at 1:50 Standard and 1:15 Swing.
 - Evercrest Funding was added to Supabase affiliate-link ledger as **pending**, with no personal link. Public terms omit India eligibility, minimum payout, exact commission tiers, self-referral and paid-promotion rules. Its trading programmes are simulated and reward decisions are subject to review/discretion. Do not publish as approved.
