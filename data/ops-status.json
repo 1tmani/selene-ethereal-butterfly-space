@@ -1,7 +1,7 @@
 {
   "product": "Selene Ops Sentinel",
-  "checked_at": "2026-12-05T19:17:18+00:00",
-  "source_commit": "69fb3678b85abdb323e6e0064e6ea8806cac326c",
+  "checked_at": "2026-12-06T04:00:52+00:00",
+  "source_commit": "3531ae0f6c8fecce9ed579cbd80bb706be375c8d",
   "base_url": "https://www.seleneetherealbutterfly.space",
   "apex_domain": {
     "url": "https://seleneetherealbutterfly.space/",
@@ -21,7 +21,7 @@
       "canonical": "https://www.seleneetherealbutterfly.space/",
       "mobile_viewport": true,
       "h1_count": 2,
-      "internal_links": 15,
+      "internal_links": 18,
       "duplicate_ids": []
     },
     {
@@ -56,11 +56,11 @@
       "http_status": 200,
       "final_url": "https://www.seleneetherealbutterfly.space/business.html",
       "title": "Selene Business Studio | Ecommerce Audits & Automation",
-      "description_length": 152,
+      "description_length": 168,
       "canonical": "https://www.seleneetherealbutterfly.space/business.html",
       "mobile_viewport": true,
       "h1_count": 1,
-      "internal_links": 2,
+      "internal_links": 4,
       "duplicate_ids": []
     },
     {
@@ -73,7 +73,7 @@
       "canonical": "https://www.seleneetherealbutterfly.space/software.html",
       "mobile_viewport": true,
       "h1_count": 1,
-      "internal_links": 3,
+      "internal_links": 4,
       "duplicate_ids": []
     },
     {
@@ -81,12 +81,12 @@
       "url": "https://www.seleneetherealbutterfly.space/network.html",
       "http_status": 200,
       "final_url": "https://www.seleneetherealbutterfly.space/network.html",
-      "title": "",
+      "title": "Selene Network | Create \u00b7 Connect \u00b7 Grow",
       "description_length": 111,
       "canonical": "https://www.seleneetherealbutterfly.space/network.html",
       "mobile_viewport": true,
       "h1_count": 1,
-      "internal_links": 6,
+      "internal_links": 7,
       "duplicate_ids": []
     },
     {
@@ -94,12 +94,12 @@
       "url": "https://www.seleneetherealbutterfly.space/space.html",
       "http_status": 200,
       "final_url": "https://www.seleneetherealbutterfly.space/space.html",
-      "title": "",
+      "title": "Selene Space Network | Mission Control",
       "description_length": 116,
       "canonical": "https://www.seleneetherealbutterfly.space/space.html",
       "mobile_viewport": true,
       "h1_count": 1,
-      "internal_links": 3,
+      "internal_links": 6,
       "duplicate_ids": []
     },
     {
@@ -168,7 +168,22 @@
   ],
   "live_internal_links": [
     {
+      "path": "/ecommerce-storefront-audit-checklist.html",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "path": "/guide.html",
+      "http_status": 200,
+      "error": null
+    },
+    {
       "path": "/network-dashboard.html",
+      "http_status": 200,
+      "error": null
+    },
+    {
+      "path": "/space-guide.html",
       "http_status": 200,
       "error": null
     },
@@ -179,7 +194,7 @@
     }
   ],
   "source_internal_link_count": 13,
-  "live_internal_link_count": 10,
+  "live_internal_link_count": 13,
   "assets": [
     {
       "asset": "/selene-experience.css",
@@ -211,14 +226,9 @@
   ],
   "sitemap_ok": true,
   "issues": [
-    "/network.html: missing title",
-    "/space.html: missing first-party analytics client",
-    "/space.html: missing title",
-    "/insights/ai-agent-control-gap-2026.html: missing first-party analytics client",
     "/insights/ai-agent-control-gap-2026.html: missing title"
   ],
   "warnings": [
-    "Production has fewer internal links than the current repository source; deployment may be behind.",
     "Apex domain serves different page content from www. Domain assignment needs owner review; no DNS change was made."
   ],
   "health": "needs_attention",
