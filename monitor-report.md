@@ -44,3 +44,9 @@ No registrations, purchases, deposits, trading, or automatic changes to publishe
 - AIFO support says its partnership enquiry is under internal review only. FundedSquad accepted the affiliate application; one 50-point task was approved and three submissions require revision. Points are not cash commissions.
 - Production deployment `dpl_Djp7wUjDN4pSQNi6Yd8CofX5b8Ys` was READY with the www alias. Vault paid report checkout/storage remains paused; order count remains zero. Apex/www content mismatch remains an owner-approval issue.
 - Run report: `data/daily-run-2026-12-06.md`. No new outreach, registrations, applications, payments or KYC were performed.
+
+
+## Production deployment follow-up — 6 December 2026
+- The homepage/report/state updates are committed to GitHub main, but the production deployment attempt failed: Vercel returned HTTP 402 `payment_required`, `api-deployments-free-per-day`, retry after 86,400 seconds.
+- Latest READY production deployment remains `dpl_Djp7wUjDN4pSQNi6Yd8CofX5b8Ys` from older commit `28fe85fbc4b6254819cd2364acb3967add38a594`. Public www fetch confirms the old homepage status copy is still live. Do not claim the latest update is live.
+- No Vercel CLI or local repo checkout was available for fallback. Retry after 24 hours; no paid action, billing change or domain change.
