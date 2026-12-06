@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -153,11 +153,11 @@
     "tinyfish_monitor_count": 4
   },
   "pipeline_snapshot": {
-    "prospects": 46,
+    "prospects": 53,
     "partner_applications": 0,
     "affiliate_links": 5,
     "vault_orders": 0,
-    "site_events": 16,
+    "site_events": 17,
     "site_events_are_not_unique_visitors": true
   },
   "next_product_experiment": {
@@ -204,5 +204,44 @@
       "official_url": "https://lightning.ai/docs/platform/build/ai-studio",
       "status": "verified offer; account not created"
     }
-  ]
+  ],
+  "last_run": {
+    "date": "2026-12-06",
+    "latest_commit": "2f72ec1771efc9b2265efed538c498f77a989251",
+    "gmail": {
+      "fundingpips": "AI support says publisher personal link requires challenge purchase; affiliate form required for partnership listing; no purchase made and no form submitted.",
+      "fundingtraders": "Support confirms free $1K Try Out no longer available; no reopening information; recommends Discord promotions.",
+      "audacity": "No new competition-rule answer. A new-device security verification email arrived; code not used or repeated."
+    },
+    "supabase": {
+      "selene_prospect_pipeline": 53,
+      "selene_partner_leads": 0,
+      "selene_affiliate_links": 5,
+      "selene_outreach_activity": 11,
+      "selene_vault_orders": 0,
+      "selene_site_events": 17,
+      "selene_saas_leads": 0,
+      "selene_launch_waitlist": 0,
+      "network_service_inquiries": 0
+    },
+    "tinyfish_monitor_runs": [
+      "84ce7767-aca4-4bd7-a78f-349ba06e71aa",
+      "fe0a2ce8-d5b2-4f7c-b1f6-390ac48bc9d4",
+      "6fd2203f-14a9-4da3-9bf2-faa700c74802",
+      "6208abb7-3566-4443-ae5d-d9984430965b"
+    ],
+    "research_candidates": [
+      "Blur India Cosmetics funding expansion signal; verify company/contact before qualifying",
+      "Propper white-label prop platform; potential technology prospect, not verified contact",
+      "Your Bourse MT4/MT5/DXtrade connectivity; potential technology partner, not contacted",
+      "OctoFunded, QATS and Crystal Ball Markets affiliate candidates remain unapproved with India/platform/terms gaps"
+    ],
+    "blockers": [
+      "Selene Autonomous Ops Sentinel failed due current technical audit findings; report generated and committed",
+      "Customer research workflow failures on Dec 5 traced to SyntaxError in earlier commit at scripts/discover-prospects.mjs; current main source is newer, but no successful rerun verified",
+      "Apex/www domains serve different sites; no DNS/domain changes made"
+    ],
+    "no_outreach_sent_by_this_run": true,
+    "no_paid_tools_or_topups": true
+  }
 }
