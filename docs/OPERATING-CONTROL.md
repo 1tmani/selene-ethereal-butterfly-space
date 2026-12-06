@@ -112,3 +112,15 @@ Official provider pages were checked through TinyFish Hobby Fetch. These are fre
 - Mantis AI: public India funded-startup list and provider-advertised 500 one-time free credits on signup, no card. Treat as an optional lead source, not an approved Selene partner.
 - Lightning AI: free CPU workspace, up to 80 GPU hours after phone verification and 5 free credits. Use only if cloud compute becomes necessary; the user is tablet-first.
 - The Vault's free-resource section now links these providers. This is a directory, not a live API integration. Before connecting an API, create a provider account only with user approval, verify current quota/terms, store keys server-side, and use the provider only after cost/usage controls are implemented.
+
+
+## Verified recovery and expansion update (2026-12-06)
+- Source commit `671f25d9fc9d4e6aaab0005580a5a2efb5e6d48e` fixes the malformed Twitter-description meta tag on the AI-agent insight page and places the first-party analytics client in the head of network, space and insight pages.
+- Vercel deployment `dpl_JWJwrx99EEeRQfkCLBmsQH8ibDVK` is READY with `www.seleneetherealbutterfly.space` as a production alias. A live metadata fetch verified titles/descriptions for all three updated routes.
+- Customer research workflow run #11 (`47604693583`) completed successfully, including syntax check, research/storage and local fallback persistence.
+- Ops Sentinel runs `47606058125` and `47606061868` failed during deployment rollout; one captured the old insight title and the second hit a concurrent report-file rebase conflict. The next scheduled audit must recheck the READY deployment. The apex/www content mismatch remains an owner-approval issue; do not change DNS or project domain assignments.
+- All four existing TinyFish monitors returned successful results. Fresh public signals include Secret Alchemist, Modern Kitchens, Kapiva and QUA; they remain unqualified research candidates until official contact routes and deduplication are verified.
+- Current Supabase snapshot: 53 prospects, 0 partner leads, 11 outreach records, 5 affiliate-link rows, 0 Vault orders, 18 site events. Site events are not unique visitors.
+- Inbox updates: FundingTraders says its free Try Out has ended with no reopening date; FundingPips refers the non-affiliate listing question to its portal and personal link requires a challenge purchase; FundedSquad task submissions need revision and its support redirects partnership enquiries to its partnerships team; Audacity has no new competition-rule answer.
+- Bounces confirmed: `affiliate@fundedsmart.com` Google Group unavailable; `partners@ofunded.com` address not found. Do not retry without verified alternative contacts.
+- No outbound messages, forms, paid actions, account creation, challenge purchase, private-data sharing, payment changes or DNS changes were performed.
