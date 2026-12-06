@@ -1,6 +1,6 @@
 # Selene Operating Control and Recovery Protocol
 
-Last updated: 2026-12-05
+Last updated: 2026-12-06
 
 ## Purpose
 This repository and the connected Supabase project are the durable project memory. A ChatGPT conversation is an interface, not the system of record. When a conversation fills, a new session must resume from this document, the data ledgers below, the latest GitHub commit, and the latest Supabase records.
@@ -81,15 +81,16 @@ At the start of every new conversation or automation run:
 - Do not count duplicate responses as new leads. Keep separate counts for inserted, duplicate, rejected and locally queued records.
 
 
-## TinyFish free-first monitoring network (2026-12-05)
-Three search monitors are active on the existing USD 4.856 wallet. Their baseline runs used USD 0.015 total; current wallet is USD 4.841. Schedules use Asia/Kolkata local time:
+## TinyFish free-first monitoring network (2026-12-06)
+Four monitors are active on the existing wallet. The original three-monitor baseline used USD 0.015; the fourth monitor was added on 6 Dec. Four monitor runs on 6 Dec consumed USD 0.020 total. The last wallet observation was USD 4.841 on 5 Dec; the current balance has not been rechecked. Schedules use Asia/Kolkata local time:
 - `84ce7767-aca4-4bd7-a78f-349ba06e71aa` — India D2C funding and growth signals, daily 09:00.
 - `fe0a2ce8-d5b2-4f7c-b1f6-390ac48bc9d4` — MT5 prop technology partnerships, daily 09:15.
 - `6fd2203f-14a9-4da3-9bf2-faa700c74802` — prop-firm affiliate opportunities, daily 09:30.
+- `6208abb7-3566-4443-ae5d-d9984430965b` — free resources and API credits watch, daily 09:45.
 - TinyFish pricing observed: Hobby Search USD 0/query; Hobby Fetch USD 0/URL; Monitor USD 0.005/run; Browser USD 0.002/min; Agent USD 0.016/step; Deep Research USD 2/run; FastPass USD 3/pass.
-- Use Hobby search/fetch first. The three monitors cost approximately USD 0.015/day at one run each, or about USD 0.45 per 30 days if no extra paid usage. Do not use Deep Research, FastPass or paid browser/agent workflows unless a customer has prepaid for that task or the user explicitly approves.
-- Current TinyFish wallet: USD 4.841. Auto-reload remains unconfigured. No top-up.
-- Firecrawl current balance: 833 / 1,000 plan credits. Conserve; use only for narrow official-source verification when free Hobby routes are insufficient.
+- Use Hobby search/fetch first. The four monitors cost approximately USD 0.020/day at one run each, or about USD 0.60 per 30 days if no extra paid usage. Do not use Deep Research, FastPass or paid browser/agent workflows unless a customer has prepaid for that task or the user explicitly approves.
+- Last observed TinyFish wallet: USD 4.841 on 2026-12-05; the four runs on 2026-12-06 consumed USD 0.020. Current wallet not rechecked. Auto-reload remains unconfigured. No top-up.
+- Last observed Firecrawl balance: 833 / 1,000 plan credits on 2026-12-05; not rechecked on 6 Dec. Conserve; use only for narrow official-source verification when free Hobby routes are insufficient.
 
 ## Additional verified pipeline records (2026-12-05)
 - Current prospect pipeline count: 46.
