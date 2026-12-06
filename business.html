@@ -43,6 +43,25 @@ body{background:radial-gradient(ellipse at 85% -10%,#74532638 0,transparent 35%)
 
 #pricing .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:640px){#pricing .grid{grid-template-columns:1fr}}
+
+/* Selene unified art direction: Business Studio */
+:root{--bg:#050a14;--panel:#0c1627;--line:#34465f;--ice:#9bd8f2;--gold:#e8c78a;--shadow:0 28px 90px #0009}
+body{background:radial-gradient(ellipse at 80% 0,#25466a55,transparent 34%),radial-gradient(ellipse at 6% 28%,#7b2b4928,transparent 30%),linear-gradient(180deg,#070c17,#050a13);color:#f4f1eb}
+.nav{position:sticky;top:0;z-index:40;background:#070d18ed;backdrop-filter:blur(18px);border-bottom:1px solid #a9cce322}
+.brand{letter-spacing:.13em}.links{gap:12px}
+.hero{position:relative;overflow:hidden;padding:clamp(34px,6vw,76px);border:1px solid #a5c6e044;border-radius:30px;background:radial-gradient(ellipse at 82% 22%,#6e365c55,transparent 38%),linear-gradient(125deg,#121d32,#0b1322 65%,#17243a);box-shadow:0 35px 100px #0009}
+.hero:after{content:"";position:absolute;right:4%;top:10%;width:clamp(190px,28vw,330px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 27%,#fff0d7,#dcb574 14%,#a34c69 38%,#3a2c50 62%,#0c1628 74%);box-shadow:0 0 100px #b87e9a55;opacity:.55;pointer-events:none}
+.hero>div:first-child{position:relative;z-index:1}
+.visual{border:1px solid #a5d9ef55;background:radial-gradient(circle at 50% 42%,#5a3965,#182944 55%,#091321 84%);box-shadow:0 25px 75px #0008}
+.visual:before,.visual:after{border-color:#e7c68a55}
+section{scroll-margin-top:95px}
+.card,.proof div,.stat,.panel{border-color:#a9c6e028;border-radius:18px;box-shadow:0 15px 42px #0003}
+.card{background:linear-gradient(150deg,#16253b,#0b1525)}
+.card:hover{transform:translateY(-4px);border-color:#d6b67a77;transition:.2s}
+.btn{border-radius:10px}
+.footer{background:#070c16;border-top:1px solid #a9c6e022}
+@media(max-width:760px){.hero{padding:28px 21px;border-radius:20px}.hero:after{opacity:.2;right:-25px;top:25px;width:190px}}
+
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Selene Business Studio","url":"https://www.seleneetherealbutterfly.space/business.html","description":"Evidence-led ecommerce storefront audits, workflow automation discovery and trading-operations software pilots."}
