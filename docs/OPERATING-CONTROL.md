@@ -124,3 +124,11 @@ Official provider pages were checked through TinyFish Hobby Fetch. These are fre
 - Inbox updates: FundingTraders says its free Try Out has ended with no reopening date; FundingPips refers the non-affiliate listing question to its portal and personal link requires a challenge purchase; FundedSquad task submissions need revision and its support redirects partnership enquiries to its partnerships team; Audacity has no new competition-rule answer.
 - Bounces confirmed: `affiliate@fundedsmart.com` Google Group unavailable; `partners@ofunded.com` address not found. Do not retry without verified alternative contacts.
 - No outbound messages, forms, paid actions, account creation, challenge purchase, private-data sharing, payment changes or DNS changes were performed.
+
+
+## 2026-12-06 daily handover
+- Latest daily run report: `data/daily-run-2026-12-06.md`.
+- Durable state was updated with the 6 Dec run and Evercrest Funding as a pending affiliate research candidate only.
+- Four existing TinyFish monitors were checked successfully; no qualifying new free prop offer found. BrightFunded account already exists for the user's email; FundingTraders says Try Out is no longer available.
+- New official XAUUSD leverage confirmations: Blue Guardian CFD gold 1:20 max on 1-Step evaluation and 1:10 on 2-Step/Instant/funded models; FTMO 1:50 Standard and 1:15 Swing.
+- Homepage's stale “Waiting for first scheduled run” label and FTMO approval date were corrected. Preserve all existing visual assets and routes.
