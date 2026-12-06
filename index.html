@@ -330,6 +330,70 @@ body{background:radial-gradient(ellipse at 80% -8%,#74532638 0,transparent 36%),
 .prop-hero-foot{position:relative;z-index:1;margin-top:25px;padding-top:17px;border-top:1px solid #ffffff1c;color:#9eafc3;font-size:10px;letter-spacing:.04em}
 @media(max-width:760px){.prop-hero{margin-top:20px;padding:25px 20px;border-radius:20px}.prop-hero-grid{grid-template-columns:1fr;gap:22px}.prop-proof{grid-template-columns:repeat(2,minmax(0,1fr))}.prop-proof-card{padding:13px}.prop-hero h1{font-size:clamp(38px,12vw,54px)}.prop-hero-actions .btn{flex:1 1 100%}}
 
+
+/* SELENE 2026 ART-DIRECTION PASS: hierarchy, atmosphere, compact navigation */
+:root{--bg:#050a14;--panel:#0c1627;--panel2:#111f33;--line:#253650;--text:#f4f1eb;--muted:#9eacc0;--red:#d94c66;--red2:#842e49;--gold:#e8c78a;--ice:#9bd8f2;--shadow:0 28px 90px #0009}
+html{scroll-padding-top:100px}
+body{background:radial-gradient(ellipse at 78% 5%,#253e6a55,transparent 30%),radial-gradient(ellipse at 7% 28%,#77233b2e,transparent 28%),linear-gradient(180deg,#070c17 0%,#080e1b 46%,#050a13 100%);font-family:Manrope,Inter,system-ui,sans-serif;letter-spacing:-.012em}
+.topline{background:linear-gradient(90deg,#160e1a,#111d31,#160e1a);border-bottom:1px solid #80604a55;color:#d9c7b0;letter-spacing:.16em;font-size:10px;padding:9px}
+.nav{position:sticky;top:0;z-index:50;padding:12px 0;background:#070d18eF;backdrop-filter:blur(18px);border-bottom:1px solid #b8d5f21a;box-shadow:0 12px 30px #0003}
+.brand{font-size:14px;letter-spacing:.13em;white-space:nowrap}
+.sigil{width:39px;height:39px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f4dfb3,#9d6e48 42%,#24182a 72%);border:1px solid #e8c78a;box-shadow:0 0 28px #c48a6b44;color:#130f19}
+.brand small{font-size:8px;letter-spacing:.16em}
+.navlinks{display:flex;align-items:center;gap:clamp(9px,1.3vw,19px);font-size:11px;white-space:nowrap}
+.navlinks>a:not(.btn){color:#b9c4d5;transition:color .2s}
+.navlinks>a:hover{color:var(--gold)}
+.navlinks .btn{padding:9px 13px;min-height:38px;font-size:11px}
+.nav-more{position:relative;color:#c7d5e4}
+.nav-more summary{list-style:none;cursor:pointer;padding:8px 10px;border:1px solid #52647a66;border-radius:9px}
+.nav-more summary::-webkit-details-marker{display:none}
+.nav-more-panel{position:absolute;right:0;top:calc(100% + 12px);width:220px;padding:10px;display:grid;gap:3px;background:#0d1727;border:1px solid #647b9955;border-radius:14px;box-shadow:0 22px 60px #000b}
+.nav-more-panel a{padding:9px 10px;border-radius:8px;color:#c5d0df;font-size:12px}
+.nav-more-panel a:hover{background:#1a2a41;color:#f3d69c}
+.prop-hero{margin:34px auto 28px;min-height:510px;padding:clamp(28px,5vw,66px);border:1px solid #9cbde04a;border-radius:30px;background:radial-gradient(ellipse at 82% 28%,#6b315b55,transparent 35%),radial-gradient(ellipse at 70% 90%,#244e7955,transparent 40%),linear-gradient(120deg,#101a2d 0%,#0b1322 52%,#121d31 100%);box-shadow:0 35px 100px #0009;position:relative}
+.prop-hero:before{inset:13px;border:1px solid #d9c59c1c;border-radius:22px}
+.prop-hero:after{content:"";position:absolute;right:7%;top:12%;width:clamp(210px,28vw,340px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 34% 27%,#fff0d7 0,#dfb877 12%,#a54d69 34%,#3c294c 58%,#0b1423 72%);box-shadow:0 0 70px #bd759355,0 0 150px #6c9fd322;opacity:.8;z-index:0;pointer-events:none}
+.prop-hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(220px,.65fr);gap:40px}
+.prop-hero-grid>div:first-child{position:relative;z-index:2}
+.prop-hero h1{font:clamp(43px,6.3vw,78px)/.99 "Space Grotesk",Georgia,serif;max-width:760px;letter-spacing:-.065em;margin:22px 0;color:#f8f4ee}
+.prop-hero h1 em{background:linear-gradient(90deg,#f2dcae,#e49a9d,#a8d7ed);background-clip:text;color:transparent;font-style:normal}
+.prop-hero-copy{font-size:clamp(15px,1.45vw,18px);max-width:590px;color:#bac7d8;line-height:1.8}
+.prop-hero-kicker{background:#111e31cc;border-color:#b6d8ee55;color:#d5e9f4;letter-spacing:.13em}
+.prop-proof{position:relative;z-index:2;gap:10px}
+.prop-proof-card{background:#0a1424c9;border:1px solid #b6d4ef33;backdrop-filter:blur(16px);border-radius:15px;box-shadow:0 14px 40px #0004}
+.prop-proof-card strong{font:600 19px "Space Grotesk";color:#f0d9a9}
+.prop-proof-card span{font-size:11px;color:#b6c4d5}
+.prop-hero-actions .btn{border-radius:10px;min-height:46px}
+.btn{border-radius:10px;transition:transform .2s,filter .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 13px 30px #0005}
+.btn.gold{background:linear-gradient(135deg,#f2d9a5,#c29155);color:#211725;border-color:#f2d9a5}
+.btn.secondary{background:#101d30;border-color:#627b9b77;color:#e7edf5}
+section{scroll-margin-top:95px}
+.sectionhead h2,.selene-member-value h2,.selene-service-highlight h2,.gold-house h2{font-family:"Space Grotesk",Georgia,serif;letter-spacing:-.045em}
+.selene-member-value,.selene-service-highlight,.gold-house{position:relative}
+.selene-member-value{padding:34px 34px 28px;border:1px solid #b7d7ef27;border-radius:24px;background:linear-gradient(135deg,#111d30eF,#0b1423eF);box-shadow:0 25px 65px #0005}
+.selene-member-grid,.selene-service-grid{gap:13px}
+.selene-member-card,.selene-service-card,.offer,.card,.panel,.stat,.metric{border-radius:17px;border-color:#9eb9d326;box-shadow:0 14px 36px #0002}
+.selene-member-card{background:linear-gradient(145deg,#17243a,#0c1525)}
+.selene-member-card h3,.selene-service-card h3{font-family:"Space Grotesk";letter-spacing:-.025em}
+.selene-member-card p,.selene-service-card p{color:#aebdd0;line-height:1.7}
+.selene-service-highlight{padding:30px;border:1px solid #b78b6333;border-radius:24px;background:radial-gradient(ellipse at 95% 0,#70445a38,transparent 42%),linear-gradient(140deg,#171a2b,#0b1321);box-shadow:0 25px 65px #0005}
+.selene-service-card{background:#101a2beF}
+.selene-service-card.featured{border-color:#d4ad7155;background:linear-gradient(145deg,#2a2130,#121b2b)}
+.gold-house{border:1px solid #b98e5c55;border-radius:25px;overflow:hidden;box-shadow:0 30px 80px #0007}
+.gold-house-inner{background:radial-gradient(ellipse at 85% 12%,#9b623e33,transparent 34%),linear-gradient(135deg,#171624,#0b1320)}
+.gold-category{background:#111a2a;border:1px solid #d1ad7730;border-radius:17px}
+.offer{background:linear-gradient(155deg,#15243a,#0a1423 80%);transition:transform .22s,border-color .22s,box-shadow .22s}
+.offer:hover,.selene-member-card:hover,.selene-service-card:hover{transform:translateY(-4px);border-color:#d4b77a77;box-shadow:0 22px 50px #0006}
+.tabs .tab.active{background:#493047;border-color:#c17d8b}
+.filters{background:#0d1728;border-color:#8aa6c52b;border-radius:16px}
+.field{background:#080f1c;border-color:#42536c;border-radius:10px}
+.footer{background:#070c16;border-top:1px solid #a4c2e022}
+@media(max-width:1100px){.navlinks{gap:8px}.navlinks>a:nth-child(4){display:none}.prop-hero:after{right:3%;opacity:.55}}
+@media(max-width:850px){.nav{position:relative;align-items:flex-start;flex-wrap:wrap}.navlinks{order:2;width:100%;overflow-x:auto;padding:5px 0 8px;gap:9px}.navlinks>a,.nav-more summary{font-size:11px}.prop-hero:after{width:210px;right:5%;top:15%;opacity:.35}.prop-hero-grid{grid-template-columns:1fr}.prop-proof{grid-template-columns:repeat(2,minmax(0,1fr))}.selene-member-value,.selene-service-highlight{padding:22px}}
+@media(max-width:560px){.topline{font-size:9px;letter-spacing:.08em}.brand{font-size:12px}.brand small{font-size:7px}.navlinks{gap:7px}.navlinks>a{padding:7px 9px;border:1px solid #51678344;border-radius:99px}.navlinks .btn{flex:0 0 auto}.prop-hero{margin:18px auto 22px;padding:26px 20px;min-height:0}.prop-hero:after{width:165px;right:-25px;top:25px;opacity:.23}.prop-hero h1{font-size:clamp(40px,12vw,55px);max-width:100%}.prop-hero-copy{font-size:14px}.prop-proof{grid-template-columns:1fr 1fr}.prop-proof-card{padding:12px}.selene-member-value,.selene-service-highlight{padding:19px;border-radius:18px}.sectionhead{display:block}.sectionhead>.btn{margin-top:14px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Selene Prop Intelligence","url":"https://www.seleneetherealbutterfly.space/","description":"Independent prop firm offer tracking, free trial comparisons, trading competition monitoring and risk tools."}</script>
 <script type="application/ld+json">
@@ -348,7 +412,12 @@ body{background:radial-gradient(ellipse at 80% -8%,#74532638 0,transparent 36%),
 <div class="topline">SELENE PROP · TRADER RESEARCH · <a href="business.html" style="color:var(--gold);text-decoration:underline">BUSINESS STUDIO · ECOMMERCE AUDITS & AUTOMATION ↗</a></div>
 <header class="wrap nav">
 <a class="brand" href="#"><span class="sigil">S</span><span>SELENE <span style="color:var(--gold)">PROP</span><small>TRADING PROGRAMMES · TRADER PROFILES · RISK INTELLIGENCE</small></span></a>
-<nav class="navlinks"><a href="#selene-gold-house">Gold House</a><a href="#account-models">Programmes</a><a href="#offers">Competition Arena</a><a href="#founders-list">Early access</a><a href="#trader-wall">Trader wall</a><a href="#models">Trading routes</a><a href="#saas">Prop-firm SaaS</a><a href="#calculator">Risk tools</a><a href="#offers">Research</a><a href="#weekly-rewards">Weekly quests</a><a href="business.html">Business Studio</a><a href="/network.html">Selene Network</a><a href="/network-dashboard.html">Network Workspace</a><a href="/guide.html" style="color:#8eeaff">Site Guide</a><a href="/space.html" style="color:#8eeaff;text-shadow:0 0 12px #56cfff66">Space Network ✦</a><a href="/space-guide.html" style="color:#8eeaff">Space Guide</a><a href="/insights/ai-agent-control-gap-2026.html">Insights</a><a href="software.html">Selene Engine</a><a href="/vault.html" style="color:#b9ddff">Utility Vault</a><a class="btn secondary" href="#member-access">Member access</a></nav>
+<nav class="navlinks" aria-label="Main navigation">
+<a href="#offers">Opportunities</a><a href="#calculator">Risk tools</a><a href="#account-models">Programmes</a><a href="#partners">Partners</a><a href="business.html">Business Studio</a>
+<details class="nav-more"><summary>Explore <span>⌄</span></summary><div class="nav-more-panel">
+<a href="#selene-gold-house">Gold House</a><a href="#founders-list">Early access</a><a href="#trader-wall">Trader wall</a><a href="#models">Trading routes</a><a href="#saas">Prop-firm SaaS</a><a href="#weekly-rewards">Weekly quests</a><a href="/network.html">Selene Network</a><a href="/network-dashboard.html">Network Workspace</a><a href="/space.html">Space Network</a><a href="/insights/ai-agent-control-gap-2026.html">Insights</a><a href="/software.html">Selene Engine</a><a href="/vault.html">Utility Vault</a><a href="/guide.html">Site Guide</a>
+</div></details>
+<a class="btn secondary" href="#member-access">Member access</a></nav>
 </header>
 <main>
 <section class="wrap prop-hero" aria-labelledby="prop-hero-title">
