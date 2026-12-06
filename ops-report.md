@@ -1,6 +1,6 @@
 # Selene Ops Sentinel
 
-Checked: 2026-12-06T04:31+00:00 UTC
+Checked: 2026-12-06T12:19+00:00 UTC
 
 **Health:** needs_attention
 
@@ -58,12 +58,3 @@ Checked: 2026-12-06T04:31+00:00 UTC
 - None
 
 This report measures technical reachability and source structure only. It does not claim visitor counts, search rankings, leads, conversions or revenue.
-
-
-## Deployment status after 6 Dec source update
-- GitHub main contains homepage/report/state changes through commit `a32ed8fa0ceaf41f985797e20b6bb263f8f8d8e3`.
-- Attempted a production deployment of that exact commit to the existing Vercel project. Vercel returned HTTP 402 `payment_required`, code `api-deployments-free-per-day`, with `retryAfter: 86400` (24 hours).
-- The latest READY production deployment remains `dpl_Djp7wUjDN4pSQNi6Yd8CofX5b8Ys`, built from older commit `28fe85fbc4b6254819cd2364acb3967add38a594`. It still owns the www alias.
-- A live fetch of www confirms the homepage still displays the old “Waiting for first scheduled run” label and old FTMO approval date. The new copy is committed but **not live**.
-- No local Vercel CLI or checked-out repository was available for a CLI fallback. Retry after the 24-hour limit window; do not change billing, top up or alter domains.
-- Existing www pages remain reachable; the apex/www content mismatch remains an owner-approval issue. No DNS/domain assignment changed.
