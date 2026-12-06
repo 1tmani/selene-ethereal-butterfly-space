@@ -66,7 +66,7 @@
       "personal_link": false
     }
   ],
-  "last_website_refinement": "2026-12-05: added cross-navigation, AWeber advocate disclosure, Clarity Traders application card and FTMO US route.",
+  "last_website_refinement": "2026-12-06: redesigned homepage art direction and compact navigation; unified Business Studio and Utility Vault visual styling; Vercel production deployment READY; live text/metadata fetch passed.",
   "raw_research_archive": "data/raw-source-signals.json",
   "prospect_inbox": "data/prospect-inbox.json",
   "worker_policy": "Only recent named-company signals with direct publisher URLs enter the prospect inbox; generic lists/reviews stay in raw archive.",
@@ -309,5 +309,36 @@
       "official_contact_page": "https://www.modernkitchens.co.in/contact",
       "outreach": "not sent; public business contact is not consent"
     }
+  },
+  "website_design_status": {
+    "date": "2026-12-06",
+    "commit": "ddcba33d8effb8b33c844bd8d5b90a6da77b0b20",
+    "homepage_commit": "28fe85fbc4b6254819cd2364acb3967add38a594",
+    "changes": [
+      "compact primary navigation with Explore menu",
+      "sticky glass navigation",
+      "dark midnight, sapphire, crimson and antique-gold visual system",
+      "orbital hero artwork via CSS",
+      "improved spacing, card hierarchy, hover states and responsive rules",
+      "unified Business Studio and Utility Vault visual treatment"
+    ],
+    "deployment_id": "dpl_Djp7wUjDN4pSQNi6Yd8CofX5b8Ys",
+    "deployment_state": "READY",
+    "live_routes_verified": [
+      "/",
+      "/business.html",
+      "/vault.html"
+    ],
+    "limitation": "Live crawler verified content and metadata, not screenshot/pixel-level visual rendering. User-facing automation control centre and live backend status UI are still not implemented."
+  },
+  "automation_inventory": {
+    "enabled": 3,
+    "disabled": 7,
+    "enabled_titles": [
+      "Autonomous Revenue Builder",
+      "Affiliate & Inbox Operator",
+      "Free Funding & Partner Hunter"
+    ],
+    "note": "Existing automations operate through ChatGPT task schedules and GitHub Actions; they are not yet represented as a user-facing dashboard on the website."
   }
 }
