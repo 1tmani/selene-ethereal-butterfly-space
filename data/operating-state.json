@@ -207,7 +207,7 @@
   ],
   "last_run": {
     "date": "2026-12-06",
-    "latest_commit": "2f72ec1771efc9b2265efed538c498f77a989251",
+    "latest_commit": "2cf51b917b6a42c189614201fba22fc344c8db5e",
     "gmail": {
       "fundingpips": "AI support says publisher personal link requires challenge purchase; affiliate form required for partnership listing; no purchase made and no form submitted.",
       "fundingtraders": "Support confirms free $1K Try Out no longer available; no reopening information; recommends Discord promotions.",
@@ -242,6 +242,7 @@
       "Apex/www domains serve different sites; no DNS/domain changes made"
     ],
     "no_outreach_sent_by_this_run": true,
-    "no_paid_tools_or_topups": true
+    "no_paid_tools_or_topups": true,
+    "research_worker_fix": "Hardened XML source attribute parser with escaped quote capture; commit 2cf51b917b6a42c189614201fba22fc344c8db5e. Awaiting a successful scheduled/manual workflow run to verify."
   }
 }
