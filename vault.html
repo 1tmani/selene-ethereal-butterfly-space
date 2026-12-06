@@ -12,6 +12,21 @@
 @media(max-width:800px){.navlinks{display:none}.grid{grid-template-columns:1fr 1fr}.tools{grid-template-columns:1fr 1fr}.fields{grid-template-columns:1fr 1fr}.results{grid-template-columns:1fr 1fr}.partner{grid-template-columns:1fr}}
 @media(max-width:540px){.grid,.tools,.fields,.results{grid-template-columns:1fr}.wide{grid-column:auto}.paygrid{grid-template-columns:1fr}.qr{width:180px}.hero h1{font-size:42px}}
 @media print{body{background:white;color:#142233}.top,.nav,.hero,.section:not(#passport),.actions,.checkout,.footer,.notice,.no-print{display:none!important}#passport{padding:0!important}.report{display:block!important;margin:0;border:0;padding:0}}
+/* Selene unified art direction: Utility Vault */
+:root{--bg:#050b16;--panel:#0c192a;--line:#7caed133;--blue:#a6dcf7;--cyan:#8de8ed;--gold:#e8c78a}
+body{background:radial-gradient(ellipse at 83% 0,#244d7555,transparent 34%),radial-gradient(ellipse at 5% 28%,#63334a33,transparent 30%),linear-gradient(180deg,#06101d,#050a14);font-family:Manrope,system-ui,sans-serif}
+.nav{position:sticky;top:0;z-index:40;background:#07111feF;backdrop-filter:blur(18px);border-bottom:1px solid #9bcce322}
+.hero{position:relative;overflow:hidden;border:1px solid #9bcce055;background:radial-gradient(ellipse at 86% 18%,#81516b55,transparent 36%),radial-gradient(ellipse at 12% 100%,#285d8055,transparent 45%),linear-gradient(130deg,#13243c,#0a1525 65%,#17253b);box-shadow:0 35px 100px #0009}
+.hero:after{content:"";position:absolute;right:5%;top:8%;width:clamp(190px,27vw,330px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 34% 27%,#fff1d6,#dfb875 13%,#a14d6a 38%,#3a2d50 62%,#0a1728 74%);box-shadow:0 0 110px #bd789355;opacity:.55;pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.card,.tool,.panel,.metric{border-color:#9bcce02b;box-shadow:0 15px 42px #0003}
+.card,.tool{background:linear-gradient(150deg,#172840,#0b1728)}
+.tool{transition:transform .2s,border-color .2s}
+.tool:hover{transform:translateY(-4px);border-color:#dfc18b88}
+.btn{border-radius:10px}
+.footer{background:#06101d}
+@media(max-width:540px){.hero:after{opacity:.22;right:-28px;top:22px;width:185px}}
+
 </style></head>
 <body>
 <div class="top">SELENE UTILITY VAULT · FREE RISK TOOLS · PAID REPORTS PAUSED · PARTNER NETWORK</div>
