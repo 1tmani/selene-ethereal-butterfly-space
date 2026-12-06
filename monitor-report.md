@@ -33,3 +33,14 @@ Checked: 2026-12-05T11:12+00:00 UTC
 - [FundedTrading named Best Prop Firm Comparison Platform at London Prop Trading Expo Awards 2026](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13f199fb4c4d599574044dbad89f8b&url=https%3a%2f%2fwww.wboc.com%2fonline_features%2fpress_releases%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2farticle_68d4d4f9-75b4-5417-9903-812ae0d1ddf2.html&c=14528062533018351422&mkt=en-us) — Wed, 11 Nov 2026 18:25:00 GMT — UNVERIFIED
 
 No registrations, purchases, deposits, trading, or automatic changes to published offer rules are performed.
+
+
+## 6 December 2026 — current run
+- Checked at 09:57 Asia/Kolkata. Four existing TinyFish monitors completed successfully, each returning 10 discovery signals. These are discovery results, not 40 site audits.
+- Four distinct public websites were fetched in detail: Evercrest Funding, Audacity Capital, Secret Alchemist and Selene production. Official Gmail evidence was also checked for FTMO, Blue Guardian, BrightFunded, FundingTraders, FundedSquad and AIFO.
+- New qualifying free self-paced India/XAUUSD/MT5 offers: **0**. BrightFunded's offer remains subject to country/global daily caps, but BrightFunded confirmed an account already exists for the user's email, so a second claim must not be attempted. FundingTraders support confirmed on 5 Dec that Try Out is no longer available and has no known return date.
+- Blue Guardian confirmed gold leverage maxes at 1:20 on 1-Step evaluation and 1:10 on 2-Step/Instant/funded CFD models; no CFD model offers 1:100. FTMO confirmed XAUUSD at 1:50 Standard and 1:15 Swing.
+- Evercrest Funding was added to Supabase affiliate-link ledger as **pending**, with no personal link. Public terms omit India eligibility, minimum payout, exact commission tiers, self-referral and paid-promotion rules. Its trading programmes are simulated and reward decisions are subject to review/discretion. Do not publish as approved.
+- AIFO support says its partnership enquiry is under internal review only. FundedSquad accepted the affiliate application; one 50-point task was approved and three submissions require revision. Points are not cash commissions.
+- Production deployment `dpl_Djp7wUjDN4pSQNi6Yd8CofX5b8Ys` was READY with the www alias. Vault paid report checkout/storage remains paused; order count remains zero. Apex/www content mismatch remains an owner-approval issue.
+- Run report: `data/daily-run-2026-12-06.md`. No new outreach, registrations, applications, payments or KYC were performed.
