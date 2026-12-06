@@ -77,7 +77,7 @@
     "price_usd": 1,
     "payment_chain": "Solana mainnet",
     "payment_status": "deployed_edge_functions_pending_live_end_to_end_test",
-    "website_deployment": "dpl_5VJ8uFPoSd5CFmQnxGBCNdWwMSJh",
+    "website_deployment": "dpl_JWJwrx99EEeRQfkCLBmsQH8ibDVK",
     "website_deployment_state": "READY",
     "production_alias": "www.seleneetherealbutterfly.space",
     "partner_model": "two_sided_referral_pilot",
@@ -105,7 +105,7 @@
     ],
     "optional_provider": "Firecrawl",
     "fallback_storage": "data/prospect-inbox.json",
-    "last_verified_run": "2026-12-05",
+    "last_verified_run": "2026-12-06",
     "last_verified_run_status": "success",
     "candidates_sent_to_supabase": 4,
     "local_fallback_candidates": 0,
@@ -157,7 +157,7 @@
     "partner_applications": 0,
     "affiliate_links": 5,
     "vault_orders": 0,
-    "site_events": 17,
+    "site_events": 18,
     "site_events_are_not_unique_visitors": true
   },
   "next_product_experiment": {
@@ -244,5 +244,58 @@
     "no_outreach_sent_by_this_run": true,
     "no_paid_tools_or_topups": true,
     "research_worker_fix": "Hardened XML source attribute parser with escaped quote capture; commit 2cf51b917b6a42c189614201fba22fc344c8db5e. Awaiting a successful scheduled/manual workflow run to verify."
+  },
+  "latest_recovery": {
+    "date": "2026-12-06",
+    "latest_verified_repository_commit_before_state_update": "b51604d795edc651d0c2b5288d6975ef066aaa2d",
+    "website_source_fix_commit": "671f25d9fc9d4e6aaab0005580a5a2efb5e6d48e",
+    "production_deployment": {
+      "id": "dpl_JWJwrx99EEeRQfkCLBmsQH8ibDVK",
+      "state": "READY",
+      "alias": "www.seleneetherealbutterfly.space"
+    },
+    "verified_live_metadata_pages": [
+      "/network.html",
+      "/space.html",
+      "/insights/ai-agent-control-gap-2026.html"
+    ],
+    "customer_research_workflow": {
+      "run_id": 47604693583,
+      "run_number": 11,
+      "status": "completed",
+      "conclusion": "success",
+      "job": "discover-public-prospects"
+    },
+    "operations_audit": {
+      "latest_runs": [
+        47606058125,
+        47606061868
+      ],
+      "conclusion": "failure",
+      "reason": "audit executed during production rollout and observed the previous empty title on the insight page; second report persistence attempt hit concurrent report-file rebase conflict",
+      "remaining_warning": "apex and www serve different content; do not change DNS/domain assignment without owner approval",
+      "next_action": "allow the next scheduled ops sentinel to audit the READY deployment; inspect and reconcile apex routing only with explicit approval"
+    },
+    "free_monitors": {
+      "ids": [
+        "84ce7767-aca4-4bd7-a78f-349ba06e71aa",
+        "fe0a2ce8-d5b2-4f7c-b1f6-390ac48bc9d4",
+        "6fd2203f-14a9-4da3-9bf2-faa700c74802",
+        "6208abb7-3566-4443-ae5d-d9984430965b"
+      ],
+      "runs_completed": 4,
+      "provider_status": "all returned HTTP 200"
+    },
+    "gmail": {
+      "fundingtraders": "support confirmed free Try Out no longer available; no reopening date",
+      "fundingpips": "support referred non-affiliate listing question to application portal; personal link requires challenge purchase",
+      "fundedsquad": "reward-task submissions need revision; support redirected partnership query to partnerships@fundedsquad.com",
+      "audacity": "no new competition-rule reply; latest substantive answer remains 2026-11-30"
+    },
+    "bounces": [
+      "affiliate@fundedsmart.com Google Group may not exist or accept posts",
+      "partners@ofunded.com address not found"
+    ],
+    "safety": "No emails sent; no forms submitted; no paid actions; no private dashboards shared; no payment or DNS changes"
   }
 }
