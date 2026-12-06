@@ -268,7 +268,10 @@
         "deployment_id": "dpl_HYQse8gMxhyzipyWJsM6eMWou3ov",
         "state": "READY",
         "commit": "78b46465d1ff84bdbbeb0af630c190761a361690",
-        "alias": "www.seleneetherealbutterfly.space"
+        "alias": "www.seleneetherealbutterfly.space",
+        "pending_documentation_deployment": "dpl_HTwxpnSD6WXsiuxnRcWZrQr7eEMq",
+        "pending_state": "QUEUED",
+        "last_verified_live_commit": "78b46465d1ff84bdbbeb0af630c190761a361690"
       },
       "wallet_usd": 2.12,
       "monitor_cost_usd": 0.02,
@@ -380,7 +383,7 @@
       "Evercrest Funding"
     ],
     "status": "completed",
-    "production_update": "READY deployment dpl_HYQse8gMxhyzipyWJsM6eMWou3ov built from main commit 78b46465d1ff84bdbbeb0af630c190761a361690; www alias verified",
+    "production_update": "Site source commit 78b46465d1ff84bdbbeb0af630c190761a361690 is READY and www verified. Documentation/state-only commits from run 11 triggered additional Vercel Git builds, currently BUILDING/QUEUED; not yet claimed live.",
     "official_domains_fetched": 7,
     "coverage_note": "Seven distinct public domains individually fetched; four TinyFish monitors returned 10 results each, not counted as website audits.",
     "new_qualified_records": 1,
@@ -392,15 +395,20 @@
     "paid_enrichment_used": false
   },
   "deployment_blocker": {
-    "status": "resolved_for_latest_main_commit",
+    "status": "documentation_commits_pending_vercel_git_build",
     "attempted_at": "2026-12-06T09:59:00+05:30",
     "target_commit": "a32ed8fa0ceaf41f985797e20b6bb263f8f8d8e3",
-    "last_live_commit": "28fe85fbc4b6254819cd2364acb3967add38a594",
+    "last_live_commit": "78b46465d1ff84bdbbeb0af630c190761a361690",
     "reason": "Vercel deployment API returned HTTP 402 payment_required: api-deployments-free-per-day limit exceeded; retryAfter 86400 seconds.",
     "cli_fallback": "Unavailable in this runtime: no Vercel CLI and no local repository checkout.",
-    "next_retry": "Continue monitoring the existing Git integration; do not change billing or domains.",
+    "next_retry": "Check the existing Git-triggered deployments for completion. Do not create another deployment or change billing.",
     "latest_live_deployment": "dpl_HYQse8gMxhyzipyWJsM6eMWou3ov",
     "latest_live_commit": "78b46465d1ff84bdbbeb0af630c190761a361690",
-    "resolution": "Vercel Git integration produced a READY production deployment from the latest observed main commit; www alias verified. No manual deploy retry needed."
+    "resolution": "Website source commit 78b46465d1ff84bdbbeb0af630c190761a361690 is READY and www was verified. This run's documentation/state-only commits triggered new Vercel Git builds that are still BUILDING/QUEUED; site content was not changed in those commits.",
+    "pending_commit": "793249d5c7cc2cf162e15c7bde70e05623bc9e91",
+    "pending_deployment": "dpl_HTwxpnSD6WXsiuxnRcWZrQr7eEMq",
+    "pending_state": "QUEUED",
+    "intermediate_deployment": "dpl_33QH4LU7j8KmzLSNj3G3G5GWrqxq",
+    "intermediate_state": "BUILDING"
   }
 }
