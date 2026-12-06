@@ -73,7 +73,7 @@
       "gaps": "India eligibility, payout threshold, exact tier thresholds, self-referral and paid-ad rules"
     }
   ],
-  "last_website_refinement": "2026-12-06: redesigned homepage art direction and compact navigation; unified Business Studio and Utility Vault visual styling; Vercel production deployment READY; live text/metadata fetch passed.",
+  "last_website_refinement": "2026-12-06: homepage, Business Studio and Utility Vault verified on www production alias; latest main commit 78b46465d1ff84bdbbeb0af630c190761a361690 live via Vercel Git integration; /business.html and /vault.html metadata/content fetched successfully.",
   "raw_research_archive": "data/raw-source-signals.json",
   "prospect_inbox": "data/prospect-inbox.json",
   "worker_policy": "Only recent named-company signals with direct publisher URLs enter the prospect inbox; generic lists/reviews stay in raw archive.",
@@ -160,11 +160,11 @@
     "tinyfish_monitor_count": 4
   },
   "pipeline_snapshot": {
-    "prospects": 54,
+    "prospects": 60,
     "partner_applications": 0,
-    "affiliate_links": 5,
+    "affiliate_links": 9,
     "vault_orders": 0,
-    "site_events": 18,
+    "site_events": 20,
     "site_events_are_not_unique_visitors": true
   },
   "next_product_experiment": {
@@ -250,7 +250,31 @@
     ],
     "no_outreach_sent_by_this_run": true,
     "no_paid_tools_or_topups": true,
-    "research_worker_fix": "Hardened XML source attribute parser with escaped quote capture; commit 2cf51b917b6a42c189614201fba22fc344c8db5e. Awaiting a successful scheduled/manual workflow run to verify."
+    "research_worker_fix": "Hardened XML source attribute parser with escaped quote capture; commit 2cf51b917b6a42c189614201fba22fc344c8db5e. Awaiting a successful scheduled/manual workflow run to verify.",
+    "latest_commit_before_run": "78b46465d1ff84bdbbeb0af630c190761a361690",
+    "run_11": {
+      "report": "data/automation-run-11-2026-12-06.md",
+      "gogreen": "Human sales-manager reply requested contact number; user replied by email at 10:21 UTC; not yet a qualified buyer.",
+      "fundingtraders": "Positive partner interest remains open; user sent privacy-safe response at 10:32 UTC; India eligibility and terms unconfirmed.",
+      "new_prop_technology_record": "Propper inserted into Supabase as researched, fit 82; no outreach sent.",
+      "pipeline_counts": {
+        "prospects": 60,
+        "partner_applications": 0,
+        "affiliate_links": 9,
+        "vault_orders": 0,
+        "site_events": 20
+      },
+      "production": {
+        "deployment_id": "dpl_HYQse8gMxhyzipyWJsM6eMWou3ov",
+        "state": "READY",
+        "commit": "78b46465d1ff84bdbbeb0af630c190761a361690",
+        "alias": "www.seleneetherealbutterfly.space"
+      },
+      "wallet_usd": 2.12,
+      "monitor_cost_usd": 0.02,
+      "automation_email_sent": false,
+      "verified_new_revenue": 0
+    }
   },
   "latest_recovery": {
     "date": "2026-12-06",
@@ -349,24 +373,34 @@
     "note": "Existing automations operate through ChatGPT task schedules and GitHub Actions; they are not yet represented as a user-facing dashboard on the website."
   },
   "last_research_run": {
-    "checked_at": "2026-12-06T09:57:31+05:30",
-    "report": "data/daily-run-2026-12-06.md",
+    "checked_at": "2026-12-06T16:17:32+05:30",
+    "report": "data/automation-run-11-2026-12-06.md",
     "qualifying_free_offers": 0,
     "new_affiliate_candidates": [
       "Evercrest Funding"
     ],
-    "status": "completed; four TinyFish monitors successful; official offer verification remains strict",
-    "production_update": "committed to GitHub main; not yet live because Vercel daily deployment API limit blocked deployment",
+    "status": "completed",
+    "production_update": "READY deployment dpl_HYQse8gMxhyzipyWJsM6eMWou3ov built from main commit 78b46465d1ff84bdbbeb0af630c190761a361690; www alias verified",
     "official_domains_fetched": 7,
-    "coverage_note": "Seven distinct public domains individually fetched; four TinyFish monitors returned 10 results each, not counted as website audits."
+    "coverage_note": "Seven distinct public domains individually fetched; four TinyFish monitors returned 10 results each, not counted as website audits.",
+    "new_qualified_records": 1,
+    "new_record": "Propper; status researched; fit 82; official roadmap updated 2026-12-04",
+    "monitor_runs": 4,
+    "monitor_results_each": 10,
+    "monitor_provider_status": "HTTP 200",
+    "tinyfish_wallet_usd": 2.12,
+    "paid_enrichment_used": false
   },
   "deployment_blocker": {
-    "status": "blocked",
+    "status": "resolved_for_latest_main_commit",
     "attempted_at": "2026-12-06T09:59:00+05:30",
     "target_commit": "a32ed8fa0ceaf41f985797e20b6bb263f8f8d8e3",
     "last_live_commit": "28fe85fbc4b6254819cd2364acb3967add38a594",
     "reason": "Vercel deployment API returned HTTP 402 payment_required: api-deployments-free-per-day limit exceeded; retryAfter 86400 seconds.",
     "cli_fallback": "Unavailable in this runtime: no Vercel CLI and no local repository checkout.",
-    "next_retry": "2026-12-07 after the 24-hour API limit window; do not change billing or buy credits."
+    "next_retry": "Continue monitoring the existing Git integration; do not change billing or domains.",
+    "latest_live_deployment": "dpl_HYQse8gMxhyzipyWJsM6eMWou3ov",
+    "latest_live_commit": "78b46465d1ff84bdbbeb0af630c190761a361690",
+    "resolution": "Vercel Git integration produced a READY production deployment from the latest observed main commit; www alias verified. No manual deploy retry needed."
   }
 }
