@@ -50,3 +50,5 @@ No registrations, purchases, deposits, trading, or automatic changes to publishe
 - The homepage/report/state updates are committed to GitHub main, but the production deployment attempt failed: Vercel returned HTTP 402 `payment_required`, `api-deployments-free-per-day`, retry after 86,400 seconds.
 - Latest READY production deployment remains `dpl_Djp7wUjDN4pSQNi6Yd8CofX5b8Ys` from older commit `28fe85fbc4b6254819cd2364acb3967add38a594`. Public www fetch confirms the old homepage status copy is still live. Do not claim the latest update is live.
 - No Vercel CLI or local repo checkout was available for fallback. Retry after 24 hours; no paid action, billing change or domain change.
+
+- Additional official technology-vendor checks expanded full-page coverage to seven domains: Propper, TradeTools Technology and FXUP were fetched after the initial four. Propper's published pricing is materially above a free pilot; TradeTools' MT5 integration page has no public pricing; FXUP is a branded broker app rather than a full prop risk/payout stack.
