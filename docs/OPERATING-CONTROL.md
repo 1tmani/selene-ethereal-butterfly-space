@@ -132,3 +132,9 @@ Official provider pages were checked through TinyFish Hobby Fetch. These are fre
 - Four existing TinyFish monitors were checked successfully; no qualifying new free prop offer found. BrightFunded account already exists for the user's email; FundingTraders says Try Out is no longer available.
 - New official XAUUSD leverage confirmations: Blue Guardian CFD gold 1:20 max on 1-Step evaluation and 1:10 on 2-Step/Instant/funded models; FTMO 1:50 Standard and 1:15 Swing.
 - Homepage's stale “Waiting for first scheduled run” label and FTMO approval date were corrected. Preserve all existing visual assets and routes.
+
+
+## 2026-12-06 deployment recovery note
+- Latest homepage and report edits are committed on `main`, but the production deployment did not complete.
+- Vercel API rejected the deployment with HTTP 402 `api-deployments-free-per-day` and a 24-hour retry interval. The last READY deployment is still built from commit `28fe85fbc4b6254819cd2364acb3967add38a594`; the new homepage status label is not live.
+- No Vercel CLI or local source checkout was available for fallback. Retry after 24 hours. Do not purchase credits, alter billing, change DNS or reassign domains.
