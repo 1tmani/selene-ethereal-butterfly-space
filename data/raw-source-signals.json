@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T18:28:05.355Z",
+  "updated_at": "2026-12-06T03:43:53.646Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -706,6 +706,54 @@
       "source_published_at": "2026-11-18T08:52:00.000Z",
       "description": "Limassol, Cyprus, November 18th, 2026, More than 10 prop firms are preparing to launch 24/7 Perpetuals products through ArcaTrader, a multi-asset trading platform already used by more than 10,000 ...",
       "signal_quality": "candidate"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Media Release - Reliance Retail",
+      "title": "Media Release - Reliance Retail expands its beauty portfolio with the launch of AJIO Beauty One-stop destination for beauty, skincare, haircare, fragrances and personal care, delivering a wider selection, faster delivery and a seamless shop",
+      "publisher": "Facebook",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaGY4MVBUdFh5LWNFYjJVYThRMERDSXpUSFJzZjBkUnRZVmpqWTJnY25Rem5TcHpjblV6UWdTUGZvM3A5MmFqblBIZUtWNi1JcmpkZVlCSzlpTl91NnI4TFRTU294YWs4U0d6LWVHUnozLThySzRuR2JmZ0ZoVTlJNFprSFF3bzdyY05tZkxGSnNjNTRVLWxPLU5vUHR6VkZkOGVINFJ0dlpWV2lKTENWQ0RoWGZCaEx0a1ZrM2lEWURoZVBNaFk1WHJvRU9tUlBUQW4tNHYyVkRSd0RmTlRQenNNVHFtU3NzNjg0?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-07-22T07:00:00.000Z",
+      "description": "Media Release - Reliance Retail expands its beauty portfolio with the launch of AJIO Beauty One-stop destination for beauty, skincare, haircare, fragrances and personal care, delivering a wider selection, faster delivery and a seamless shopping experience M &nbsp;&nbsp; Facebook",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Forever 52",
+      "title": "Forever 52 Expands Retail Footprint with 4 New Stores in India; Targets 100 Outlets by 2026-End - Entrepreneur India",
+      "publisher": "Entrepreneur India",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWlVTNUoyaFdWXzdqLWpEdEN3aEFaYlhaSXFtLTJfcWl6WHlSUWtsYW0xWVJxR2pTTngxZDYzTC1RN3M2SnpqWjI2RDlDdHp6UEVJUjdMVGo3R3EzS0ZOUzdmZ291Z1N3UTBnclJVODRWUTFTVGpwTzNNdWNFOUtUZUxVOUIxTGRaaDM4aDhBRWJGa3lLVDdBWXFGaEhNOTNhdkREbDlBRnVmRjhCWGlqQXI5RHc1Nm5QeGZWNWRpUU5mcjNONV9BWW1FMUFNMl9vTWh5bmItd2Zad3lvQ1ljZw?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-03-10T07:00:00.000Z",
+      "description": "Forever 52 Expands Retail Footprint with 4 New Stores in India; Targets 100 Outlets by 2026-End &nbsp;&nbsp; Entrepreneur India",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Ezeefit Office Systems",
+      "title": "Ezeefit Office Systems Expands Pan-India from Mumbai, Launches E-commerce Modular Furniture Store with AI-Driven Workspace Customization - ANI News",
+      "publisher": "ANI News",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQNFdkU0JvNk5ENWJvbE9FdHZoRWhweTVZbWV3OVFYZFhfbUFMNXBLcEJFUVdoWGZoWkZyY1JtQ3Q1VXN4ZFptY1Q1dHhZZEN2cGIxeFBYbi1CUFphZGtTZDhvY0lNZi1TTnZKQV94Sjc5ZzZvbDJfOEhRY0hVdTNuZm9PS09oZ2s2M1ZzQ0FCMzdaeFBXcG9fWENNN1FicEdwdVBvYzQ4Qlkya3hpWjdZUUxWRk1PYndESVhQV19KVFF4QXZYR2lRd2J6cW1FQkxReUZyN3hvTnNLVnlLSkZRdkpjYWZFSHRQYTJDUVNKYWZxaWc4VGVQdDZaV1hLNmVPX1VYVk1NOFlBc21acFpKMExPTFU?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-03-16T07:00:00.000Z",
+      "description": "Ezeefit Office Systems Expands Pan-India from Mumbai, Launches E-commerce Modular Furniture Store with AI-Driven Workspace Customization &nbsp;&nbsp; ANI News",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Global Retail Brands Planning India Debut in 2026 - India Retailing",
+      "publisher": "India Retailing",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWXk2V1otNmlTbWJXZ2VMZU9KN0NqV2hRZERUeUVZM19lWU1CZUluT3NQbWY4UFMtd1JYRXFXZnpiMzJOT2ZkTXVONUEzcFRzSXNoNjhiVjhXWUViYVlrSEptWnBWQlFWWnVVRERFU3E0ZWl5Q0FVWUdEbkZ5SW41ZDJYNFJjX0U?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-01-05T08:00:00.000Z",
+      "description": "Global Retail Brands Planning India Debut in 2026 &nbsp;&nbsp; India Retailing",
+      "signal_quality": "raw_unverified"
     }
   ],
   "note": "Historical RSS output retained for audit. These records are raw signals, not qualified prospects."
