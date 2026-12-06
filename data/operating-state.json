@@ -356,7 +356,9 @@
       "Evercrest Funding"
     ],
     "status": "completed; four TinyFish monitors successful; official offer verification remains strict",
-    "production_update": "committed to GitHub main; not yet live because Vercel daily deployment API limit blocked deployment"
+    "production_update": "committed to GitHub main; not yet live because Vercel daily deployment API limit blocked deployment",
+    "official_domains_fetched": 7,
+    "coverage_note": "Seven distinct public domains individually fetched; four TinyFish monitors returned 10 results each, not counted as website audits."
   },
   "deployment_blocker": {
     "status": "blocked",
