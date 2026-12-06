@@ -355,6 +355,16 @@
     "new_affiliate_candidates": [
       "Evercrest Funding"
     ],
-    "status": "completed; four TinyFish monitors successful; official offer verification remains strict"
+    "status": "completed; four TinyFish monitors successful; official offer verification remains strict",
+    "production_update": "committed to GitHub main; not yet live because Vercel daily deployment API limit blocked deployment"
+  },
+  "deployment_blocker": {
+    "status": "blocked",
+    "attempted_at": "2026-12-06T09:59:00+05:30",
+    "target_commit": "a32ed8fa0ceaf41f985797e20b6bb263f8f8d8e3",
+    "last_live_commit": "28fe85fbc4b6254819cd2364acb3967add38a594",
+    "reason": "Vercel deployment API returned HTTP 402 payment_required: api-deployments-free-per-day limit exceeded; retryAfter 86400 seconds.",
+    "cli_fallback": "Unavailable in this runtime: no Vercel CLI and no local repository checkout.",
+    "next_retry": "2026-12-07 after the 24-hour API limit window; do not change billing or buy credits."
   }
 }
