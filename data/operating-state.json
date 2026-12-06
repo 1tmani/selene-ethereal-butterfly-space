@@ -153,7 +153,7 @@
     "tinyfish_monitor_count": 4
   },
   "pipeline_snapshot": {
-    "prospects": 53,
+    "prospects": 54,
     "partner_applications": 0,
     "affiliate_links": 5,
     "vault_orders": 0,
@@ -296,6 +296,18 @@
       "affiliate@fundedsmart.com Google Group may not exist or accept posts",
       "partners@ofunded.com address not found"
     ],
-    "safety": "No emails sent; no forms submitted; no paid actions; no private dashboards shared; no payment or DNS changes"
+    "safety": "No emails sent; no forms submitted; no paid actions; no private dashboards shared; no payment or DNS changes",
+    "latest_repository_commit_before_state_update": "551b67afcea4ba18fde96a7c2a0f4446cba63099",
+    "new_verified_research_record": {
+      "company": "Modern Kitchens",
+      "prospect_id": "71adb4a7-4e79-4ad3-8b6b-3af94ef935ba",
+      "status": "researched",
+      "category": "ecommerce_brand",
+      "source_url": "https://economictimes.indiatimes.com/tech/startups/former-delhivery-cfo-ajith-pai-joins-modern-kitchens-as-ceo-firm-raises-5-million/articleshow/136460617.cms",
+      "official_website": "https://www.modernkitchens.co.in/",
+      "official_business_contact": "info@acefoodspl.com",
+      "official_contact_page": "https://www.modernkitchens.co.in/contact",
+      "outreach": "not sent; public business contact is not consent"
+    }
   }
 }
