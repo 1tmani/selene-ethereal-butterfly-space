@@ -160,7 +160,7 @@
     "tinyfish_monitor_count": 4
   },
   "pipeline_snapshot": {
-    "prospects": 60,
+    "prospects": 61,
     "partner_applications": 0,
     "affiliate_links": 9,
     "vault_orders": 0,
@@ -214,49 +214,51 @@
   ],
   "last_run": {
     "date": "2026-12-07",
-    "latest_commit_before_run": "08694f9dd9c1beeb9cb5f1368e9ccd9738ef4051",
-    "report": "data/affiliate-inbox-run-2026-12-07.md",
+    "report": "data/automation-run-12-2026-12-07.md",
+    "latest_commit_before_run": "9d97cf498cdf45c057d494fbf1a3a7473b2a32b0",
     "inbox": {
-      "coverage": "Inbox, sent, all-mail, provider-specific affiliate/application terms, and drafts inspected",
+      "new_human_b2b_reply": "CMC Markets Managing Director introduced Shahwaiz Anjum from CMC Funded; reply sent in-thread 2026-12-07",
+      "reply_message_id": "1a24ff728539108c",
+      "thread_id": "1a23b41e969be6c2",
+      "gogreen": "Human reply already answered 2026-12-06; awaiting journey scope",
+      "fundingtraders": "Free Try Out slots full; no confirmed reopening",
       "new_customer_replies_requiring_action": 0,
-      "customer_thread_already_answered": "GoGreen Charging; reply sent 2026-12-06 10:21:47 UTC; awaiting journey scope",
-      "partner_replies": "FundingTraders evidence request remains pending after privacy-safe alternative sent 2026-12-06; FundedSquad support redirected to Partnerships Team; no new reply after 6 Dec outreach",
-      "outbound_sent_this_run": 0,
-      "duplicate_or_unconsented_outreach": 0,
+      "outbound_sent_this_run": 1,
       "waitlist_marketing_sent": false
     },
     "supabase": {
-      "prospects": 60,
+      "prospects": 61,
       "partner_leads": 0,
-      "outreach_activity": 15,
       "affiliate_links": 9,
       "vault_orders": 0,
-      "site_events": 27,
-      "saas_leads": 0,
-      "waitlist": 0,
-      "network_service_inquiries": 0
+      "site_events": 27
     },
-    "partner_updates": {
-      "FTMO": "approved; personal Global and US links confirmed by FTMO email; no commissions",
-      "FundedSquad": "application accepted; public terms refreshed; personal URL is user-supplied and tracking parameter remains unverified",
-      "FundingTraders": "pending; privacy-safe evidence proposal sent 6 Dec; awaiting response",
-      "FundingPips": "paused; personal link requires challenge purchase; no purchase or application form submitted",
-      "AWeber": "approved link exists; India payout availability unverified",
-      "Evercrest": "research pending; missing India eligibility and exact payout/commission conditions"
+    "new_researched_prospect": {
+      "company": "GIVA",
+      "id": "93a3d206-ff45-4a02-bb0f-bfbacac314f2",
+      "fit_score": 78,
+      "source_url": "https://retail.economictimes.indiatimes.com/amp/news/apparel-fashion/jewellery/giva-raises-90-crore-from-blacksoil-to-fund-retail-expansion/136182001",
+      "source_date": "2026-11-26",
+      "contact_route": "general customer contact only; no sales outreach"
     },
-    "tinyfish": {
-      "monitors_invoked": 4,
-      "new_monitor_created": false,
-      "paid_browser_agent_deep_research_fastpass_used": false,
-      "firecrawl_credits_used": 0,
-      "topup": false
+    "customer_pipeline_update": {
+      "company": "CMC Funded",
+      "status": "replied",
+      "reason": "CMC Markets Managing Director introduced CMC Funded contact"
     },
-    "verified_revenue": 0,
-    "blockers": [
-      "FundedSquad personal referral parameter not independently verified in dashboard",
-      "FundingTraders India eligibility, payout method and evidence format await partner reply",
-      "No new consented customer/partner lead in connected intake queues"
-    ]
+    "monitors": {
+      "runs": 4,
+      "results_each": 10,
+      "status": "HTTP 200"
+    },
+    "tinyfish_wallet_usd": 2.056,
+    "paid_enrichment_used": false,
+    "deployment": {
+      "id": "dpl_2SAYUdhMth63Xv69fmNTducbSTNd",
+      "state": "READY",
+      "commit": "9d97cf498cdf45c057d494fbf1a3a7473b2a32b0",
+      "alias": "www.seleneetherealbutterfly.space"
+    }
   },
   "latest_recovery": {
     "date": "2026-12-06",
