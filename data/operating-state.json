@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -73,7 +73,7 @@
       "gaps": "India eligibility, payout threshold, exact tier thresholds, self-referral and paid-ad rules"
     }
   ],
-  "last_website_refinement": "2026-12-06: homepage, Business Studio and Utility Vault verified on www production alias; latest main commit 78b46465d1ff84bdbbeb0af630c190761a361690 live via Vercel Git integration; /business.html and /vault.html metadata/content fetched successfully.",
+  "last_website_refinement": "2026-12-06 design source updates; production deployment blocked by Vercel daily API deployment cap; latest live deployment must be independently rechecked",
   "raw_research_archive": "data/raw-source-signals.json",
   "prospect_inbox": "data/prospect-inbox.json",
   "worker_policy": "Only recent named-company signals with direct publisher URLs enter the prospect inbox; generic lists/reviews stay in raw archive.",
@@ -164,7 +164,7 @@
     "partner_applications": 0,
     "affiliate_links": 9,
     "vault_orders": 0,
-    "site_events": 20,
+    "site_events": 27,
     "site_events_are_not_unique_visitors": true
   },
   "next_product_experiment": {
@@ -213,71 +213,50 @@
     }
   ],
   "last_run": {
-    "date": "2026-12-06",
-    "latest_commit": "2cf51b917b6a42c189614201fba22fc344c8db5e",
-    "gmail": {
-      "fundingpips": "AI support says publisher personal link requires challenge purchase; affiliate form required for partnership listing; no purchase made and no form submitted.",
-      "fundingtraders": "Support confirms free $1K Try Out no longer available; no reopening information; recommends Discord promotions.",
-      "audacity": "No new competition-rule answer. A new-device security verification email arrived; code not used or repeated."
+    "date": "2026-12-07",
+    "latest_commit_before_run": "08694f9dd9c1beeb9cb5f1368e9ccd9738ef4051",
+    "report": "data/affiliate-inbox-run-2026-12-07.md",
+    "inbox": {
+      "coverage": "Inbox, sent, all-mail, provider-specific affiliate/application terms, and drafts inspected",
+      "new_customer_replies_requiring_action": 0,
+      "customer_thread_already_answered": "GoGreen Charging; reply sent 2026-12-06 10:21:47 UTC; awaiting journey scope",
+      "partner_replies": "FundingTraders evidence request remains pending after privacy-safe alternative sent 2026-12-06; FundedSquad support redirected to Partnerships Team; no new reply after 6 Dec outreach",
+      "outbound_sent_this_run": 0,
+      "duplicate_or_unconsented_outreach": 0,
+      "waitlist_marketing_sent": false
     },
     "supabase": {
-      "selene_prospect_pipeline": 53,
-      "selene_partner_leads": 0,
-      "selene_affiliate_links": 5,
-      "selene_outreach_activity": 11,
-      "selene_vault_orders": 0,
-      "selene_site_events": 17,
-      "selene_saas_leads": 0,
-      "selene_launch_waitlist": 0,
+      "prospects": 60,
+      "partner_leads": 0,
+      "outreach_activity": 15,
+      "affiliate_links": 9,
+      "vault_orders": 0,
+      "site_events": 27,
+      "saas_leads": 0,
+      "waitlist": 0,
       "network_service_inquiries": 0
     },
-    "tinyfish_monitor_runs": [
-      "84ce7767-aca4-4bd7-a78f-349ba06e71aa",
-      "fe0a2ce8-d5b2-4f7c-b1f6-390ac48bc9d4",
-      "6fd2203f-14a9-4da3-9bf2-faa700c74802",
-      "6208abb7-3566-4443-ae5d-d9984430965b"
-    ],
-    "research_candidates": [
-      "Blur India Cosmetics funding expansion signal; verify company/contact before qualifying",
-      "Propper white-label prop platform; potential technology prospect, not verified contact",
-      "Your Bourse MT4/MT5/DXtrade connectivity; potential technology partner, not contacted",
-      "OctoFunded, QATS and Crystal Ball Markets affiliate candidates remain unapproved with India/platform/terms gaps"
-    ],
+    "partner_updates": {
+      "FTMO": "approved; personal Global and US links confirmed by FTMO email; no commissions",
+      "FundedSquad": "application accepted; public terms refreshed; personal URL is user-supplied and tracking parameter remains unverified",
+      "FundingTraders": "pending; privacy-safe evidence proposal sent 6 Dec; awaiting response",
+      "FundingPips": "paused; personal link requires challenge purchase; no purchase or application form submitted",
+      "AWeber": "approved link exists; India payout availability unverified",
+      "Evercrest": "research pending; missing India eligibility and exact payout/commission conditions"
+    },
+    "tinyfish": {
+      "monitors_invoked": 4,
+      "new_monitor_created": false,
+      "paid_browser_agent_deep_research_fastpass_used": false,
+      "firecrawl_credits_used": 0,
+      "topup": false
+    },
+    "verified_revenue": 0,
     "blockers": [
-      "Selene Autonomous Ops Sentinel failed due current technical audit findings; report generated and committed",
-      "Customer research workflow failures on Dec 5 traced to SyntaxError in earlier commit at scripts/discover-prospects.mjs; current main source is newer, but no successful rerun verified",
-      "Apex/www domains serve different sites; no DNS/domain changes made"
-    ],
-    "no_outreach_sent_by_this_run": true,
-    "no_paid_tools_or_topups": true,
-    "research_worker_fix": "Hardened XML source attribute parser with escaped quote capture; commit 2cf51b917b6a42c189614201fba22fc344c8db5e. Awaiting a successful scheduled/manual workflow run to verify.",
-    "latest_commit_before_run": "78b46465d1ff84bdbbeb0af630c190761a361690",
-    "run_11": {
-      "report": "data/automation-run-11-2026-12-06.md",
-      "gogreen": "Human sales-manager reply requested contact number; user replied by email at 10:21 UTC; not yet a qualified buyer.",
-      "fundingtraders": "Positive partner interest remains open; user sent privacy-safe response at 10:32 UTC; India eligibility and terms unconfirmed.",
-      "new_prop_technology_record": "Propper inserted into Supabase as researched, fit 82; no outreach sent.",
-      "pipeline_counts": {
-        "prospects": 60,
-        "partner_applications": 0,
-        "affiliate_links": 9,
-        "vault_orders": 0,
-        "site_events": 20
-      },
-      "production": {
-        "deployment_id": "dpl_HYQse8gMxhyzipyWJsM6eMWou3ov",
-        "state": "READY",
-        "commit": "78b46465d1ff84bdbbeb0af630c190761a361690",
-        "alias": "www.seleneetherealbutterfly.space",
-        "pending_documentation_deployment": "dpl_HTwxpnSD6WXsiuxnRcWZrQr7eEMq",
-        "pending_state": "QUEUED",
-        "last_verified_live_commit": "78b46465d1ff84bdbbeb0af630c190761a361690"
-      },
-      "wallet_usd": 2.12,
-      "monitor_cost_usd": 0.02,
-      "automation_email_sent": false,
-      "verified_new_revenue": 0
-    }
+      "FundedSquad personal referral parameter not independently verified in dashboard",
+      "FundingTraders India eligibility, payout method and evidence format await partner reply",
+      "No new consented customer/partner lead in connected intake queues"
+    ]
   },
   "latest_recovery": {
     "date": "2026-12-06",
