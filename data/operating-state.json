@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -34,36 +34,45 @@
       "brand": "FTMO",
       "status": "approved",
       "routes": [
-        "Global",
-        "US-specific"
-      ]
-    },
-    {
-      "brand": "FundedSquad",
-      "status": "approved",
-      "routes": [
-        "Personal referral link"
-      ]
+        "Global referral URL",
+        "US-specific referral URL"
+      ],
+      "verified_link": true
     },
     {
       "brand": "AWeber",
-      "status": "approved",
+      "status": "approved; India payout route unverified",
       "routes": [
-        "Advocate referral link"
-      ]
+        "Advocate referral URL"
+      ],
+      "verified_link": true,
+      "payout": "PayPal only; USD 50 non-US minimum; India payment eligibility not confirmed"
     }
   ],
   "pending_affiliate_opportunities": [
     {
-      "brand": "Clarity Traders",
-      "status": "application available",
+      "brand": "FundedSquad",
+      "status": "application accepted; personal link unverified",
       "personal_link": false,
-      "important_rule": "60-second minimum trade hold; no HFT or cross-account hedging"
+      "gaps": "Stored candidate URL removed from public ledger until dashboard or provider confirms; India eligibility and dashboard payout minimum/method still unconfirmed"
     },
     {
-      "brand": "FundedNext",
-      "status": "researched",
-      "personal_link": false
+      "brand": "FundingTraders",
+      "status": "pending partner conversation",
+      "personal_link": false,
+      "gaps": "India eligibility, payout method, evidence format; last follow-up 6 Dec, wait for response"
+    },
+    {
+      "brand": "FundingPips",
+      "status": "paused",
+      "personal_link": false,
+      "gaps": "Personal link requires challenge purchase; no-purchase listing approval and tier/cookie terms unconfirmed"
+    },
+    {
+      "brand": "CMC Funded",
+      "status": "not applied; B2B discovery call requested",
+      "personal_link": false,
+      "gaps": "India eligibility, minimum payout and Impact.com account approval; public terms list 10%, 30-day attribution, monthly payments"
     },
     {
       "brand": "Evercrest Funding",
@@ -89,8 +98,7 @@
     "production_alias": "www.seleneetherealbutterfly.space",
     "partner_model": "two_sided_referral_pilot",
     "approved_referral_programs": [
-      "FTMO Global",
-      "FundedSquad"
+      "FTMO Global"
     ],
     "approved_but_payout_route_unverified": [
       "AWeber"
@@ -98,7 +106,10 @@
     "researched_partner_candidates": [
       "Goat Funded Perps"
     ],
-    "no_customer_orders_yet": true
+    "no_customer_orders_yet": true,
+    "pending_referral_programs": [
+      "FundedSquad"
+    ]
   },
   "research_resilience": {
     "ingest_function": "selene-prospect-ingest",
@@ -146,7 +157,7 @@
     }
   ],
   "resource_budget": {
-    "tinyfish_wallet_usd": 4.841,
+    "tinyfish_wallet_usd": 2.021,
     "tinyfish_auto_reload": "off/unconfigured",
     "tinyfish_free_routes": [
       "Hobby Search $0/query",
@@ -160,11 +171,11 @@
     "tinyfish_monitor_count": 4
   },
   "pipeline_snapshot": {
-    "prospects": 61,
+    "prospects": 62,
     "partner_applications": 0,
     "affiliate_links": 9,
     "vault_orders": 0,
-    "site_events": 27,
+    "site_events": 28,
     "site_events_are_not_unique_visitors": true
   },
   "next_product_experiment": {
@@ -213,52 +224,66 @@
     }
   ],
   "last_run": {
-    "date": "2026-12-07",
-    "report": "data/automation-run-12-2026-12-07.md",
-    "latest_commit_before_run": "9d97cf498cdf45c057d494fbf1a3a7473b2a32b0",
+    "date": "2026-12-08",
+    "report": "data/affiliate-inbox-run-2026-12-08.md",
+    "latest_commit_before_run": "7fd31e97e06511d7cf55e7c35702b55da6788d1e",
     "inbox": {
-      "new_human_b2b_reply": "CMC Markets Managing Director introduced Shahwaiz Anjum from CMC Funded; reply sent in-thread 2026-12-07",
-      "reply_message_id": "1a24ff728539108c",
-      "thread_id": "1a23b41e969be6c2",
-      "gogreen": "Human reply already answered 2026-12-06; awaiting journey scope",
-      "fundingtraders": "Free Try Out slots full; no confirmed reopening",
-      "new_customer_replies_requiring_action": 0,
-      "outbound_sent_this_run": 1,
-      "waitlist_marketing_sent": false
+      "human_inbound_replies": 2,
+      "provider_decisions_or_automated_status": 2,
+      "sent_this_run": 1,
+      "sent_message_ids": [
+        "1a253da9d8fc5612"
+      ],
+      "sent_thread_ids": [
+        "1a23b41e969be6c2"
+      ],
+      "duplicate_drafts_deleted": 2,
+      "new_customer_replies_requiring_action": 1,
+      "waitlist_marketing_sent": false,
+      "bounces_this_run": 0,
+      "notes": "CMC Funded contact offered Wednesday call; same-thread reply sent asking for time and timezone. FundedSquad support redirected partnership question to Partnerships Team. Tradeify rejected affiliate application. IdentiQ December digest reported zero clicks, signups and earnings."
     },
-    "supabase": {
-      "prospects": 61,
-      "partner_leads": 0,
-      "affiliate_links": 9,
-      "vault_orders": 0,
-      "site_events": 27
+    "partners": {
+      "ftmo": "Approved; Global and US personal URLs issued in 30 Nov email; no conversions or commission.",
+      "fundedsquad": "Application accepted; personal URL remains unverified and was removed from affiliate_url/public promotion; terms 8%-15%, 90-day attribution, dashboard-defined minimum, monthly payout requests.",
+      "aweber": "Approved and personal link issued; 30%-50% recurring, 90-day cookie, PayPal-only, USD 50 non-US minimum; India payout eligibility unverified.",
+      "fundingtraders": "No new reply; last privacy-safe follow-up sent 6 Dec; no repeat sent.",
+      "fundingpips": "Support referred comparison listing to affiliate portal; personal link requires challenge purchase; paused.",
+      "tradeify": "Affiliate application rejected 7 Dec.",
+      "cmc_funded_affiliate": "Not applied; official programme terms verified, 10% commission, 30-day last click, monthly through Impact.com; India eligibility/minimum payout unanswered."
     },
     "new_researched_prospect": {
-      "company": "GIVA",
-      "id": "93a3d206-ff45-4a02-bb0f-bfbacac314f2",
-      "fit_score": 78,
-      "source_url": "https://retail.economictimes.indiatimes.com/amp/news/apparel-fashion/jewellery/giva-raises-90-crore-from-blacksoil-to-fund-retail-expansion/136182001",
-      "source_date": "2026-11-26",
-      "contact_route": "general customer contact only; no sales outreach"
-    },
-    "customer_pipeline_update": {
-      "company": "CMC Funded",
-      "status": "replied",
-      "reason": "CMC Markets Managing Director introduced CMC Funded contact"
+      "company": "The Sweet Change",
+      "id": "c78fb3d9-c6e0-46c5-bd7a-afcc482ff802",
+      "status": "researched",
+      "fit_score": 68,
+      "source_url": "https://inc42.com/buzz/suryakumar-yadav-backs-sugar-replacement-brand-the-sweet-change",
+      "contact_route": "orders@thesweetchange.com is published for bulk/business enquiries only; not a marketing consent route",
+      "outreach": "not sent"
     },
     "monitors": {
       "runs": 4,
       "results_each": 10,
-      "status": "HTTP 200"
+      "status": "HTTP 200",
+      "new_candidate": "The Sweet Change added after duplicate check; QUA's PR address remains placeholder and excluded"
     },
-    "tinyfish_wallet_usd": 2.056,
+    "supabase": {
+      "prospects": 62,
+      "partner_leads": 0,
+      "outreach": 16,
+      "affiliate_links": 9,
+      "vault_orders": 0,
+      "site_events": 28
+    },
+    "tinyfish_wallet_usd": 2.021,
     "paid_enrichment_used": false,
     "deployment": {
-      "id": "dpl_2SAYUdhMth63Xv69fmNTducbSTNd",
+      "id": "dpl_6Y8ScXEJN69FU8XpBY483ifk6irb",
       "state": "READY",
-      "commit": "9d97cf498cdf45c057d494fbf1a3a7473b2a32b0",
+      "commit": "7fd31e97e06511d7cf55e7c35702b55da6788d1e",
       "alias": "www.seleneetherealbutterfly.space"
-    }
+    },
+    "website_verification": "Live www/vault.html fetched successfully; FundedSquad is labelled application accepted/link check pending, with no personal referral URL promoted."
   },
   "latest_recovery": {
     "date": "2026-12-06",
@@ -344,7 +369,11 @@
       "/business.html",
       "/vault.html"
     ],
-    "limitation": "Live crawler verified content and metadata, not screenshot/pixel-level visual rendering. User-facing automation control centre and live backend status UI are still not implemented."
+    "limitation": "Live crawler verified content and metadata, not screenshot/pixel-level visual rendering. User-facing automation control centre and live backend status UI are still not implemented.",
+    "live_deployment_id": "dpl_6Y8ScXEJN69FU8XpBY483ifk6irb",
+    "live_deployment_commit": "7fd31e97e06511d7cf55e7c35702b55da6788d1e",
+    "live_vault_verified_at": "2026-12-08T04:14:00Z",
+    "fundedsquad_card": "Application accepted; link check pending; no unverified personal URL promoted"
   },
   "automation_inventory": {
     "enabled": 3,
