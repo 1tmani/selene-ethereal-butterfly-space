@@ -157,7 +157,7 @@
     }
   ],
   "resource_budget": {
-    "tinyfish_wallet_usd": 2.021,
+    "tinyfish_wallet_usd": 1.996,
     "tinyfish_auto_reload": "off/unconfigured",
     "tinyfish_free_routes": [
       "Hobby Search $0/query",
@@ -225,47 +225,36 @@
   ],
   "last_run": {
     "date": "2026-12-08",
-    "report": "data/affiliate-inbox-run-2026-12-08.md",
-    "latest_commit_before_run": "7fd31e97e06511d7cf55e7c35702b55da6788d1e",
+    "run": "11",
+    "report": "data/automation-run-11-2026-12-08.md",
+    "latest_commit_before_run": "61791d09c39032dae4bb49037d0b4dbabeca042b",
     "inbox": {
-      "human_inbound_replies": 2,
-      "provider_decisions_or_automated_status": 2,
-      "sent_this_run": 1,
-      "sent_message_ids": [
-        "1a253da9d8fc5612"
-      ],
-      "sent_thread_ids": [
-        "1a23b41e969be6c2"
-      ],
-      "duplicate_drafts_deleted": 2,
-      "new_customer_replies_requiring_action": 1,
-      "waitlist_marketing_sent": false,
+      "human_inbound_replies": 1,
+      "customer_interest": "CMC Funded Brand & Go-to-Market Lead requested one-page discovery outline",
+      "reply_sent": true,
+      "sent_message_id": "1a25507d7eaeeca7",
+      "thread_id": "1a23b41e969be6c2",
+      "other_recent_partner_responses": "No new approval or actionable partner terms; FundingPips support directs listing questions to affiliate portal; FundingTraders remains unavailable for free Try Out",
       "bounces_this_run": 0,
-      "notes": "CMC Funded contact offered Wednesday call; same-thread reply sent asking for time and timezone. FundedSquad support redirected partnership question to Partnerships Team. Tradeify rejected affiliate application. IdentiQ December digest reported zero clicks, signups and earnings."
+      "waitlist_marketing_sent": false
+    },
+    "customer_acquisition": {
+      "new_prospects_inserted": 0,
+      "duplicate_checked": [
+        "QUA",
+        "Trackk",
+        "TenaxCode",
+        "Match-Trade Technologies"
+      ],
+      "findings": "QUA already exists; Trackk is fintech and out of current D2C scope; TenaxCode is a potential technology channel/competitor with Tenax One coming soon; Match-Trade already known",
+      "outreach_sent": "One reply to CMC Funded inbound request only"
     },
     "partners": {
-      "ftmo": "Approved; Global and US personal URLs issued in 30 Nov email; no conversions or commission.",
-      "fundedsquad": "Application accepted; personal URL remains unverified and was removed from affiliate_url/public promotion; terms 8%-15%, 90-day attribution, dashboard-defined minimum, monthly payout requests.",
-      "aweber": "Approved and personal link issued; 30%-50% recurring, 90-day cookie, PayPal-only, USD 50 non-US minimum; India payout eligibility unverified.",
-      "fundingtraders": "No new reply; last privacy-safe follow-up sent 6 Dec; no repeat sent.",
-      "fundingpips": "Support referred comparison listing to affiliate portal; personal link requires challenge purchase; paused.",
-      "tradeify": "Affiliate application rejected 7 Dec.",
-      "cmc_funded_affiliate": "Not applied; official programme terms verified, 10% commission, 30-day last click, monthly through Impact.com; India eligibility/minimum payout unanswered."
-    },
-    "new_researched_prospect": {
-      "company": "The Sweet Change",
-      "id": "c78fb3d9-c6e0-46c5-bd7a-afcc482ff802",
-      "status": "researched",
-      "fit_score": 68,
-      "source_url": "https://inc42.com/buzz/suryakumar-yadav-backs-sugar-replacement-brand-the-sweet-change",
-      "contact_route": "orders@thesweetchange.com is published for bulk/business enquiries only; not a marketing consent route",
-      "outreach": "not sent"
-    },
-    "monitors": {
-      "runs": 4,
-      "results_each": 10,
-      "status": "HTTP 200",
-      "new_candidate": "The Sweet Change added after duplicate check; QUA's PR address remains placeholder and excluded"
+      "fundedSquad": "Application accepted; personal referral URL remains unverified and not promoted",
+      "fundingPips": "Paused; personal link requires challenge purchase; no-purchase listing query referred to affiliate portal",
+      "fundingTraders": "Free Try Out unavailable; no reopening date",
+      "ftmo": "Approved; Global and US links previously issued",
+      "aweber": "Approved; India payout route still unverified"
     },
     "supabase": {
       "prospects": 62,
@@ -273,17 +262,28 @@
       "outreach": 16,
       "affiliate_links": 9,
       "vault_orders": 0,
-      "site_events": 28
+      "site_events": 28,
+      "site_events_are_not_unique_visitors": true
     },
-    "tinyfish_wallet_usd": 2.021,
+    "monitors": {
+      "runs": 4,
+      "results_each": 10,
+      "status": "HTTP 200"
+    },
+    "tinyfish_wallet_usd": 1.996,
     "paid_enrichment_used": false,
     "deployment": {
-      "id": "dpl_6Y8ScXEJN69FU8XpBY483ifk6irb",
+      "project": "selene_omega_final_fixed",
+      "id": "dpl_3Nc6gsxSBayrD4Y1cREiCVu9JP2J",
       "state": "READY",
-      "commit": "7fd31e97e06511d7cf55e7c35702b55da6788d1e",
-      "alias": "www.seleneetherealbutterfly.space"
+      "commit": "61791d09c39032dae4bb49037d0b4dbabeca042b"
     },
-    "website_verification": "Live www/vault.html fetched successfully; FundedSquad is labelled application accepted/link check pending, with no personal referral URL promoted."
+    "website_verification": "Vercel protected fetch returned HTTP 200 for homepage and /vault.html; runtime errors none in prior 24h window; no source edit this run",
+    "revenue": {
+      "new_verified_customers": 0,
+      "new_verified_revenue": 0,
+      "vault_orders": 0
+    }
   },
   "latest_recovery": {
     "date": "2026-12-06",
@@ -405,20 +405,11 @@
     "paid_enrichment_used": false
   },
   "deployment_blocker": {
-    "status": "documentation_commits_pending_vercel_git_build",
-    "attempted_at": "2026-12-06T09:59:00+05:30",
-    "target_commit": "a32ed8fa0ceaf41f985797e20b6bb263f8f8d8e3",
-    "last_live_commit": "78b46465d1ff84bdbbeb0af630c190761a361690",
-    "reason": "Vercel deployment API returned HTTP 402 payment_required: api-deployments-free-per-day limit exceeded; retryAfter 86400 seconds.",
-    "cli_fallback": "Unavailable in this runtime: no Vercel CLI and no local repository checkout.",
-    "next_retry": "Check the existing Git-triggered deployments for completion. Do not create another deployment or change billing.",
-    "latest_live_deployment": "dpl_HYQse8gMxhyzipyWJsM6eMWou3ov",
-    "latest_live_commit": "78b46465d1ff84bdbbeb0af630c190761a361690",
-    "resolution": "Website source commit 78b46465d1ff84bdbbeb0af630c190761a361690 is READY and www was verified. This run's documentation/state-only commits triggered new Vercel Git builds that are still BUILDING/QUEUED; site content was not changed in those commits.",
-    "pending_commit": "793249d5c7cc2cf162e15c7bde70e05623bc9e91",
-    "pending_deployment": "dpl_HTwxpnSD6WXsiuxnRcWZrQr7eEMq",
-    "pending_state": "QUEUED",
-    "intermediate_deployment": "dpl_33QH4LU7j8KmzLSNj3G3G5GWrqxq",
-    "intermediate_state": "BUILDING"
+    "status": "resolved_for_current_production_commit",
+    "latest_live_deployment": "dpl_3Nc6gsxSBayrD4Y1cREiCVu9JP2J",
+    "latest_live_commit": "61791d09c39032dae4bb49037d0b4dbabeca042b",
+    "latest_live_state": "READY",
+    "next_retry": "No retry needed for current deployment. Check future Git-triggered builds only; do not create duplicate deployments.",
+    "note": "The prior Vercel daily API quota block no longer prevents Git-triggered production deployments; current deployment is READY."
   }
 }
