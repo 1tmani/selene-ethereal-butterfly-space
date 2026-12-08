@@ -139,3 +139,15 @@ Official provider pages were checked through TinyFish Hobby Fetch. These are fre
 - Latest homepage and report edits are committed on `main`, but the production deployment did not complete.
 - Vercel API rejected the deployment with HTTP 402 `api-deployments-free-per-day` and a 24-hour retry interval. The last READY deployment is still built from commit `28fe85fbc4b6254819cd2364acb3967add38a594`; the new homepage status label is not live.
 - No Vercel CLI or local source checkout was available for fallback. Retry after 24 hours. Do not purchase credits, alter billing, change DNS or reassign domains.
+
+
+## Affiliate & inbox run 2026-12-08
+- CMC Funded contact Shahwaiz Anjum offered a discovery call for Wednesday; a same-thread reply was sent on 8 Dec asking for a time and timezone. Gmail message ID `1a253da9d8fc5612`; await scheduling details.
+- FundedSquad application acceptance remains confirmed, but personal URL `https://fundedsquad.com/?squad=51121` was not verified from the affiliate dashboard or provider. Its Supabase `affiliate_url` field was cleared and status set to pending; the public Vault already labels the application accepted / link check pending and promotes no personal link.
+- Tradeify affiliate application rejected 7 Dec. FundingPips remains paused because personal link requires a challenge purchase. FundingTraders has not replied to the 6 Dec privacy-safe follow-up.
+- FTMO remains approved with Global and US links issued. AWeber remains approved but its PayPal-only payout route and USD 50 non-US minimum have not been verified for India.
+- The Sweet Change added to `selene_prospect_pipeline` as researched only; official bulk/business email is not treated as marketing consent. Current site product pages appeared sold out.
+- Supabase snapshot: 62 prospects, 0 partner leads, 16 outreach records, 9 affiliate-link rows, 0 Vault orders, 28 site events. Events are not unique visitors.
+- Four existing TinyFish monitors returned HTTP 200; wallet USD 2.021 at 8 Dec 04:14 UTC, auto-reload unconfigured. No paid enrichment or top-up.
+- Vercel production deployment `dpl_6Y8ScXEJN69FU8XpBY483ifk6irb` is READY. Live www Vault verified: FundedSquad link pending; no unverified personal URL promoted. No DNS or checkout changes.
+- Full run evidence: `data/affiliate-inbox-run-2026-12-08.md`.
