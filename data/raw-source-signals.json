@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T11:59:31.783Z",
+  "updated_at": "2026-12-08T13:37:50.114Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -753,6 +753,42 @@
       "direct_source": false,
       "source_published_at": "2026-01-05T08:00:00.000Z",
       "description": "Global Retail Brands Planning India Debut in 2026 &nbsp;&nbsp; India Retailing",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": "Another Crypto Platform",
+      "title": "Another Crypto Platform Enters CFDs as BingX Adds Forex, Commodities and Indices - TradingView",
+      "publisher": "TradingView",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVnF0OUVoUnkwMVpsUE1lOHdGTG1obG1RcXdVSTNXemJ2UGZjaTBIUEdjdFVHYkpSNUdxUndMWUdQUHoyVU41a1FlRWU1cTFLNjlFbUpnYjY0YjBOY2FmXzlSUXp5NXYtR3g4bmhiamV3ZzN4X3NWZ2FZRmZUc3M1NlZxTER3NjFEd0NOVFlYdmgwWTNBdW1yWHNqNzlxUU05VDJINUtMZTBDcm9RNndoNkdxVHo5emxPb1F3UW85X3BnaE1vajRPNE9rY2lYRlF1RjZJX1lWZTgxRFJrOUE?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-08-11T07:00:00.000Z",
+      "description": "Another Crypto Platform Enters CFDs as BingX Adds Forex, Commodities and Indices &nbsp;&nbsp; TradingView",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": "Maven",
+      "title": "Maven Joins Wave of Prop Firms Launching Crypto Funded-Trader Platforms - TradingView",
+      "publisher": "TradingView",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSEduM0RWb0czdkx0NVQ2dFJpYk5haUdOaGFTNWpnS2oxOHV2MXVIYXJsMVJTSDU5a3dQRDhkeGp1cGZxNlpHbG1Ua3hRcFlnaVJicFRPYXBidDNoQ3FDcTlPTGlsQkNJOHJKWmF5SU9HaS1rdGUzVFM1R3Nkb1FPMnQtSW10Y2dGb3dUemtMQVZIRTZHRXc5XzBQSF9uYUQ3ek1jNDFlbmd2QXFkdGlNZU1MQ0lzSy1IZFdJX0toOHpKOGtiaFR5LVJDamhrdGdRWDU0?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-03-16T07:00:00.000Z",
+      "description": "Maven Joins Wave of Prop Firms Launching Crypto Funded-Trader Platforms &nbsp;&nbsp; TradingView",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_software_buyer",
+      "company_candidate": null,
+      "title": "Futures Prop Firms Are Competing on More Than Challenge Fees",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.financemagnates.com/forex/futures-prop-firms-are-competing-on-more-than-challenge-fees/",
+      "direct_source": true,
+      "source_published_at": "2026-11-29T22:33:00.000Z",
+      "description": "Futures prop firms face growing pressure to compete on platform access, market data and trader education as the sector expands.",
       "signal_quality": "raw_unverified"
     }
   ],
