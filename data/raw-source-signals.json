@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T13:37:50.114Z",
+  "updated_at": "2026-12-09T15:23:25.210Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -789,6 +789,66 @@
       "direct_source": true,
       "source_published_at": "2026-11-29T22:33:00.000Z",
       "description": "Futures prop firms face growing pressure to compete on platform access, market data and trader education as the sector expands.",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": "Match-Trade",
+      "title": "Match-Trade Enters the Perpetuals Technology Race With a White-Label Platform for CFD Brokers - TradingView",
+      "publisher": "TradingView",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRjFTekp2ZVZKMmVUcDdlQ1YwRTE1MnR2T0NTZXlncEg0a09ZclYxTWNUNEhueVk2THRlSXIzOUMyZlppSGdIV1N2NFVGU0tKNlQza3pNWV9wcThQbV9mNkRQNEJRMDNOU0VyaFFPOHZFM1hVQWxFbWFnZ2J4Slp3MFhqVzdRNkhJT09mM25DU1VZeEQ4NUZUZVBhT2hfdTJNbXZKNjZ6XzNiZ2dLVVpMQV9OUkpMUnM5eVhXZmNiQlRveGhGNTB5YzliM3diN1o3QkVzeXNKdHNmOUp1d0RUVFU3ZWgwX05BOWJjYmJaUVA?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-08T17:50:00.000Z",
+      "description": "Match-Trade Enters the Perpetuals Technology Race With a White-Label Platform for CFD Brokers &nbsp;&nbsp; TradingView",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_software_buyer",
+      "company_candidate": "Match-Trader",
+      "title": "Match-Trader Becomes “First Trading Platform” in Claude Directory",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.financemagnates.com/forex/match-trade-adds-claude-connector-after-launching-mcp-tools-for-brokers-and-prop-firms/",
+      "direct_source": true,
+      "source_published_at": "2026-11-30T07:04:00.000Z",
+      "description": "Match-Trader joins Claude’s directory, extending its MCP rollout as brokers gain read-only AI access to client accounts and market data.",
+      "signal_quality": "candidate"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Fossil",
+      "title": "Fossil Opens New Store at Sky City Mall in Mumbai - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVnp2bzluWU9oeFE5bzBfTXRmN05mbWxrNmNDaGxXNmNyQjlud1JYMThuM3UyMUs4N2N0Z2VFZVBiSWxHMHJiYmNiZ2h5ZGF2RWdsZmRrNmljZW5MOTFSalhGSjI3cFViS2txRDUtemlTR2o2dW1KdlJCT1dUZGpWd0JkSGM0ZlJnOFRwdEZQZkJVZHo2Y0lIdExNNXhoVHBFbkE?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-08T10:45:56.000Z",
+      "description": "Fossil Opens New Store at Sky City Mall in Mumbai &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Victorinox",
+      "title": "Victorinox unveils India Vision 2030 after clocking 41 per cent growth; plans e-commerce launch, retail expansion - ET Retail",
+      "publisher": "ET Retail",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPS01yOU1KWHVCcGxuZExQdC02amdJOFNhYXUzX2EzYndDdFhGdjNDSVE5SDJKNDlqQ25FbjVGNURuQzcwTU81SFBzWUNmQ183Slp2TDlibnNVeFBhbVd5dk4xSlMxem00ZmRHV2kyMEdILXpoTVlRMmFoeGIwdVhxM2pGRFFlRGtDVzZxM1VSVWc3S1FZaXd0UmYwSVJOUHhnV2toYWZfVGduRkZrV3VFSFhRdWlYNlNQY1pScVZjWVA4SEk1SUxDck9uVHF0Nmd2Zmpyd19ZSDBoMjBKdG1CZlJKNHRtMUdDSHpnXzNfUy1mZHhvMWc5YnFhMEJmcTdSRnFGYnRoMWJFZVpMcW83Yi1Eb0hxUE9tRktJVnNWZXRpV1VRRzA3VFZwd0o?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-07-04T07:00:00.000Z",
+      "description": "Victorinox unveils India Vision 2030 after clocking 41 per cent growth; plans e-commerce launch, retail expansion &nbsp;&nbsp; ET Retail",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Two years after launch, Walmart’s Flipkart is closing in on India’s quick-commerce leaders - TechCrunch",
+      "publisher": "TechCrunch",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUnFxY1pBdktQUVlQTVFaT1psOE85UUd2UjVuaW45dTUtV2dHcFZTQ3JjNVpObFRUV1J0YnUwdW1SZWpqa1A5WXhHbmpvelJNLUJXeXFQNFZtYVVOaW9TOVEzUnQtVlYxSkljc21MV3dpa2xjUHowc2RxeE5FWWx6eVpNaWRPY3Vrck93NzFPaTFFc0JQYlBVc2hYU1BsSWFjQWxuZXFnTWNEV2tqdUxNQUgtUXFLSXcycHBjZXBMaw?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-08-22T07:00:00.000Z",
+      "description": "Two years after launch, Walmart’s Flipkart is closing in on India’s quick-commerce leaders &nbsp;&nbsp; TechCrunch",
       "signal_quality": "raw_unverified"
     }
   ],
