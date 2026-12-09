@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -80,6 +80,12 @@
       "personal_link": false,
       "application_url": "https://checkout.evercrestfunding.com/affiliates/",
       "gaps": "India eligibility, payout threshold, exact tier thresholds, self-referral and paid-ad rules"
+    },
+    {
+      "brand": "SEQUIANT",
+      "status": "programme guide received; application not submitted",
+      "personal_link": false,
+      "gaps": "Review partner guide and exact commission/payout terms; application invitation is not approval."
     }
   ],
   "last_website_refinement": "2026-12-06 design source updates; production deployment blocked by Vercel daily API deployment cap; latest live deployment must be independently rechecked",
@@ -157,7 +163,7 @@
     }
   ],
   "resource_budget": {
-    "tinyfish_wallet_usd": 1.996,
+    "tinyfish_wallet_usd": "last reported 1.996 before today's four monitor runs; current balance not independently rechecked",
     "tinyfish_auto_reload": "off/unconfigured",
     "tinyfish_free_routes": [
       "Hobby Search $0/query",
@@ -176,7 +182,8 @@
     "affiliate_links": 9,
     "vault_orders": 0,
     "site_events": 28,
-    "site_events_are_not_unique_visitors": true
+    "site_events_are_not_unique_visitors": true,
+    "outreach": 17
   },
   "next_product_experiment": {
     "name": "Pocket Page + QR Kit",
@@ -224,66 +231,68 @@
     }
   ],
   "last_run": {
-    "date": "2026-12-08",
-    "run": "11",
-    "report": "data/automation-run-11-2026-12-08.md",
-    "latest_commit_before_run": "61791d09c39032dae4bb49037d0b4dbabeca042b",
+    "date": "2026-12-09",
+    "run": "15",
+    "report": "data/affiliate-inbox-run-2026-12-09.md",
+    "latest_commit_before_run": "214402fd6259c3afbf7e6c94b095ee7a150e2579",
     "inbox": {
-      "human_inbound_replies": 1,
-      "customer_interest": "CMC Funded Brand & Go-to-Market Lead requested one-page discovery outline",
-      "reply_sent": true,
-      "sent_message_id": "1a25507d7eaeeca7",
-      "thread_id": "1a23b41e969be6c2",
-      "other_recent_partner_responses": "No new approval or actionable partner terms; FundingPips support directs listing questions to affiliate portal; FundingTraders remains unavailable for free Try Out",
+      "searches": [
+        "inbox",
+        "sent",
+        "all mail",
+        "provider-specific affiliate/application terms"
+      ],
+      "confirmed_messages_sent": 1,
+      "sent_message_ids": [
+        "1a258ed9ed07e0de"
+      ],
+      "thread_ids": [
+        "1a198e4465c49f7e"
+      ],
+      "incoming_human_updates": [
+        "CMC Funded one-page brief request (already answered 8 Dec)",
+        "GoGreen Charging requested phone number (answered by email without disclosing number)"
+      ],
       "bounces_this_run": 0,
       "waitlist_marketing_sent": false
     },
-    "customer_acquisition": {
-      "new_prospects_inserted": 0,
-      "duplicate_checked": [
-        "QUA",
-        "Trackk",
-        "TenaxCode",
-        "Match-Trade Technologies"
-      ],
-      "findings": "QUA already exists; Trackk is fintech and out of current D2C scope; TenaxCode is a potential technology channel/competitor with Tenax One coming soon; Match-Trade already known",
-      "outreach_sent": "One reply to CMC Funded inbound request only"
-    },
     "partners": {
-      "fundedSquad": "Application accepted; personal referral URL remains unverified and not promoted",
-      "fundingPips": "Paused; personal link requires challenge purchase; no-purchase listing query referred to affiliate portal",
-      "fundingTraders": "Free Try Out unavailable; no reopening date",
-      "ftmo": "Approved; Global and US links previously issued",
-      "aweber": "Approved; India payout route still unverified"
+      "ftmo": "Approved; Global and US links issued",
+      "aweber": "Approved; link issued; India payout route unverified",
+      "fundedsquad": "Application accepted; personal URL unverified; task revisions pending",
+      "fundingtraders": "Pending; last follow-up 6 Dec; awaiting response",
+      "fundingpips": "Paused; personal link requires challenge purchase",
+      "tradeify": "Rejected 7 Dec",
+      "zoho": "Rejected 10 Nov",
+      "sequiant": "Programme guide received; not applied; not approved",
+      "cmc_funded": "B2B discovery; one-page brief sent; affiliate application not submitted"
     },
     "supabase": {
       "prospects": 62,
       "partner_leads": 0,
-      "outreach": 16,
+      "outreach": 17,
       "affiliate_links": 9,
       "vault_orders": 0,
-      "site_events": 28,
-      "site_events_are_not_unique_visitors": true
+      "site_events": 28
     },
     "monitors": {
       "runs": 4,
       "results_each": 10,
       "status": "HTTP 200"
     },
-    "tinyfish_wallet_usd": 1.996,
     "paid_enrichment_used": false,
-    "deployment": {
-      "project": "selene_omega_final_fixed",
-      "id": "dpl_3Nc6gsxSBayrD4Y1cREiCVu9JP2J",
-      "state": "READY",
-      "commit": "61791d09c39032dae4bb49037d0b4dbabeca042b"
-    },
-    "website_verification": "Vercel protected fetch returned HTTP 200 for homepage and /vault.html; runtime errors none in prior 24h window; no source edit this run",
     "revenue": {
       "new_verified_customers": 0,
       "new_verified_revenue": 0,
+      "affiliate_commissions_usd": 0,
       "vault_orders": 0
-    }
+    },
+    "deployment": {
+      "id": "dpl_5iZqoYhGJmwSDtQSa7uVn4KjV9SV",
+      "state": "READY",
+      "commit": "214402fd6259c3afbf7e6c94b095ee7a150e2579"
+    },
+    "website_verification": "Public www /vault.html fetched successfully; FTMO Global shown as approved, FundedSquad link check pending, AWeber payout caveat shown, paid checkout paused."
   },
   "latest_recovery": {
     "date": "2026-12-06",
@@ -372,8 +381,8 @@
     "limitation": "Live crawler verified content and metadata, not screenshot/pixel-level visual rendering. User-facing automation control centre and live backend status UI are still not implemented.",
     "live_deployment_id": "dpl_6Y8ScXEJN69FU8XpBY483ifk6irb",
     "live_deployment_commit": "7fd31e97e06511d7cf55e7c35702b55da6788d1e",
-    "live_vault_verified_at": "2026-12-08T04:14:00Z",
-    "fundedsquad_card": "Application accepted; link check pending; no unverified personal URL promoted"
+    "live_vault_verified_at": "2026-12-09T03:49:00Z",
+    "fundedsquad_card": "Application accepted; link check pending; no personal URL promoted"
   },
   "automation_inventory": {
     "enabled": 3,
@@ -411,5 +420,21 @@
     "latest_live_state": "READY",
     "next_retry": "No retry needed for current deployment. Check future Git-triggered builds only; do not create duplicate deployments.",
     "note": "The prior Vercel daily API quota block no longer prevents Git-triggered production deployments; current deployment is READY."
-  }
+  },
+  "rejected_affiliate_applications": [
+    {
+      "brand": "Tradeify",
+      "status": "rejected",
+      "date": "2026-12-07",
+      "source": "Gmail from affiliates@tradeify.co",
+      "next_action": "No retry; no approved link."
+    },
+    {
+      "brand": "Zoho Affiliate",
+      "status": "rejected",
+      "date": "2026-11-10",
+      "source": "Gmail from affiliates@zohocorp.com",
+      "next_action": "No appeal; no verified reach or audience evidence to substantiate one."
+    }
+  ]
 }
