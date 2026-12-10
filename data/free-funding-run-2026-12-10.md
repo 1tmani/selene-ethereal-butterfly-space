@@ -9,14 +9,14 @@ Checked: 2026-12-10 09:46 Asia/Kolkata
 - No Firecrawl, paid TinyFish route, wallet top-up, auto-reload, account creation, application submission, challenge purchase, email, or form submission.
 
 ## Free-funding findings
-### PropFirm.com — new candidate, NOT verified as qualified
+### PropFirm.com — REJECT / HOLD; not a qualifying free-funding offer
 Official pages:
 - https://www.propfirm.com/how-it-works
 - https://www.propfirm.com/faq
 - https://www.propfirm.com/funded-account-application
 - https://www.propfirm.com/markets
 Provider pages state no challenge/evaluation fee, free journal and application, upload of real or demo trading history, human performance review, live funded account allocations typically $5,000–$50,000 with scaling up to $300,000, scalping/day/swing accepted, commodities including gold, MT4/MT5 integrations, and global availability.
-Critical gaps: exact XAUUSD symbol/contract, MT5 account availability for India, leverage, daily/max drawdown numbers, payout minimum and schedule, profit split percentage, contractual risk rules, and the legal entity/regulated counterparty are not established by the reviewed official pages. Funding is discretionary after a review of performance, so this is not a self-paced challenge with guaranteed progression. Status: RESEARCH ONLY / clarification required; do not publish as a verified offer or recommend applying until written answers and legal counterparty checks.
+Critical disqualifier found in official Terms (last updated 31 Jan 2026): the site says it is not a broker/dealer/financial institution, does not accept deposits or execute trades, all trading is through third-party brokers, and any funding decision is at its sole discretion; no entitlement to funding is created by free access. This conflicts with promotional claims of live capital. Exact XAUUSD/MT5 broker path, leverage, drawdown, payout minimum/schedule and profit split are absent. Status: REJECT for the user's qualifying shortlist due discretionary post-review funding and material contractual ambiguity. Do not promote or apply.
 
 ### FundedNext Free Trial — verified practice only, not a free funded route
 Official rule page: https://help.fundednext.com/en/articles/8902893-fundednext-free-trial-rules
@@ -55,7 +55,7 @@ Official page: https://citytradersimperium.com/challenge-free-trial/
 - Resilience: canonical repository/state/report reviewed; this report committed as an additive run record.
 
 ## Next actions / retry
-- PropFirm.com: request written confirmation of India onboarding, MT5 broker/account, XAUUSD contract and leverage, exact drawdown, payout minimum/cycle, profit split and governing entity. Retry once after 3 business days if no reply; no application before clarification.
+- PropFirm.com: No application. Reconsider only if provider supplies a written contract identifying the funding counterparty, India eligibility, MT5 broker/account, XAUUSD contract and leverage, exact drawdown, payout minimum/cycle and profit split, and resolves the sole-discretion clause.
 - Lumen Futures and AIFO: wait for responses to 10 Dec follow-ups; next check 12 Dec, no duplicate email.
 - FundingTraders: wait for response to 6 Dec alternative; next check 12 Dec, no further follow-up until due.
 - FundedSquad and CMC: next check 12 Dec; no duplicate nudge.
@@ -64,7 +64,7 @@ Official page: https://citytradersimperium.com/challenge-free-trial/
 
 ## Verified outcome
 - Newly verified individual free funding offers meeting all requested criteria: **0**.
-- New research-only candidate: **PropFirm.com**, with material unresolved risk and payout/platform terms.
+- New candidate reviewed and rejected: **PropFirm.com**, due sole-discretion funding and contractual mismatch/omissions.
 - Verified free practice trials: FundedNext and CTI, neither provides free funded capital.
 - New official provider replies in this run: **0**.
 - Paid spend: **USD 0**. Verified customer revenue/affiliate commissions/Vault orders: **USD 0**.
