@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -86,6 +86,12 @@
       "status": "programme guide received; application not submitted",
       "personal_link": false,
       "gaps": "Review partner guide and exact commission/payout terms; application invitation is not approval."
+    },
+    {
+      "brand": "Lumen Futures",
+      "status": "India eligibility confirmed; application not submitted; no personal link",
+      "personal_link": false,
+      "gaps": "Affiliate team confirms 30-day cookie, USD 200 payout threshold, Rise supports India and no promotion restrictions; exact commission tiers and prohibited claims not independently extracted. Application/account creation not performed."
     }
   ],
   "last_website_refinement": "2026-12-06 design source updates; production deployment blocked by Vercel daily API deployment cap; latest live deployment must be independently rechecked",
@@ -177,9 +183,9 @@
     "tinyfish_monitor_count": 4
   },
   "pipeline_snapshot": {
-    "prospects": 62,
+    "prospects": 65,
     "partner_applications": 0,
-    "affiliate_links": 9,
+    "affiliate_links": 10,
     "vault_orders": 0,
     "site_events": 28,
     "site_events_are_not_unique_visitors": true,
@@ -231,47 +237,53 @@
     }
   ],
   "last_run": {
-    "date": "2026-12-09",
-    "run": "15",
-    "report": "data/affiliate-inbox-run-2026-12-09.md",
-    "latest_commit_before_run": "214402fd6259c3afbf7e6c94b095ee7a150e2579",
+    "date": "2026-12-10",
+    "run": "16",
+    "report": "data/affiliate-inbox-run-2026-12-10.md",
+    "latest_commit_before_run": "1f1d99200f6b1c7888c4fa864253694d5700bcd4",
     "inbox": {
       "searches": [
-        "inbox",
-        "sent",
-        "all mail",
-        "provider-specific affiliate/application terms"
+        "inbox newer_than:2d",
+        "all mail affiliate/partner/application/referral terms",
+        "provider-specific FTMO, FundedSquad, FundingTraders, FundingPips, Tradeify, Zoho, Lumen Futures, AIFO, My Funded Futures, HFM",
+        "sent and drafts"
       ],
-      "confirmed_messages_sent": 1,
+      "confirmed_messages_sent": 2,
       "sent_message_ids": [
-        "1a258ed9ed07e0de"
+        "1a25e2821a4d16db",
+        "1a25e2824bce39c3"
       ],
       "thread_ids": [
-        "1a198e4465c49f7e"
+        "1a230dff790ec991",
+        "1a234d54702f82dd"
       ],
       "incoming_human_updates": [
-        "CMC Funded one-page brief request (already answered 8 Dec)",
-        "GoGreen Charging requested phone number (answered by email without disclosing number)"
+        "Lumen Futures confirms India publisher acceptance, 30-day cookie, USD 200 payout threshold, Rise supports India, no promotion restrictions; personal link only after approval",
+        "AIFO confirms request forwarded for internal review; no approval or link",
+        "My Funded Futures declined application on 1 Dec",
+        "HFM says individual account already exists; not an affiliate approval"
       ],
       "bounces_this_run": 0,
       "waitlist_marketing_sent": false
     },
     "partners": {
-      "ftmo": "Approved; Global and US links issued",
-      "aweber": "Approved; link issued; India payout route unverified",
-      "fundedsquad": "Application accepted; personal URL unverified; task revisions pending",
-      "fundingtraders": "Pending; last follow-up 6 Dec; awaiting response",
-      "fundingpips": "Paused; personal link requires challenge purchase",
+      "ftmo": "Approved; Global and US personal URLs issued",
+      "aweber": "Approved; personal URL issued; India PayPal payout availability unverified",
+      "fundedsquad": "Application accepted; personal URL unverified; task revisions unanswered",
+      "fundingtraders": "Pending; privacy-safe evidence alternative sent 6 Dec; awaiting response",
+      "lumen_futures": "India accepted; 30-day cookie; $200 threshold; Rise supports India; no personal URL; application not submitted",
+      "aifo": "Acknowledged and forwarded for review; follow-up sent 10 Dec; pending",
+      "my_funded_futures": "Rejected 1 Dec",
       "tradeify": "Rejected 7 Dec",
       "zoho": "Rejected 10 Nov",
-      "sequiant": "Programme guide received; not applied; not approved",
-      "cmc_funded": "B2B discovery; one-page brief sent; affiliate application not submitted"
+      "sequiant": "Guide received 12 Nov; application not submitted",
+      "hfm": "Existing account detected; not affiliate approval"
     },
     "supabase": {
-      "prospects": 62,
+      "prospects": 65,
       "partner_leads": 0,
       "outreach": 17,
-      "affiliate_links": 9,
+      "affiliate_links": 10,
       "vault_orders": 0,
       "site_events": 28
     },
@@ -288,11 +300,9 @@
       "vault_orders": 0
     },
     "deployment": {
-      "id": "dpl_5iZqoYhGJmwSDtQSa7uVn4KjV9SV",
-      "state": "READY",
-      "commit": "214402fd6259c3afbf7e6c94b095ee7a150e2579"
+      "state": "No website source changes in this run; prior public site deployment not re-deployed"
     },
-    "website_verification": "Public www /vault.html fetched successfully; FTMO Global shown as approved, FundedSquad link check pending, AWeber payout caveat shown, paid checkout paused."
+    "website_verification": "No website source edits this run; public Vault status unchanged."
   },
   "latest_recovery": {
     "date": "2026-12-06",
