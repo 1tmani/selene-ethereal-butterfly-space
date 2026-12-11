@@ -411,23 +411,37 @@
     "note": "Existing automations operate through ChatGPT task schedules and GitHub Actions; they are not yet represented as a user-facing dashboard on the website."
   },
   "last_research_run": {
-    "checked_at": "2026-12-06T16:17:32+05:30",
-    "report": "data/automation-run-11-2026-12-06.md",
-    "qualifying_free_offers": 0,
-    "new_affiliate_candidates": [
-      "Evercrest Funding"
+    "checked_at": "2026-12-11T09:46:32+05:30",
+    "report": "data/daily-run-2026-12-11-prop.md",
+    "status": "completed_with_gaps",
+    "qualifying_free_offers": 1,
+    "offer": "BrightFunded Free $1K CFD challenge; official terms verified; user-level claim eligibility not established because existing BrightFunded profile/account status must be checked; India restriction not conclusively verified for CFD offer",
+    "disqualified_or_deferred": [
+      "Velaris Markets: official MT5 instant account is paid ($22 for $500); fails no-fee criterion; terms also include interview/review possibility on payout requests",
+      "Match-Trader: verified MT5 Prop CRM and API integration is a B2B partner lead, not a trader funding offer; no commission terms publicly verified"
     ],
-    "status": "completed",
-    "production_update": "Site source commit 78b46465d1ff84bdbbeb0af630c190761a361690 is READY and www verified. Documentation/state-only commits from run 11 triggered additional Vercel Git builds, currently BUILDING/QUEUED; not yet claimed live.",
-    "official_domains_fetched": 7,
-    "coverage_note": "Seven distinct public domains individually fetched; four TinyFish monitors returned 10 results each, not counted as website audits.",
-    "new_qualified_records": 1,
-    "new_record": "Propper; status researched; fit 82; official roadmap updated 2026-12-04",
-    "monitor_runs": 4,
-    "monitor_results_each": 10,
-    "monitor_provider_status": "HTTP 200",
-    "tinyfish_wallet_usd": 2.12,
-    "paid_enrichment_used": false
+    "monitor_runs": {
+      "prop": "6b2f0476-b9f9-4ba9-8712-843809dc78bb HTTP 200, 10 results",
+      "affiliate": "f804ea1a-a441-4158-bc0b-1b3b49c048b9 HTTP 200, 10 results",
+      "d2c": "f3550269-7a18-466d-9a11-a6375dd0f5c4 HTTP 200, 10 results",
+      "free_resources": "e0598923-a9d8-471b-8c18-b076868cd652 HTTP 200, 10 results"
+    },
+    "official_replies": "No new provider replies verified in this run.",
+    "deduplication": "Velaris, Match-Trader and BrightFunded checked against existing firm records; no duplicate firm record created.",
+    "blockers": [
+      "BrightFunded CFD restricted-country list including India not independently resolved from official help page",
+      "BrightFunded existing profile means no duplicate profile; free offer requires no active accounts and one claim per person",
+      "No current written confirmation of free-offer India availability or XAUUSD-specific symbol leverage for the Free $1K"
+    ],
+    "next_retry": "2026-12-12: recheck BrightFunded restricted-country article and existing-account eligibility; follow up only if a previously sent unanswered provider enquiry reaches its due date.",
+    "paid_enrichment_used": false,
+    "website_changes": "None; no new approved trader offer suitable for publication and no production deployment action taken.",
+    "revenue": {
+      "new_verified_customers": 0,
+      "new_verified_revenue": 0,
+      "affiliate_commissions_usd": 0,
+      "vault_orders": 0
+    }
   },
   "deployment_blocker": {
     "status": "resolved_for_current_production_commit",
