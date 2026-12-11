@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -92,6 +92,12 @@
       "status": "India eligibility confirmed; application not submitted; no personal link",
       "personal_link": false,
       "gaps": "Affiliate team confirms 30-day cookie, USD 200 payout threshold, Rise supports India and no promotion restrictions; exact commission tiers and prohibited claims not independently extracted. Application/account creation not performed."
+    },
+    {
+      "brand": "AIFO",
+      "status": "support review pending; strategic partnership conversation open",
+      "personal_link": false,
+      "gaps": "India eligibility, exact tier thresholds, attribution, payout minimum/method/schedule, promotion restrictions and official approval process requested in email 11 Dec 2026."
     }
   ],
   "last_website_refinement": "2026-12-06 design source updates; production deployment blocked by Vercel daily API deployment cap; latest live deployment must be independently rechecked",
@@ -446,5 +452,44 @@
       "source": "Gmail from affiliates@zohocorp.com",
       "next_action": "No appeal; no verified reach or audience evidence to substantiate one."
     }
-  ]
+  ],
+  "latest_affiliate_inbox_run": {
+    "date": "2026-12-11",
+    "report": "data/affiliate-inbox-run-2026-12-11.md",
+    "confirmed_sent": [
+      {
+        "partner": "AIFO",
+        "message_id": "1a2634004e24ad26",
+        "thread_id": "1a25efc66807420b"
+      }
+    ],
+    "deleted_unsent_draft": {
+      "partner": "Lumen Futures",
+      "reason": "Contained unapproved promise to submit application and create account; no send occurred."
+    },
+    "incoming": {
+      "LumenFutures": "Commission tiers and restrictions verified; pending application; no personal link; Rithmic futures, not MT5/XAUUSD.",
+      "AIFO": "Support review pending; strategic partnership conversation opened; written terms requested."
+    },
+    "new_prospects": [
+      "The Healthy Binge",
+      "Freshleaf Tea"
+    ],
+    "supabase_snapshot": {
+      "prospects": 67,
+      "partner_leads": 0,
+      "outreach_activity": 17,
+      "affiliate_link_records": 11,
+      "vault_orders": 0,
+      "site_events": 30
+    },
+    "confirmed_commissions_usd": 0,
+    "bounces": 0,
+    "monitors": {
+      "d2c": "HTTP 200, 10 results",
+      "mt5": "HTTP 200, 10 results",
+      "affiliate": "HTTP 200, 10 results",
+      "free_resources": "HTTP 200, 10 results"
+    }
+  }
 }
