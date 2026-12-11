@@ -189,11 +189,11 @@
     "tinyfish_monitor_count": 4
   },
   "pipeline_snapshot": {
-    "prospects": 65,
+    "prospects": 67,
     "partner_applications": 0,
-    "affiliate_links": 10,
+    "affiliate_links": 11,
     "vault_orders": 0,
-    "site_events": 28,
+    "site_events": 30,
     "site_events_are_not_unique_visitors": true,
     "outreach": 17
   },
@@ -505,5 +505,39 @@
       "affiliate": "HTTP 200, 10 results",
       "free_resources": "HTTP 200, 10 results"
     }
+  },
+  "last_autonomous_run": {
+    "checked_at": "2026-12-11T15:24:13+05:30",
+    "latest_production_deployment_before_run": "dpl_61snyLKySPEucwfqNtCPaRNLEeoV",
+    "conversion_change_commit": "7f37db7c34d00ab1a13270cd01b62efb846ff0a8",
+    "conversion_change": "Added direct free Utility Vault risk-snapshot CTA to the XAUUSD/MT5 due-diligence guide.",
+    "deployment_after_change": "dpl_3oH2Y57u8qhqkSFr2UjQmhL8Vus9",
+    "deployment_status_at_check": "BUILDING",
+    "verified_public_routes": [
+      "/",
+      "/vault.html",
+      "/xauusd-mt5-prop-firm-checklist.html"
+    ],
+    "analytics": "Privacy-minimal site events table exists; no analytics-provider tables found. 30 site events are not unique visitors.",
+    "customer_acquisition": "No consented inbound lead identified for a response. No cold outreach sent. Freshleaf Tea is an unqualified research signal pending official-source/contact verification.",
+    "partner_updates": {
+      "Lumen_Futures": "India eligibility, 30-day cookie, $200 payout threshold, Rise India support and official 10/12/15% tiers verified; application not submitted; no personal referral link.",
+      "AIFO": "Application remains under review as of 2026-12-10; no approval or personal link.",
+      "CMC_Funded": "Brand & Go-to-Market Lead requested one-page workflow brief; brief was sent 2026-12-08; awaiting response."
+    },
+    "tinyfish_wallet_usd": "1.796",
+    "tinyfish_auto_reload": "unconfigured/off",
+    "tinyfish_monitor_runs": [
+      "c9a40b08-fffa-43a9-ae7f-a64624da925f",
+      "7c615470-93ee-46f6-95a4-fd7afd2767ed",
+      "16de8551-3ff1-4c6f-ae7a-641716748d0f",
+      "ec5386b2-53bb-4f3b-9eba-49cccfc2c7cb"
+    ],
+    "blockers": [
+      "Apex and www still serve different content; DNS/domain assignment not changed.",
+      "No unique-visitor/conversion analytics integration.",
+      "No approved Lumen Futures personal link; application requires account/application action.",
+      "No consented customer lead available for outbound reply."
+    ]
   }
 }
