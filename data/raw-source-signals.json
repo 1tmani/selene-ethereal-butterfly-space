@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T17:11:59.167Z",
+  "updated_at": "2026-12-11T18:36:19.844Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -1065,6 +1065,102 @@
       "direct_source": false,
       "source_published_at": "2026-11-30T08:00:00.000Z",
       "description": "Business Expansion: Planning and Implementation Steps (2026) &nbsp;&nbsp; Shopify",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "[D2C 100] Plum Goodness: Scaling a Science-Backed Beauty Brand - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQlViUVA2UGJicTdIWnEtVWlyYk4xYmdueG1WaTdOQnhpem9rQTUzZmhKeklQQkEwRmRFb3FUU3pQNGhJa3ZUZXY1VjNKX0dRaUp5Rk94YzhYV09NTU84bWltSl9EUy1OTldKTlNZRXdzOGhBaE5VbEQ2bVY3N21OOGFGbXJhZGdwMkVPV1VzZGIyLUFaYl9vcnBuOG9WTEwtX0JrUnI1d2o0MDBIaTJ0Sm50aG52OGlXeHNxTGZmdWlHbU9Y?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-05-14T07:00:00.000Z",
+      "description": "[D2C 100] Plum Goodness: Scaling a Science-Backed Beauty Brand &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "D2C Ecommerce India — Funding & Revenue (2026) - Inc42",
+      "publisher": "Inc42",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqSWdTY3otT21RMzVvS25FMHk4LTd3cTVjaVZxTEJTQVczQ0tPeUVQMGtqZV9DNnNnNWM4a3JHMlJFMVNHUVVPcnVPZmlFczFuTnRzNmlxeU9YQQ?oc=5",
+      "direct_source": false,
+      "source_published_at": "2024-12-15T11:53:28.000Z",
+      "description": "D2C Ecommerce India — Funding & Revenue (2026) &nbsp;&nbsp; Inc42",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Farmley",
+      "title": "Farmley Targets Rs 1,000 Cr Turnover in 2.5 Years; Plans Offline Expansion in South and East India - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNTlHcjRRQVpvdTJlcE9KQk9wUS1hZm14bVVVMFdINkktYnNtS0pVZGo2NUJHRGxZdm1SZlowQmhZN05fUlZaN2I3eFlhY1FuQWFpTzBmVEZoWnE0MDRyVk9PNVJYbXVwLUJnd1IxVzMxeE1uVHFjVEQxOFJyZmM2aG5GQVR4YjBLTkdHOFh0ZWJqb2VnVUdva2xucTZWTVYteEFZZXBLZS1WNzRneXhoaUFjNEtON0NDTksxQm9aRQ?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-03-29T07:41:31.000Z",
+      "description": "Farmley Targets Rs 1,000 Cr Turnover in 2.5 Years; Plans Offline Expansion in South and East India &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Black Friday 2026: D2C brands bet on 10-25% sales growth as India's post-Diwali shopping picks up",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.msn.com/en-in/money/topstories/black-friday-2026-d2c-brands-bet-on-10-25-sales-growth-as-indias-post-diwali-shopping-picks-up/ar-AA2ilUQe",
+      "direct_source": true,
+      "source_published_at": "2026-11-27T02:03:54.000Z",
+      "description": "Homegrown makeup and beauty startup PAC Cosmetics expects sales to grow 20-25 per cent year-on-year (Y-o-Y) over last year’s Black Friday sales.",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Retail India News: Amazon",
+      "title": "Retail India News: Amazon Targets 10 Pc of India's Textile Exports by 2030 - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1ZLRFJOMnAxYVBOaUtkR0FkR0F3Tnc5d1QyVjB1TjhZQXJBM0x3ay1zY01tOG5jc2xGeFNFUTdYMTI0RHkwbmExUjE2T3ZrNE1IN3FlQTAxMll5R2tJUzBpUVlVRDFVTEl4RGpXeDExYkl0N1VRYnJZcWRpZGwyNDB0QlZ3d1JWbGkyc254REMwclJsNElQNnNLYmE5aEZ6M19MUw?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-10T11:42:21.000Z",
+      "description": "Retail India News: Amazon Targets 10 Pc of India's Textile Exports by 2030 &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Nukind Healthcare",
+      "title": "Nukind Healthcare Expands Its Digital Presence with a Dedicated E-Commerce Platform - ANI News",
+      "publisher": "ANI News",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZVg4YmlScDdjU2xFaTVRQW9vQzQ4V3I2Z09TSHAxakNRTjB2WDQ4SEY1Y2lsN19DbGNJVFFydXVYTE5rc01CbVN6ZTJDNzNWNkFnWEZBeTFxMmhrOEItczV4TFdJT01XbzNzSkpNTUtfZHpHaGVCYTdQdVBfdW1nSjVBR3RNeFpfTG1BRGRHYjVubTdSYnBwaTI0WWtidktxSU9zbGhxSkZYcVluTVV4U0VNYzJaVTl3UTNJTjcxb2dlZW55eFFUMEFXdlJNU3Vn?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-04T19:57:46.000Z",
+      "description": "Nukind Healthcare Expands Its Digital Presence with a Dedicated E-Commerce Platform &nbsp;&nbsp; ANI News",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Tommy Hilfiger",
+      "title": "Tommy Hilfiger Launches Official E-commerce Website In India - IFAB MEDIA",
+      "publisher": "IFAB MEDIA",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtX1lrd2ZoMkdwTkJWbTJnM3luR0ZBcHlyT1d3Wjl2dUoxTG1EVE40MHU4ejlJb2dhaDc2MGhTci16YUhTd1RjbWhoMDc0cGU4Zl9wSXJmbUN5NG9VQTV1SW9NMF8?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-09-21T12:23:53.000Z",
+      "description": "Tommy Hilfiger Launches Official E-commerce Website In India &nbsp;&nbsp; IFAB MEDIA",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Lululemon",
+      "title": "Lululemon launches e-commerce in Mexico, expands brick-and-mortar presence - Retail Dive",
+      "publisher": "Retail Dive",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPY2hKd1pxZUJ6VEVkZkVIVHpCcTdRMDh2dzMtM3JGcnpHQ3BOZDNWS1BMbWU0ODg0Nm1XR29uTlZpZTBnT3ZXZHFnU3ZxR0dfeElWOU10Z2QySXRPSDA5S0VnZzd2Nm9fNHNocjVwcTRVY0kwdFAxMmhNbjVvX3E5QThqOXBtbkpMM1dxa011Y3h4Mmw3UjFfdlRQcl9GNGJnS0E?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-04-21T07:00:00.000Z",
+      "description": "Lululemon launches e-commerce in Mexico, expands brick-and-mortar presence &nbsp;&nbsp; Retail Dive",
       "signal_quality": "raw_unverified"
     }
   ],
