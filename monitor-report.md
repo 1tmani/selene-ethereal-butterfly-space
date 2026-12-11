@@ -1,9 +1,9 @@
 # Selene Prop Intelligence daily monitor
 
-Checked: 2026-12-10T17:19+00:00 UTC
+Checked: 2026-12-11T18:42+00:00 UTC
 
 - Official firm homepages reachable: **11/15** (reachability only)
-- New discovery leads: **6** (unverified; review required)
+- New discovery leads: **5** (unverified; review required)
 
 ## Official source checks
 - [OK] [BrightFunded](https://brightfunded.com/) — HTTP 200
@@ -23,11 +23,10 @@ Checked: 2026-12-10T17:19+00:00 UTC
 - [OK] [Topstep](https://www.topstep.com/) — HTTP 200
 
 ## New unverified leads
-- [PropFirmTrend Opens 2026 Prop Firm Awards Voting and Relaunches Its Comparison Platform](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1adf343c10430f8a0a6e37b36fa53f&url=https%3a%2f%2fmarkets.businessinsider.com%2fnews%2fstocks%2fpropfirmtrend-opens-2026-prop-firm-awards-voting-and-relaunches-its-comparison-platform-1036795556&c=12828731399276280513&mkt=en-us) — Tue, 24 Nov 2026 00:00:00 GMT — UNVERIFIED
-- [FundedTrading named Best Prop Firm Comparison Platform at London Prop Trading Expo Awards 2026](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1adf343c10430f8a0a6e37b36fa53f&url=https%3a%2f%2fwww.usatoday.com%2fpress-release%2fstory%2f57210%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2f&c=10536704998034293484&mkt=en-us) — Tue, 10 Nov 2026 16:00:00 GMT — UNVERIFIED
-- [Best Crypto Prop Firms of 2026: Top Funded Trader Programs Reviewed](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1adf343c10430f8a0a6e37b36fa53f&url=https%3a%2f%2fwww.bitcoin.com%2ftrading%2fprop-trading%2f&c=14791467966180872881&mkt=en-us) — Thu, 08 Oct 2026 05:47:00 GMT — UNVERIFIED
-- [Can a Demo Contest with a 2 Million Yen First Prize Serve as Practice for Prop Firms?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1adf343c10430f8a0a6e37b36fa53f&url=https%3a%2f%2fnote.com%2fgoldealab%2fn%2fn0b7009b8855e%3fhl%3den&c=14380071888088007890&mkt=en-us) — Thu, 26 Nov 2026 02:10:00 GMT — UNVERIFIED
-- [Futures Prop Firms Are Competing on More Than Challenge Fees](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1adf343c10430f8a0a6e37b36fa53f&url=https%3a%2f%2fwww.financemagnates.com%2fforex%2ffutures-prop-firms-are-competing-on-more-than-challenge-fees%2f&c=5169218936795834653&mkt=en-us) — Sun, 29 Nov 2026 22:33:00 GMT — UNVERIFIED
-- [FundedTrading named Best Prop Firm Comparison Platform at London Prop Trading Expo Awards 2026](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1adf343c10430f8a0a6e37b36fa53f&url=https%3a%2f%2fwww.wboc.com%2fonline_features%2fpress_releases%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2farticle_68d4d4f9-75b4-5417-9903-812ae0d1ddf2.html&c=14528062533018351422&mkt=en-us) — Wed, 11 Nov 2026 18:25:00 GMT — UNVERIFIED
+- [PropFirmTrend Opens 2026 Prop Firm Awards Voting and Relaunches Its Comparison Platform](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c44205f1f4398b7813926f8defdc9&url=https%3a%2f%2fmarkets.businessinsider.com%2fnews%2fcurrencies%2fpropfirmtrend-opens-2026-prop-firm-awards-voting-and-relaunches-its-comparison-platform-1036795602&c=8725575189179773165&mkt=en-us) — Tue, 24 Nov 2026 00:00:00 GMT — UNVERIFIED
+- [Best Crypto Prop Firms of 2026: Top Funded Trader Programs Reviewed](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c44205f1f4398b7813926f8defdc9&url=https%3a%2f%2fwww.bitcoin.com%2ftrading%2fprop-trading%2f&c=14791467966180872881&mkt=en-us) — Thu, 08 Oct 2026 05:47:00 GMT — UNVERIFIED
+- [FundedTrading named Best Prop Firm Comparison Platform at London Prop Trading Expo Awards 2026](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c44205f1f4398b7813926f8defdc9&url=https%3a%2f%2fwww.usatoday.com%2fpress-release%2fstory%2f57210%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2f&c=10536704998034293484&mkt=en-us) — Tue, 10 Nov 2026 16:00:00 GMT — UNVERIFIED
+- [Can a Demo Contest with a 2 Million Yen First Prize Serve as Practice for Prop Firms?](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c44205f1f4398b7813926f8defdc9&url=https%3a%2f%2fnote.com%2fgoldealab%2fn%2fn0b7009b8855e%3fhl%3den&c=14380071888088007890&mkt=en-us) — Thu, 26 Nov 2026 02:10:00 GMT — UNVERIFIED
+- [FundedTrading named Best Prop Firm Comparison Platform at London Prop Trading Expo Awards 2026](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1c44205f1f4398b7813926f8defdc9&url=https%3a%2f%2fwww.wboc.com%2fonline_features%2fpress_releases%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2farticle_68d4d4f9-75b4-5417-9903-812ae0d1ddf2.html&c=14528062533018351422&mkt=en-us) — Wed, 11 Nov 2026 18:25:00 GMT — UNVERIFIED
 
 No registrations, purchases, deposits, trading, or automatic changes to published offer rules are performed.
