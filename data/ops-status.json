@@ -1,7 +1,7 @@
 {
   "product": "Selene Ops Sentinel",
-  "checked_at": "2026-12-11T09:55:43+00:00",
-  "source_commit": "7f37db7c34d00ab1a13270cd01b62efb846ff0a8",
+  "checked_at": "2026-12-11T19:55:45+00:00",
+  "source_commit": "8fdef425d6fed6be1f5183e18e5df44ac08dcb80",
   "base_url": "https://www.seleneetherealbutterfly.space",
   "apex_domain": {
     "url": "https://seleneetherealbutterfly.space/",
@@ -34,7 +34,7 @@
       "canonical": "https://www.seleneetherealbutterfly.space/xauusd-mt5-prop-firm-checklist.html",
       "mobile_viewport": true,
       "h1_count": 1,
-      "internal_links": 8,
+      "internal_links": 9,
       "duplicate_ids": []
     },
     {
