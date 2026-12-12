@@ -34,7 +34,7 @@ Latest observed commit: 85f1f018ff8eb662a9d5fd88518fb2a2d55c07ca
 - Gmail reviewed for recent messages and partnership threads; no newly consented customer enquiry identified. No cold outreach sent; existing Blur India and Match-Prop drafts remain unsent.
 
 ## Engine D — Affiliate / partners
-- AquaFunded: authenticated affiliate welcome email dated 2026-12-11 supplied personal registration link https://trading.aquafunded.com/register?referral_id=fe60f3b7c43614058055. Stored as approved in public.selene_affiliate_links (row 6522de51-20bb-46b4-a6f5-c-c467930c3553) with source thread and verification timestamp.
+- AquaFunded: authenticated affiliate welcome email dated 2026-12-11 supplied personal registration link https://trading.aquafunded.com/register?referral_id=fe60f3b7c43614058055. Stored as approved in public.selene_affiliate_links (row 6522de51-20bb-46b4-a6f5-c467930c3553) with source thread and verification timestamp.
 - AquaFunded official programme pages checked: 15% on first USD 50,000 referred revenue, 20% after; +5% on sub-affiliate revenue; commission only on first purchase per referred customer; USD 100 minimum; first payout on demand then every 14 days; crypto below USD 1,000 and Rise at/above USD 1,000; KYC required. Official pages do not establish India payout eligibility, so India-specific targeting remains unverified.
 - Official sources: https://www.aquafunded.com/help/affiliates/affiliate ; https://www.aquafunded.com/help/affiliates/affiliate-payouts ; https://www.aquafunded.com/help/affiliates/affiliate-rules
 - Lumen Futures remains pending application; no personal link. Official programme terms and payout details remain available but no account/application was created.
