@@ -70,7 +70,7 @@ Checked: 2026-12-12, 09:06 Asia/Kolkata
   - replace `https://fundedsquad.com/?squad=51121` with the official non-tracking competition URL;
   - correct affiliate disclosure and competition CTA.
 - Commit: `08d60f5ff859290dbcec1fb56488bec349cf5fcd`.
-- Vercel deployment `dpl_5tVbefRsRHuiw5sNeQxqpfXVmAHw` is BUILDING at check time. Previous production deployment is READY on commit `0634d867ba2d574e67c41196924e64cc8c86b9ed`. Do not claim the correction is live until deployment reaches READY and public www is fetched again.
+- Vercel deployment `dpl_5tVbefRsRHuiw5sNeQxqpfXVmAHw` reached READY on commit `08d60f5ff859290dbcec1fb56488bec349cf5fcd`. A fresh public www fetch then confirmed the corrected status copy, official non-tracking FundedSquad route and absence of the old `?squad=51121` URL.
 - Vault live route still shows FundedSquad as application accepted/link check pending, AWeber payout route pending, and paid report saving paused.
 
 ## Supabase snapshot after run
