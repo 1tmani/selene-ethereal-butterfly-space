@@ -411,31 +411,41 @@
     "note": "Existing automations operate through ChatGPT task schedules and GitHub Actions; they are not yet represented as a user-facing dashboard on the website."
   },
   "last_research_run": {
-    "checked_at": "2026-12-11T09:46:32+05:30",
-    "report": "data/daily-run-2026-12-11-prop.md",
+    "date": "2026-12-12",
+    "run": "11",
+    "report": "data/daily-run-2026-12-12-prop.md",
     "status": "completed_with_gaps",
+    "checked_at": "2026-12-12T09:19:56+05:30",
+    "latest_commit_before_run": "75967fbebfd1b55bbdfb0cb8eb8e336dffc38ca9",
     "qualifying_free_offers": 1,
-    "offer": "BrightFunded Free $1K CFD challenge; official terms verified; user-level claim eligibility not established because existing BrightFunded profile/account status must be checked; India restriction not conclusively verified for CFD offer",
+    "offer": "BrightFunded Free $1K CFD: official restricted-country list excludes Cuba, Iran, North Korea, Syria, Pakistan and Vietnam, not India; free offer once/person, no active accounts, daily country claim limits. India is not named as restricted in the CFD list. MT5 is available outside US/UAE. Generic gold/commodities leverage 1:40; exact symbol specification still requires dashboard/MT5 confirmation. Existing user account activity status unresolved.",
+    "additional_free_options": [
+      "FundedNext Free Trial: no-fee 14-day MT5 demo, 5% target, 3 minimum trading days, 5% daily/10% max loss, 1:40 commodities; explicitly testing-only, no payouts; not qualifying funding.",
+      "E8 Free Trial: free but no payouts, 30-day expiry; non-US MT5 available for paid classic accounts, but one-click trial is E8 Terminal and Match-Trader trial requires checkout; excluded."
+    ],
     "disqualified_or_deferred": [
-      "Velaris Markets: official MT5 instant account is paid ($22 for $500); fails no-fee criterion; terms also include interview/review possibility on payout requests",
-      "Match-Trader: verified MT5 Prop CRM and API integration is a B2B partner lead, not a trader funding offer; no commission terms publicly verified"
+      "Audacity Capital monthly free leaderboard and Alpha Capital free monthly competition excluded: contest/leaderboard, not individual challenge.",
+      "FundedNext Free Trial excluded as funding: no payout eligibility.",
+      "E8 Free Trial excluded as funding: no payouts; free one-click route is proprietary E8 Terminal.",
+      "The5ers Bootcamp is paid/non-refundable; excluded.",
+      "Match-Trader new Perpetuals announcement is technology product, not no-fee XAUUSD funding; deduplicated as B2B technology candidate."
     ],
     "monitor_runs": {
-      "prop": "6b2f0476-b9f9-4ba9-8712-843809dc78bb HTTP 200, 10 results",
-      "affiliate": "f804ea1a-a441-4158-bc0b-1b3b49c048b9 HTTP 200, 10 results",
-      "d2c": "f3550269-7a18-466d-9a11-a6375dd0f5c4 HTTP 200, 10 results",
-      "free_resources": "e0598923-a9d8-471b-8c18-b076868cd652 HTTP 200, 10 results"
+      "d2c": "9188b96a-20e9-4d4a-9681-e631d74527f8 HTTP 200, 10 results",
+      "mt5": "ae52895a-96c9-4a85-9d59-14dc376b60d2 HTTP 200, 10 results",
+      "affiliate": "72211adf-e494-49bc-9937-395c306a68d5 HTTP 200, 10 results",
+      "free_resources": "fc8693ac-f9b3-4784-bc84-6726e22a08a7 HTTP 200, 10 results"
     },
-    "official_replies": "No new provider replies verified in this run.",
-    "deduplication": "Velaris, Match-Trader and BrightFunded checked against existing firm records; no duplicate firm record created.",
+    "official_replies": "No new provider replies in this research run. Affiliate inbox operator separately confirmed CMC Funded one-time follow-up sent 12 Dec; awaiting response. Lumen, AIFO, FundedSquad statuses unchanged.",
+    "deduplication": "BrightFunded retained as existing record; FundedNext, E8, Audacity, Alpha and The5ers checked as distinct providers/opportunities; Match-Trader deduplicated against existing B2B record.",
     "blockers": [
-      "BrightFunded CFD restricted-country list including India not independently resolved from official help page",
-      "BrightFunded existing profile means no duplicate profile; free offer requires no active accounts and one claim per person",
-      "No current written confirmation of free-offer India availability or XAUUSD-specific symbol leverage for the Free $1K"
+      "BrightFunded user has an existing profile; active-account status cannot be inferred. Must not create duplicate account.",
+      "BrightFunded Free $1K XAUUSD-specific contract/leverage/spread/lot specification not independently exposed by public pages; generic gold leverage is 1:40.",
+      "No new individual no-fee payout-bearing MT5 offer discovered."
     ],
-    "next_retry": "2026-12-12: recheck BrightFunded restricted-country article and existing-account eligibility; follow up only if a previously sent unanswered provider enquiry reaches its due date.",
+    "next_retry": "2026-12-13: check BrightFunded existing account active status via user-authorised dashboard evidence if available; recheck XAUUSD MT5 specification. Do not send another CMC message before reply/new cause. Continue new firms.",
     "paid_enrichment_used": false,
-    "website_changes": "None; no new approved trader offer suitable for publication and no production deployment action taken.",
+    "website_changes": "None; no newly verified funding offer met publication threshold. Public ops report on 12 Dec shows primary routes HTTP 200, no structural issues; apex/www different content warning remains.",
     "revenue": {
       "new_verified_customers": 0,
       "new_verified_revenue": 0,
