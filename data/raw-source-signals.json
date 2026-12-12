@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T18:36:19.844Z",
+  "updated_at": "2026-12-12T17:15:32.176Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -1161,6 +1161,90 @@
       "direct_source": false,
       "source_published_at": "2026-04-21T07:00:00.000Z",
       "description": "Lululemon launches e-commerce in Mexico, expands brick-and-mortar presence &nbsp;&nbsp; Retail Dive",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": null,
+      "title": "PropFirmTrend Opens 2026 Prop Firm Awards Voting and Relaunches Its Comparison Platform",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://markets.businessinsider.com/news/currencies/propfirmtrend-opens-2026-prop-firm-awards-voting-and-relaunches-its-comparison-platform-1036795602",
+      "direct_source": true,
+      "source_published_at": "2026-11-24T05:00:00.000Z",
+      "description": "Traders can vote in 12 categories each for futures and perpetuals firms through December 31, as the updated site expands to 19 firms with new scoring, matching and payout tracking tools. PropFirmTrend ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "India’s Luggage Industry Moves to Premium Travel - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRmk4bDRLM0pvV0Jyd0tYWFlGalNsMUxISTBCdFZaUVprS1Y4SlMtNlNMdDh5QkpPMGxRWnF0WU9xR3M5M3BaUHZOVUxHcnpBYmhUdFptSWRBYkl2UXdzUUZaZUY1d3Qtd2ZPZXdvZGpsdFhqbDNOQlduR2hjQ2tKbmNxOTV6bFZVVXpMMXpsMmpnVDVuQVJ2NjBFcEtTdnJyQjBEYU1hWkpkVDhDVS1qM1pLbGE3aEczbzBoRXln?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-12T07:35:52.000Z",
+      "description": "India’s Luggage Industry Moves to Premium Travel &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "India D2C Statistics 2026: Market Size, Funding & Growth - ClickPost",
+      "publisher": "ClickPost",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OY0pOT2Zic1J5N2Fvb0dEaGZyZE56VnhXalBUUm1pcmpmQm9PN192NzFLUVRQTUJCZXBCWVZJT2FITjJ5QVQ4SkM5bzRibWEydVpsYmlrcjl0UDZZWWhj?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-11-25T10:46:27.000Z",
+      "description": "India D2C Statistics 2026: Market Size, Funding & Growth &nbsp;&nbsp; ClickPost",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "{Funding Alert} Streetwear Carry Brand Indian Walker Secures Funding for Category Expansion - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ2E2MVl3Y1RDUDlaSU9GRVAzVWVBTlFuZ25BRDlXNzQ1T1BNV1phbWYyekhGaXgtQk5xZmhlanl2a2NHT3hIU3RfX0FEOW9vSWU2cWVCckJRUVJhZi0zazdhUlBseHQ0R0ppS2lOTFBPRkZ3b0VtU19mRkZwR0dFVENNWWJ3OHFpUXQ3YXkzT05ZaHlLYnlWTnh1c1RGSDAtS3NDa19VUDVnSUJFMUgzMXlLV1JENEVid19UUVFn?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-09-23T07:00:00.000Z",
+      "description": "{Funding Alert} Streetwear Carry Brand Indian Walker Secures Funding for Category Expansion &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Dockers makes India debut with e-commerce launch; Thomas Scott to drive retail expansion - ET Retail",
+      "publisher": "ET Retail",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZXhuOWhaU3JCbFNmQVAxczFjUHVPMnR2RFhGR3BlMnJpV1Z5VU82Q3hRQkEtR1ltNHhqZEh0NGhuU0NTWHg0Wl9jOVMtUWxFVFozM19XdDRCSzhMRlJjNGtTSGNJTGV3SFI0X1RUUDNOazA1VUZnVjhHZGJtN29zQXpjYTN6ZVRGaE5GWmVKRU1KNTNqb0Jid1MxRkJOQnVvVmdQRHlKaW9RUnVpdVpvcUJ3ZGdKcy10bThJNmRvNlVXNnprME13ODNLQUFWQ3NfT0k3N01uWF9rbFdMSnp0MnNjeXYzeDMyeG9MbDl1bVhKTEYt0gH6AUFVX3lxTE9sbHpMS0xMellLZWpfZ1dXdjVTNU1HeVFWUGM5WmplaWZNWkd4dVBlS29yUWJzcGRla2J2TGhlREdsTE5TdC1WYXJqZzhfTF9sUnpTUkxFZV96UDAxOW1zLUQtYXlQY3VLRnZwVjR6ZkJ1NDFDWVBNZ0lLVWdmUUV1ZGJrZGRhQ0tXSmprUnZhZnJTcU9idjhpaExqTjhfWE9RaGlYd01Ddm9XNERXV3RXS1VGYkczT2pmZ0Nrdno5Nl91cVRVM0FEYzExNDNmN1lLSTQyRGdmWGF1ZEdTd2xsMXJ5eDcxaHk4VlhTYUtac3dVRE9fYWZyNWc?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-12T08:47:18.000Z",
+      "description": "Dockers makes India debut with e-commerce launch; Thomas Scott to drive retail expansion &nbsp;&nbsp; ET Retail",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Dockers",
+      "title": "Dockers Launches Official E-commerce Website in India, Begins Digital-First Expansion - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0xSdGo5Y0ZPOTF1M0ZmVy1UVmJmS2RLMDZ6M0JMcFVqbmtrcmE5WUM4Xzlwa3VKMUgtVFpfTVcxUWMtUFlGSjJVb3diNktibGx4RTBoNm5SVjQ4NTdDZ3F0eGlvX0w5RjJ4eXBsM1RiZVhYYkgxNUwzb0pDR0U1cG5JOUhnTVdaRVFWaG9ZYlVvN01GdlhqRTVPdWFGalQ3ei1CYWs3YVVDT0dJSWtNaU15Z2haeGkz?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-12T09:54:36.000Z",
+      "description": "Dockers Launches Official E-commerce Website in India, Begins Digital-First Expansion &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Business Expansion: Planning and Implementation Steps (2026) - Shopify",
+      "publisher": "Shopify",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TRmpTU190R3d3U2dtMm5OZXlBOG1lMXRycGtiai1UZWZHM2NfUGZmb1dsUXhWZDkzem5nRThyQmtDSS1FRkVnVXl0NEdla3dKaFI5V0Y0bldUdDg?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-11-30T08:00:00.000Z",
+      "description": "Business Expansion: Planning and Implementation Steps (2026) &nbsp;&nbsp; Shopify",
       "signal_quality": "raw_unverified"
     }
   ],
