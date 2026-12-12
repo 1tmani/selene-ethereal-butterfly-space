@@ -445,11 +445,11 @@
   },
   "deployment_blocker": {
     "status": "resolved_for_current_production_commit",
-    "latest_live_deployment": "dpl_3Nc6gsxSBayrD4Y1cREiCVu9JP2J",
-    "latest_live_commit": "61791d09c39032dae4bb49037d0b4dbabeca042b",
+    "latest_live_deployment": "dpl_5tVbefRsRHuiw5sNeQxqpfXVmAHw",
+    "latest_live_commit": "08d60f5ff859290dbcec1fb56488bec349cf5fcd",
     "latest_live_state": "READY",
-    "next_retry": "No retry needed for current deployment. Check future Git-triggered builds only; do not create duplicate deployments.",
-    "note": "The prior Vercel daily API quota block no longer prevents Git-triggered production deployments; current deployment is READY."
+    "next_retry": "No retry needed for this correction. Verify future source changes after deployment.",
+    "note": "FundedSquad tracking URL removed from homepage source and verified absent on a fresh public www fetch."
   },
   "rejected_affiliate_applications": [
     {
@@ -529,7 +529,7 @@
       "https://www.seleneetherealbutterfly.space/",
       "https://www.seleneetherealbutterfly.space/vault.html"
     ],
-    "public_status": "Homepage and Vault fetched successfully; Vault still labels FundedSquad application accepted / link check pending, AWeber payout route pending; paid checkout paused. Homepage source correction deployment not yet confirmed.",
+    "public_status": "Correction is live: Vercel deployment dpl_5tVbefRsRHuiw5sNeQxqpfXVmAHw READY on commit 08d60f5ff859290dbcec1fb56488bec349cf5fcd; fresh public www fetch confirms pending FundedSquad status, official competition link, and old candidate URL absent.",
     "lead_discovery": "Frido added as researched only from 11 Dec funding signal; official customer-support contact is not marketing consent; no outreach.",
     "tinyfish_monitors": "All four existing monitors run successfully, HTTP 200 and 10 results each. No paid Deep Research/FastPass/agent/browser actions.",
     "blockers": [
@@ -538,6 +538,8 @@
       "AIFO review pending.",
       "FundingTraders requires privacy-safe public channel evidence alternative response; no repeated follow-up.",
       "Frido has no verified commercial contact."
-    ]
+    ],
+    "deployment_after_change": "dpl_5tVbefRsRHuiw5sNeQxqpfXVmAHw",
+    "deployment_status_at_check": "READY"
   }
 }
