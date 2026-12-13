@@ -411,47 +411,38 @@
     "note": "Existing automations operate through ChatGPT task schedules and GitHub Actions; they are not yet represented as a user-facing dashboard on the website."
   },
   "last_research_run": {
-    "date": "2026-12-12",
-    "run": "11",
-    "report": "data/daily-run-2026-12-12-prop.md",
+    "date": "2026-12-13",
+    "run": "12",
+    "report": "data/daily-run-2026-12-13-prop.md",
     "status": "completed_with_gaps",
-    "checked_at": "2026-12-12T09:19:56+05:30",
-    "latest_commit_before_run": "75967fbebfd1b55bbdfb0cb8eb8e336dffc38ca9",
+    "checked_at": "2026-12-13T09:44:11+05:30",
+    "latest_prior_state_blob": "0475cba6a141562b83d11916ac51fa40e5437392",
     "qualifying_free_offers": 1,
-    "offer": "BrightFunded Free $1K CFD: official restricted-country list excludes Cuba, Iran, North Korea, Syria, Pakistan and Vietnam, not India; free offer once/person, no active accounts, daily country claim limits. India is not named as restricted in the CFD list. MT5 is available outside US/UAE. Generic gold/commodities leverage 1:40; exact symbol specification still requires dashboard/MT5 confirmation. Existing user account activity status unresolved.",
-    "additional_free_options": [
-      "FundedNext Free Trial: no-fee 14-day MT5 demo, 5% target, 3 minimum trading days, 5% daily/10% max loss, 1:40 commodities; explicitly testing-only, no payouts; not qualifying funding.",
-      "E8 Free Trial: free but no payouts, 30-day expiry; non-US MT5 available for paid classic accounts, but one-click trial is E8 Terminal and Match-Trader trial requires checkout; excluded."
+    "offer": "BrightFunded Free $1K CFD remains conditional; India not on official CFD restricted list; no active accounts required; account-level status and XAUUSD exact symbol spec unresolved.",
+    "newly_rejected": [
+      "PropFunding: $20/$400 mandatory post-pass activation, gold leverage 1:2, 50% consistency on 4K.",
+      "Uni Virtual Funding: post-pass security fee ($95 page price / $47.50 promo), evaluation on UV Trader not MT5, 2% withdrawal fee."
     ],
-    "disqualified_or_deferred": [
-      "Audacity Capital monthly free leaderboard and Alpha Capital free monthly competition excluded: contest/leaderboard, not individual challenge.",
-      "FundedNext Free Trial excluded as funding: no payout eligibility.",
-      "E8 Free Trial excluded as funding: no payouts; free one-click route is proprietary E8 Terminal.",
-      "The5ers Bootcamp is paid/non-refundable; excluded.",
-      "Match-Trader new Perpetuals announcement is technology product, not no-fee XAUUSD funding; deduplicated as B2B technology candidate."
-    ],
-    "monitor_runs": {
-      "d2c": "9188b96a-20e9-4d4a-9681-e631d74527f8 HTTP 200, 10 results",
-      "mt5": "ae52895a-96c9-4a85-9d59-14dc376b60d2 HTTP 200, 10 results",
-      "affiliate": "72211adf-e494-49bc-9937-395c306a68d5 HTTP 200, 10 results",
-      "free_resources": "fc8693ac-f9b3-4784-bc84-6726e22a08a7 HTTP 200, 10 results"
+    "monitors": {
+      "runs": 4,
+      "status": "HTTP 200, 10 results each",
+      "ids": [
+        "31bb39ec-be16-46cb-a4bc-3ecbae6563ef",
+        "ee0346dc-37e3-48d2-9e7f-0f6055d18dfd",
+        "63d0dd0a-2f0f-4268-8e04-c7ee61eb40fd",
+        "2f4c5ec9-46ad-4915-8919-85652e7366ea"
+      ]
     },
-    "official_replies": "No new provider replies in this research run. Affiliate inbox operator separately confirmed CMC Funded one-time follow-up sent 12 Dec; awaiting response. Lumen, AIFO, FundedSquad statuses unchanged.",
-    "deduplication": "BrightFunded retained as existing record; FundedNext, E8, Audacity, Alpha and The5ers checked as distinct providers/opportunities; Match-Trader deduplicated against existing B2B record.",
-    "blockers": [
-      "BrightFunded user has an existing profile; active-account status cannot be inferred. Must not create duplicate account.",
-      "BrightFunded Free $1K XAUUSD-specific contract/leverage/spread/lot specification not independently exposed by public pages; generic gold leverage is 1:40.",
-      "No new individual no-fee payout-bearing MT5 offer discovered."
-    ],
-    "next_retry": "2026-12-13: check BrightFunded existing account active status via user-authorised dashboard evidence if available; recheck XAUUSD MT5 specification. Do not send another CMC message before reply/new cause. Continue new firms.",
-    "paid_enrichment_used": false,
-    "website_changes": "None; no newly verified funding offer met publication threshold. Public ops report on 12 Dec shows primary routes HTTP 200, no structural issues; apex/www different content warning remains.",
+    "provider_replies": "No new substantive provider replies; CMC follow-up 12 Dec awaiting; AIFO review pending since 10 Dec; next check 16 Dec.",
+    "wallet": "Approximately USD 1.65; auto-reload off; four monitor runs cost USD 0.020; no paid research/top-up.",
     "revenue": {
       "new_verified_customers": 0,
-      "new_verified_revenue": 0,
+      "new_verified_revenue_usd": 0,
       "affiliate_commissions_usd": 0,
       "vault_orders": 0
-    }
+    },
+    "website": "No changes; no newly qualified offer. Apex/www mismatch remains owner approval only.",
+    "next_retry": "2026-12-16"
   },
   "deployment_blocker": {
     "status": "resolved_for_current_production_commit",
