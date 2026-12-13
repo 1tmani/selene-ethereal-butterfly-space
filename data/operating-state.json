@@ -518,13 +518,17 @@
     },
     "commissions_usd": 0,
     "customer_revenue_usd": 0,
-    "website": "No source changes. Latest production deployment READY on commit 39c2d8cfc199cafbe2e75ee280a3a8f98aa40638.",
+    "website": "Added AquaFunded approved affiliate card with verified personal link and disclosed commission/payout terms; source commit 585ac570a1a081838398f328182b0e0512acc657. Vercel deployment dpl_6cU6gu4wdtnyuJQZSfE7T7qt67G4 QUEUED. Fresh public www fetch still showed prior page; deployment not live/verified yet.",
     "blockers": [
       "AquaFunded affiliate attribution window not stated in public terms; India-specific affiliate payout eligibility not explicitly confirmed.",
       "No new customer consented enquiry requiring reply.",
       "Nasher Miles public contact is general contact only; no marketing consent.",
       "CMC, AIFO and FundingTraders awaiting existing-thread responses."
-    ]
+    ],
+    "website_source_commit": "585ac570a1a081838398f328182b0e0512acc657",
+    "website_deployment": "dpl_6cU6gu4wdtnyuJQZSfE7T7qt67G4",
+    "website_deployment_status": "QUEUED",
+    "website_public_verification": "Not yet live; public fetch returned old page"
   },
   "last_autonomous_run": {
     "checked_at": "2026-12-12T09:06:24+05:30",
