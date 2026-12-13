@@ -39,6 +39,12 @@
 - Deduplication checked: no existing Nasher Miles record. Added to Supabase as researched only; no outreach.
 - Source: https://indianretailer.com/interview/retail-people/new-commerce/nasher-miles-target-rs-180-cr-revenue-year-aggressive-retail
 
+## Website source update
+- Added a new AquaFunded card to `vault.html` using the personal registration link issued in the 11 Dec affiliate welcome email.
+- Card states 15%/20% first-purchase commission tiers, no repeat-purchase commission, USD 100 minimum, payout cadence/method, KYC and the explicit gaps: attribution window and India-specific affiliate payout eligibility are not publicly confirmed.
+- Website source commit: `585ac570a1a081838398f328182b0e0512acc657`.
+- Vercel deployment `dpl_6cU6gu4wdtnyuJQZSfE7T7qt67G4` is QUEUED. The live www Vault fetch still shows the prior page without AquaFunded. Do not call this change live until the deployment is READY and a fresh public fetch confirms the card.
+
 ## Monitoring and systems
 - All four existing TinyFish monitors completed successfully, HTTP 200, 10 results each. No duplicate monitors created.
 - New useful signals from D2C monitor: Nasher Miles growth/omnichannel interview. Other D2C hits were mixed/noise or not a better qualified route.
