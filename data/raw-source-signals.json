@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T17:15:32.176Z",
+  "updated_at": "2026-12-13T16:34:21.263Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -1245,6 +1245,42 @@
       "direct_source": false,
       "source_published_at": "2026-11-30T08:00:00.000Z",
       "description": "Business Expansion: Planning and Implementation Steps (2026) &nbsp;&nbsp; Shopify",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "broker",
+      "company_candidate": null,
+      "title": "Top forex trading software options for financial advisors and RIAs",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.investmentnews.com/goria/technology/top-forex-trading-software/263182",
+      "direct_source": true,
+      "source_published_at": "2025-11-20T06:06:00.000Z",
+      "description": "Forex refers to the global marketplace where currencies are traded. Every day, trillions of dollars move through this market as traders buy and sell foreign currencies. The goal is to profit from ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "broker",
+      "company_candidate": null,
+      "title": "The 8 best forex brokers in the USA",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.cbsnews.com/news/the-8-best-forex-brokers-in-the-usa/",
+      "direct_source": true,
+      "source_published_at": "2026-02-20T10:57:00.000Z",
+      "description": "To be recognized as one of the best forex brokers in the USA, a brokerage needs to give you a large number of currency pairs, low spreads, minimal costs, and the best trading platforms with analysis ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Ezeefit Office Systems",
+      "title": "Ezeefit Office Systems Expands Pan-India from Mumbai, Launches E-commerce Modular Furniture Store with AI-Driven Workspace Customization - ANI News",
+      "publisher": "ANI News",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQNjhVWl9rZlI2SDhIa2hjdHEzM1RyZzl4N3pGQXNFMnU4TFBOZDNfYzVTNWYwWTN1Y1J1SDhfQ3MxNWYtUVdtczZMUGVkeXVod1h5ekxmMzF5Vkh3QXVabWV6YmNMTTZFOURXUnJkMTIwUlFaN3JVUHMxMG9hZlNKR09iOXkxeVJVQ1FvR0tnWjNQWkpwZG96SzVHQ3FfeEhSU21xZkVjd201MXN0eVl6d2pUemVZd3NLQng0MjZiVTNBWnNLWGdodDlSNVNPQlhUQTlYZEFNUUZWMmNqM2NwOWNtY3BZNGRobTA3eGJFZHZDaEt4bUcxMEVTcjZ5VWpoMnF4SEV0QXBGb29oTUtNM2xmTnI3dw?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-03-16T07:00:00.000Z",
+      "description": "Ezeefit Office Systems Expands Pan-India from Mumbai, Launches E-commerce Modular Furniture Store with AI-Driven Workspace Customization &nbsp;&nbsp; ANI News",
       "signal_quality": "raw_unverified"
     }
   ],
