@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -478,44 +478,36 @@
     }
   ],
   "latest_affiliate_inbox_run": {
-    "date": "2026-12-12",
-    "report": "data/affiliate-inbox-run-2026-12-12.md",
-    "confirmed_sent": [
-      {
-        "partner": "CMC Funded",
-        "recipient": "S.Anjum@cmcmarkets.com",
-        "message_id": "1a26853979c498f4",
-        "thread_id": "1a23b41e969be6c2",
-        "purpose": "One-time follow-up to 8 Dec discovery brief; asks whether received and offers short call to identify one read-only feasibility workflow."
-      }
-    ],
+    "date": "2026-12-13",
+    "report": "data/affiliate-inbox-run-2026-12-13.md",
+    "confirmed_sent": [],
     "incoming": {
-      "LumenFutures": "10 Dec affiliate team reply verified: India publishers accepted; 30-day cookie; USD 200 monthly payout threshold; Rise supports India; 10% for referrals 1-50, 12% 51-150, 15% 151+; repeat purchases, resets and additional accounts included; promotional restrictions detailed. Rithmic futures, not MT5/XAUUSD. Application/account creation not done; no personal URL.",
-      "AIFO": "10 Dec support says under review; 11 Dec strategic email answered; no approval or link.",
-      "CMCFunded": "8 Dec requested one-page outline; outline sent same day; follow-up sent 12 Dec; awaiting response.",
-      "GoGreenCharging": "6 Dec asked for phone number; 9 Dec replied by email with request for scope clarification; no new response.",
-      "FundedSquad": "Application accepted; 5 Dec support redirected partnership questions to partnerships@; task revisions still pending; personal URL unverified."
+      "AquaFunded": "11 Dec explicit Welcome to Our Affiliate Program email issued personal registration and checkout referral URLs. Existing approved affiliate record rechecked. Official terms verified: 15% first USD 50k, 20% thereafter, 5% sub-affiliate; first purchase only; USD 100 payout minimum; first on demand then every 14 days; crypto below USD 1k, Rise from USD 1k; KYC. Attribution window and India publisher payout eligibility not publicly specified.",
+      "LumenFutures": "10 Dec full terms reply remains latest; no new response.",
+      "AIFO": "10 Dec support says application under review; 11 Dec strategic contact reply remains latest.",
+      "CMCFunded": "8 Dec requested one-page brief; sent 8 Dec; one follow-up sent 12 Dec; no response since.",
+      "GoGreenCharging": "6 Dec inbound asked for phone number; replied 6 and 9 Dec with email-first scope clarification; no response since."
     },
-    "bounces_2d": 0,
+    "bounces_10d": 0,
     "waitlist_marketing_sent": false,
-    "drafts_reviewed": "50 returned; several generic recipient@example.com drafts and older partner drafts remain; none sent or deleted in this run.",
     "new_prospects": [
       {
-        "name": "Frido",
-        "id": "602e9841-4be5-4c47-bda8-8b92d3ef3e3c",
+        "name": "Nasher Miles",
         "status": "researched",
-        "source": "https://indianstartupnews.com/funding/consumer-health-brand-frido-raises-rs-250-crore-to-expand-manufacturing-rd-and-brand-stores-12898614",
-        "source_date": "2026-12-11",
-        "contact_gap": "Official contact page only exposes customer support; no commercial contact verified; no outreach."
+        "source": "https://indianretailer.com/interview/retail-people/new-commerce/nasher-miles-target-rs-180-cr-revenue-year-aggressive-retail",
+        "source_date": "2026-12-12",
+        "contact_route": "https://nashermiles.com/pages/contact-us",
+        "contact_consent": false,
+        "deduplicated": true
       }
     ],
     "supabase_snapshot": {
-      "prospects": 68,
+      "prospects": 69,
       "partner_leads": 0,
       "outreach_activity": 18,
-      "affiliate_link_records": 11,
+      "affiliate_link_records": 12,
       "vault_orders": 0,
-      "site_events": 33,
+      "site_events": 34,
       "site_events_are_not_unique_visitors": true
     },
     "monitors": {
@@ -525,7 +517,14 @@
       "free_resources": "HTTP 200, 10 results"
     },
     "commissions_usd": 0,
-    "customer_revenue_usd": 0
+    "customer_revenue_usd": 0,
+    "website": "No source changes. Latest production deployment READY on commit 39c2d8cfc199cafbe2e75ee280a3a8f98aa40638.",
+    "blockers": [
+      "AquaFunded affiliate attribution window not stated in public terms; India-specific affiliate payout eligibility not explicitly confirmed.",
+      "No new customer consented enquiry requiring reply.",
+      "Nasher Miles public contact is general contact only; no marketing consent.",
+      "CMC, AIFO and FundingTraders awaiting existing-thread responses."
+    ]
   },
   "last_autonomous_run": {
     "checked_at": "2026-12-12T09:06:24+05:30",
