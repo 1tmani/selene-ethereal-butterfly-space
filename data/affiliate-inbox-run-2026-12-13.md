@@ -14,7 +14,7 @@
 - Authenticated Gmail message from support@aquafunded.com, dated 11 Dec 2026, subject "Welcome to Our Affiliate Program", explicitly says "Your Affiliate Link" and provides both personal registration and checkout tracking URLs.
 - Personal registration: https://trading.aquafunded.com/register?referral_id=fe60f3b7c43614058055
 - Personal checkout: https://trading.aquafunded.com/checkout?referral_id=fe60f3b7c43614058055
-- Existing Supabase affiliate record found (id 6522de51-20bb-46b4-a6f5-c-c467930c3553 in prior read; row already status approved). No duplicate record created.
+- Existing Supabase affiliate record found (id 6522de51-20bb-46b4-a6f5-c467930c3553 in prior read; row already status approved). No duplicate record created.
 - Official AquaFunded Help Center checked 13 Dec 2026:
   - 15% on each referred customer's first purchase for first USD 50,000 referred revenue; 20% thereafter; 5% on sub-affiliate referred revenue.
   - No repeat-purchase commission.
