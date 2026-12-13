@@ -18,7 +18,7 @@ Checked: 2026-12-13 15:18 IST
 - The guide includes seven due-diligence checks, truthful non-guarantee language and links to the free Vault risk snapshot, XAUUSD/MT5 checklist and drawdown guide.
 - Added the page to `sitemap.xml`.
 - Commits: page `f49057589a498414b01ec34ab7b04de4ab762ba9`; sitemap `26c23da5eada394a7c4fed0e533f9c4a129ff6bb`.
-- Source audit: viewport meta present, responsive single-column breakpoint, semantic headings/lists, canonical URL and internal links. Production verification of the new route is pending the Vercel build.
+- Source audit: viewport meta present, responsive single-column breakpoint, semantic headings/lists, canonical URL and internal links. Production deployment `dpl_4pgUnijQxjk8psEtk2TttEfEwYKz` reached READY on commit `26c23da5eada394a7c4fed0e533f9c4a129ff6bb`; the new route and updated sitemap both returned HTTP 200 on the www domain.
 - Preserved payment, provisioning, legal terms, customer records and DNS/domain assignments.
 - Existing apex/www content mismatch remains unresolved and requires owner approval before any domain changes.
 
