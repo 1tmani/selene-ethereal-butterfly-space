@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T16:34:21.263Z",
+  "updated_at": "2026-12-14T17:55:20.152Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -1281,6 +1281,66 @@
       "direct_source": false,
       "source_published_at": "2026-03-16T07:00:00.000Z",
       "description": "Ezeefit Office Systems Expands Pan-India from Mumbai, Launches E-commerce Modular Furniture Store with AI-Driven Workspace Customization &nbsp;&nbsp; ANI News",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": null,
+      "title": "Trade Tech Solutions Supports the Launch of 15 Perpetual Prop Firms Amid Growing Market Demand",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://finance.yahoo.com/markets/options/articles/trade-tech-solutions-supports-launch-165100872.html",
+      "direct_source": true,
+      "source_published_at": "2026-12-14T08:51:00.000Z",
+      "description": "The Prop Trading Technology Provider Is Supporting a Growing Number of Established and Emerging Firms Entering the Perpetuals Market Ahead of 2027. Trade Tech Solutions, a leading technology provider ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "broker",
+      "company_candidate": "Digital Corex",
+      "title": "Digital Corex Launches Advanced White-Label Trading Technology Solutions for Forex Brokers and Prop Trading Firms",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://finance.yahoo.com/markets/currencies/articles/digital-corex-launches-advanced-white-143500355.html",
+      "direct_source": true,
+      "source_published_at": "2026-06-11T07:35:00.000Z",
+      "description": "DUBAI, United Arab Emirates, June 11, 2026 (GLOBE NEWSWIRE) -- Digital Corex, a technology infrastructure provider for forex brokerages and prop trading firms, today announced the expansion of its ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Bombay Shaving Company",
+      "title": "Bombay Shaving Company Reports ₹271 Cr Revenue, Strengthens Position in India’s D2C Personal Care Ecosystem - D2c Insider Pulse",
+      "publisher": "D2c Insider Pulse",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNGVwc241MlFZYzQ3R2R4YXpXMk5DTFV3Zmp3NHlrNVRSTWhESXJOYzJTenJUYUI4cWdRWFJWeFBMYnpOVkhPVDJBYW1zRUdSQkpXZTZJWkFBRmZhT3JkcC1XV2lORHg0Yjg1dVlQNGRXVTVmb2lLbTBNNFVnd3NmTGdDU284YjFqdTd3S2hINmNmTDEyWEVVUDk3WU9ISUNWZ0hEekhYQ2xNSkl0azdRd2lkS29HSDV5VUxoODd3OGduTlZIYzkxWlg5ZHlyTy1faGpUMkRPdE8zajQ?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-04-21T07:00:00.000Z",
+      "description": "Bombay Shaving Company Reports ₹271 Cr Revenue, Strengthens Position in India’s D2C Personal Care Ecosystem &nbsp;&nbsp; D2c Insider Pulse",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Bruno Milano",
+      "title": "Bruno Milano Raises Rs 7.5 Cr From Sauce VC To Scale D2C Watch Brand - BWDisrupt",
+      "publisher": "BWDisrupt",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOFJRWERXdmkwUTZTcmwtcUhkeGQtdEM2a180UHR1UTdscGk0Sm4tdV9OU2xacUdoVndxQjc1T29neDZDMU9rY1BHRkt5LUwyR3VtV3R1OWI5Wk5FSUZkaGhVeDJ3NDVRdGdCTC1pdnJRcHR1S1cwbjBhMkpiWTJhR21uWGRhNnp2UTdFNUdvWkJKY2ZPUG1WM2VDZjlHQTBLNnVhcmM4cTdkbUtJSnc?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-08-21T07:00:00.000Z",
+      "description": "Bruno Milano Raises Rs 7.5 Cr From Sauce VC To Scale D2C Watch Brand &nbsp;&nbsp; BWDisrupt",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Shopify Credits AI for 34% Revenue Growth in Q2 2026",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.retailtouchpoints.com/news/shopify-credits-ai-for-34-revenue-growth-in-q2-2026/620805/",
+      "direct_source": true,
+      "source_published_at": "2026-08-05T11:29:00.000Z",
+      "description": "Shopify reported Q2 2026 revenue of $3.6 billion, up 34% year-over-year, with gross merchandise volume rising 32% to $116 billion. AI-driven traffic and orders to Shopify stores each tripled year-over ...",
       "signal_quality": "raw_unverified"
     }
   ],
