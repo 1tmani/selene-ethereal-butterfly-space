@@ -1,6 +1,6 @@
 # Selene Ops Sentinel
 
-Checked: 2026-12-14T09:40+00:00 UTC
+Checked: 2026-12-14T09:41+00:00 UTC
 
 **Health:** needs_attention
 
@@ -16,7 +16,7 @@ Checked: 2026-12-14T09:40+00:00 UTC
 
 ## Navigation audit
 - Repository source links: 14
-- Live production links: 13
+- Live production links: 14
 - Source target: present — /business.html
 - Source target: present — /ecommerce-storefront-audit-checklist.html
 - Source target: present — /free-prop-firm-trial-vs-funded-account.html
@@ -31,6 +31,7 @@ Checked: 2026-12-14T09:40+00:00 UTC
 - Source target: present — /vault.html
 - Source target: present — /xauusd-mt5-prop-firm-checklist.html
 - Live route: [200] /ecommerce-storefront-audit-checklist.html
+- Live route: [200] /free-prop-firm-trial-vs-funded-account.html
 - Live route: [200] /guide.html
 - Live route: [200] /network-dashboard.html
 - Live route: [200] /space-guide.html
@@ -53,7 +54,6 @@ Checked: 2026-12-14T09:40+00:00 UTC
 - Valid
 
 ## Warnings
-- Production has fewer internal links than the current repository source; deployment may be behind.
 - Apex domain serves different page content from www. Domain assignment needs owner review; no DNS change was made.
 
 ## Issues

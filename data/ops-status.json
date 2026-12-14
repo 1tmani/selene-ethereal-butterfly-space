@@ -1,7 +1,7 @@
 {
   "product": "Selene Ops Sentinel",
-  "checked_at": "2026-12-14T09:40:16+00:00",
-  "source_commit": "5119b243a6b5d2852b581a88741e65666c404f6d",
+  "checked_at": "2026-12-14T09:41:24+00:00",
+  "source_commit": "42df174117733c8972a295bf504216489719e41e",
   "base_url": "https://www.seleneetherealbutterfly.space",
   "apex_domain": {
     "url": "https://seleneetherealbutterfly.space/",
@@ -21,7 +21,7 @@
       "canonical": "https://www.seleneetherealbutterfly.space/",
       "mobile_viewport": true,
       "h1_count": 2,
-      "internal_links": 18,
+      "internal_links": 19,
       "duplicate_ids": []
     },
     {
@@ -177,6 +177,11 @@
       "error": null
     },
     {
+      "path": "/free-prop-firm-trial-vs-funded-account.html",
+      "http_status": 200,
+      "error": null
+    },
+    {
       "path": "/guide.html",
       "http_status": 200,
       "error": null
@@ -198,7 +203,7 @@
     }
   ],
   "source_internal_link_count": 14,
-  "live_internal_link_count": 13,
+  "live_internal_link_count": 14,
   "assets": [
     {
       "asset": "/selene-experience.css",
@@ -231,7 +236,6 @@
   "sitemap_ok": true,
   "issues": [],
   "warnings": [
-    "Production has fewer internal links than the current repository source; deployment may be behind.",
     "Apex domain serves different page content from www. Domain assignment needs owner review; no DNS change was made."
   ],
   "health": "needs_attention",
