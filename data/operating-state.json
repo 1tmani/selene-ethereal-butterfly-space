@@ -428,38 +428,53 @@
     "note": "Existing automations operate through ChatGPT task schedules and GitHub Actions; they are not yet represented as a user-facing dashboard on the website."
   },
   "last_research_run": {
-    "date": "2026-12-13",
-    "run": "12",
-    "report": "data/daily-run-2026-12-13-prop.md",
+    "date": "2026-12-14",
+    "run": "11",
+    "report": "data/daily-run-2026-12-14-prop.md",
     "status": "completed_with_gaps",
-    "checked_at": "2026-12-13T09:44:11+05:30",
-    "latest_prior_state_blob": "0475cba6a141562b83d11916ac51fa40e5437392",
+    "checked_at": "2026-12-14T09:42:11+05:30",
+    "latest_commit_before_run": "f89e95d51975de678badecd4585f0a5f1f6a6615",
     "qualifying_free_offers": 1,
-    "offer": "BrightFunded Free $1K CFD remains conditional; India not on official CFD restricted list; no active accounts required; account-level status and XAUUSD exact symbol spec unresolved.",
-    "newly_rejected": [
-      "PropFunding: $20/$400 mandatory post-pass activation, gold leverage 1:2, 50% consistency on 4K.",
-      "Uni Virtual Funding: post-pass security fee ($95 page price / $47.50 promo), evaluation on UV Trader not MT5, 2% withdrawal fee."
-    ],
+    "offer": "BrightFunded Free $1K revalidated on official site; no fee/card/deposit, MT5-only, 10% target, 5 days, 3% daily/6% trailing, 80% split, first payout 30 days then 14-day cadence, no minimum. India not listed among restricted CFD jurisdictions in prior verified rulebook; exact account claim availability and XAUUSD symbol contract specification remain unverified.",
+    "new_candidate": "Axi Select is not a qualifying zero-capital challenge: official page requires opening/funding a live Axi account with minimum $500 equity, 20 closed trades and Edge Score 50. No signup fee, but own capital is at risk.",
+    "rejected": "PropFunding mandatory $20/$400 post-pass activation and 1:2 gold; Uni Virtual Funding mandatory post-pass security fee and non-MT5 evaluation. Retained from 13 Dec verified report.",
+    "provider_replies": "No new prop-firm replies. CMC Funded and AIFO due for one-time check on 16 Dec; no resend today. SEQUIANT, AquaFunded clarification remain pending from affiliate operator; no new reply in this prop run.",
     "monitors": {
-      "runs": 4,
-      "status": "HTTP 200, 10 results each",
-      "ids": [
-        "31bb39ec-be16-46cb-a4bc-3ecbae6563ef",
-        "ee0346dc-37e3-48d2-9e7f-0f6055d18dfd",
-        "63d0dd0a-2f0f-4268-8e04-c7ee61eb40fd",
-        "2f4c5ec9-46ad-4915-8919-85652e7366ea"
-      ]
+      "d2c": {
+        "id": "84ce7767-aca4-4bd7-a78f-349ba06e71aa",
+        "run": "ea5be166-beca-49ff-bac7-bfbb273e7d87",
+        "status": 200,
+        "results": 10
+      },
+      "mt5": {
+        "id": "fe0a2ce8-d5b2-4f7c-b1f6-390ac48bc9d4",
+        "run": "f3d5b22c-ebb7-4c0b-b902-d77a65ed1c61",
+        "status": 200,
+        "results": 10
+      },
+      "affiliate": {
+        "id": "6fd2203f-14a9-4da3-9bf2-faa700c74802",
+        "run": "2cc652fe-ce4b-4457-b993-8cdb25db0395",
+        "status": 200,
+        "results": 10
+      },
+      "free_resources": {
+        "id": "6208abb7-3566-4443-ae5d-d9984430965b",
+        "run": "fb4760c0-6fb0-443b-9c59-8b743f49e202",
+        "status": 200,
+        "results": 10
+      }
     },
-    "provider_replies": "No new substantive provider replies; CMC follow-up 12 Dec awaiting; AIFO review pending since 10 Dec; next check 16 Dec.",
-    "wallet": "Approximately USD 1.65; auto-reload off; four monitor runs cost USD 0.020; no paid research/top-up.",
+    "deduplication": "Existing Match-Trader, BrightFunded, PropFunding, Uni Virtual Funding and previously known leads retained without duplicate entries. Freshleaf Tea signal is third-party only and not qualified. MT5 monitor surfaced FXOps Pro but no verified partner commission/terms.",
+    "wallet": "No paid research routes or top-up used. Monitor usage 4 x $0.005 = $0.020. Latest returned wallet balance not exposed in monitor result; prior ledger balance approximately $1.65, do not treat as freshly verified.",
+    "website": "No source changes. No new qualifying firm facts for public listing. Public www status not rechecked in this prop run; apex/www routing remains owner-approval-only.",
     "revenue": {
       "new_verified_customers": 0,
       "new_verified_revenue_usd": 0,
       "affiliate_commissions_usd": 0,
       "vault_orders": 0
     },
-    "website": "No changes; no newly qualified offer. Apex/www mismatch remains owner approval only.",
-    "next_retry": "2026-12-16"
+    "next_retry": "2026-12-16: check existing CMC Funded/AIFO threads once; also review BrightFunded account claim availability only with authorised dashboard evidence. Continue official-source search for individual free MT5 XAUUSD opportunities."
   },
   "deployment_blocker": {
     "status": "resolved_for_current_production_commit",
