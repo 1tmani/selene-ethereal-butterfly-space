@@ -51,13 +51,13 @@
     },
     {
       "brand": "AquaFunded",
-      "status": "approved; registration link verified; India payout eligibility and attribution window awaiting provider confirmation",
+      "status": "Approved; India publisher eligibility confirmed by provider on 2026-12-14; personal registration link verified; attribution window pending; checkout route unavailable, do not promote yet.",
       "routes": [
         "Personal registration URL only"
       ],
       "verified_link": true,
       "personal_link": "https://trading.aquafunded.com/register?referral_id=fe60f3b7c43614058055",
-      "limits": "Checkout URL currently unavailable; do not promote. 15% first purchase up to USD 50k referred revenue, 20% thereafter; 5% sub-affiliate; first purchase only; USD 100 payout minimum; crypto below USD 1k, Rise from USD 1k; KYC."
+      "limits": "15% first purchase up to USD 50k referred revenue, 20% thereafter; 5% sub-affiliate; first purchase only; USD 100 payout minimum; crypto below USD 1k, Rise from USD 1k; KYC. Provider confirmed India affiliate participation eligibility on 14 Dec; attribution window pending; checkout destination currently unavailable."
     }
   ],
   "pending_affiliate_opportunities": [
@@ -117,7 +117,7 @@
       "gaps": "Official Refer & Earn Terms VMP-RE v1.4: 90-day cookie; 10–15% first challenge purchase by tier, 10% repeat; Instant Accounts 10%; USD 100 minimum; KYC; crypto-only payout to own-name wallet. India not named in restricted-country list but publisher eligibility unconfirmed. Provider FAQ states it is not licensed by a financial regulator; do not promote."
     }
   ],
-  "last_website_refinement": "2026-12-06 design source updates; production deployment blocked by Vercel daily API deployment cap; latest live deployment must be independently rechecked",
+  "last_website_refinement": "2026-12-14: Added homepage CTA to the existing free-trial vs funded-account due-diligence guide. Commit 5119b243a6b5d2852b581a88741e65666c404f6d; Vercel deployment dpl_78LWPkqXuBtWqCa95sCfFmZJDmq9 READY; www homepage, guide and Vault fetched after deployment. Existing features preserved.",
   "raw_research_archive": "data/raw-source-signals.json",
   "prospect_inbox": "data/prospect-inbox.json",
   "worker_policy": "Only recent named-company signals with direct publisher URLs enter the prospect inbox; generic lists/reviews stay in raw archive.",
@@ -192,7 +192,7 @@
     }
   ],
   "resource_budget": {
-    "tinyfish_wallet_usd": "last reported 1.996 before today's four monitor runs; current balance not independently rechecked",
+    "tinyfish_wallet_usd": "USD 1.556 observed 2026-12-14T09:38:10Z; auto-reload unconfigured.",
     "tinyfish_auto_reload": "off/unconfigured",
     "tinyfish_free_routes": [
       "Hobby Search $0/query",
@@ -206,7 +206,7 @@
     "tinyfish_monitor_count": 4
   },
   "pipeline_snapshot": {
-    "prospects": 69,
+    "prospects": 70,
     "partner_applications": 0,
     "affiliate_links": 14,
     "vault_orders": 0,
@@ -595,20 +595,81 @@
     "next_retry": "Wait for AquaFunded and SEQUIANT replies; no duplicate follow-up until reasonable wait or a new response."
   },
   "last_autonomous_run": {
-    "checked_at": "2026-12-14T04:10:00Z",
-    "inbox": "Searched Inbox (45d, latest 50), broad all-mail partner/application terms (90d), provider-specific terms, Sent, 50 drafts and partner replies after 12 Dec.",
-    "confirmed_email_sent": "AquaFunded one-time same-thread clarification; Gmail message 1a272bcb9160ac09; thread 1a266628211c1149.",
-    "customer_replies": "No new genuine customer question requiring response; no customer email sent. SEQUIANT provider reply had already been answered by the account holder on 13 Dec.",
-    "affiliate_updates": "AquaFunded registration link verified; checkout unavailable; clarification sent. FTMO link retains affiliate ID after redirect. AWeber link loses ID after redirect; unverified/not promoted. FundedSquad personal link remains null. Added pending SEQUIANT and Velaris research records.",
-    "website": "Public www Vault route verified live with AquaFunded approved card and disclosure; paid report remains paused. No website source change.",
-    "lead_discovery": "Freshleaf Tea signal not verified from official source; TenaxCode and TeamForce official vendor routes researched; Match-Trader deduplicated. No new customer outreach.",
-    "tinyfish_monitors": "All four existing monitors ran successfully, HTTP 200 and 10 results each. No paid agent, Deep Research, FastPass or browser actions.",
+    "checked_at": "2026-12-14T15:07:55+05:30",
+    "engines": {
+      "website_conversion": {
+        "status": "deployed_verified",
+        "change": "Added a homepage secondary CTA to /free-prop-firm-trial-vs-funded-account.html, preserving existing CTAs and styling.",
+        "commit": "5119b243a6b5d2852b581a88741e65666c404f6d",
+        "deployment_id": "dpl_78LWPkqXuBtWqCa95sCfFmZJDmq9",
+        "deployment_state": "READY",
+        "verified_routes": [
+          "https://www.seleneetherealbutterfly.space/",
+          "https://www.seleneetherealbutterfly.space/free-prop-firm-trial-vs-funded-account.html",
+          "https://www.seleneetherealbutterfly.space/vault.html"
+        ],
+        "checks": "Homepage guide link and Vault link present; canonical, viewport and robots metadata verified on all three pages."
+      },
+      "organic_acquisition": {
+        "status": "audited",
+        "findings": "Sitemap contains the free-trial guide; robots and sitemap previously returned HTTP 200 in 13 Dec Ops Sentinel. New guide remains index,follow with canonical www URL. No ranking or visitor claims.",
+        "analytics": "34 site events only; no unique visitor or conversion attribution."
+      },
+      "customer_acquisition": {
+        "status": "one_new_researched_prospect",
+        "new_record": {
+          "company": "P-TAL",
+          "id": "2a72410d-5da6-4432-9b11-5e6f6a825ff3",
+          "category": "ecommerce_brand",
+          "signal": "₹15.78 crore extended pre-Series A reported 11 Dec 2026; official D2C storefront and public business contact route verified.",
+          "source": "https://thedtcnews.com/news/p-tal-raises-15-78-crore-led-by-rainmatter",
+          "official_site": "https://ptal.in/",
+          "public_contact": "https://ptal.in/pages/contact",
+          "dedupe": "No existing P-TAL/PTAL record; inserted as researched.",
+          "outreach": "None sent; public contact is not marketing consent."
+        },
+        "other_signals": "Basil and Frido were already present in the pipeline; no duplicates inserted.",
+        "pipeline_counts": {
+          "prospects": 70,
+          "outreach": 18
+        }
+      },
+      "affiliate_partners": {
+        "status": "reviewed",
+        "updates": [
+          "AquaFunded confirmed India affiliate participation eligibility on 14 Dec; attribution window remains pending. Personal registration URL works; checkout route unavailable; not promoted.",
+          "SEQUIANT agreement/NDA, minimum payout and recurring fee questions remain unanswered; no application or terms accepted.",
+          "Lumen Futures confirmed India publisher eligibility, 10/12/15% commission tiers, 30-day cookie, USD 200 payout threshold and Rise support; application and account creation not performed, so no personal link.",
+          "AIFO remains under review."
+        ],
+        "email_actions": "No outbound email sent in this run; no new consented customer enquiry identified."
+      },
+      "internal_automation": {
+        "status": "state_refreshed",
+        "monitors": "Four existing monitors confirmed active by metadata; no duplicate monitors created and no manual run costs incurred.",
+        "wallet_usd": "1.556 at 2026-12-14T09:38:10Z",
+        "auto_reload": "unconfigured",
+        "runtime_logs": "Vercel runtime-log API returned 403 Forbidden; this is an access failure, not evidence of zero errors.",
+        "latest_github_action": "pages build and deployment run 49210697901 completed successfully for pre-change commit 348a054; new CTA deployment independently verified READY."
+      }
+    },
+    "revenue": {
+      "new_verified_customers": 0,
+      "new_verified_revenue_usd": 0,
+      "affiliate_commissions_usd": 0,
+      "vault_orders": 0
+    },
     "blockers": [
-      "AquaFunded attribution window and India payout eligibility pending.",
-      "SEQUIANT Agreement/NDA, minimum payout and recurring fees pending.",
-      "AWeber referral tracking and India payout route unverified.",
-      "Velaris unregulated status and India eligibility require review."
+      "Vercel runtime-log API 403; request logs not independently audited.",
+      "AquaFunded attribution window and checkout URL remain unresolved; do not promote.",
+      "SEQUIANT draft agreement/NDA and commercial details pending.",
+      "No unique visitor/conversion analytics integration."
     ],
-    "website_deployment": "dpl_AvZhUvEfvuWhckcA5WB2rim2FiAt READY; public www Vault content independently fetched and verified."
+    "next_actions": [
+      "Verify AquaFunded attribution and working checkout destination before promotion.",
+      "Wait for SEQUIANT documents; do not accept terms or submit client data.",
+      "Continue deduplicated D2C discovery and only contact with lawful consent.",
+      "Recheck Vercel runtime-log permission and analytics integration."
+    ]
   }
 }
