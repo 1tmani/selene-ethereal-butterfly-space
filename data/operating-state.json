@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -45,8 +45,19 @@
       "routes": [
         "Advocate referral URL"
       ],
+      "verified_link": false,
+      "payout": "PayPal only; USD 50 non-US minimum; India payout eligibility unconfirmed; not promoted.",
+      "tracking": "Issued URL resolves but final redirect drops id=562146; attribution requires dashboard/provider confirmation."
+    },
+    {
+      "brand": "AquaFunded",
+      "status": "approved; registration link verified; India payout eligibility and attribution window awaiting provider confirmation",
+      "routes": [
+        "Personal registration URL only"
+      ],
       "verified_link": true,
-      "payout": "PayPal only; USD 50 non-US minimum; India payment eligibility not confirmed"
+      "personal_link": "https://trading.aquafunded.com/register?referral_id=fe60f3b7c43614058055",
+      "limits": "Checkout URL currently unavailable; do not promote. 15% first purchase up to USD 50k referred revenue, 20% thereafter; 5% sub-affiliate; first purchase only; USD 100 payout minimum; crypto below USD 1k, Rise from USD 1k; KYC."
     }
   ],
   "pending_affiliate_opportunities": [
@@ -83,9 +94,9 @@
     },
     {
       "brand": "SEQUIANT",
-      "status": "programme guide received; application not submitted",
+      "status": "pending; referral terms reviewed; no application submitted",
       "personal_link": false,
-      "gaps": "Review partner guide and exact commission/payout terms; application invitation is not approval."
+      "gaps": "Draft public Partner Terms v1.1 is under legal review; user requested signed Partner Agreement and NDA, minimum payout, and recurring platform/transaction fees on 13 Dec. Official Guide v3.2: 10% services and 20% SaaS on net collected fees for 12 months; 90-day accepted-lead protection; INR bank transfer; minimum payout set only in signed agreement. No acknowledgements ticked, account created or terms accepted."
     },
     {
       "brand": "Lumen Futures",
@@ -98,6 +109,12 @@
       "status": "support review pending; strategic partnership conversation open",
       "personal_link": false,
       "gaps": "India eligibility, exact tier thresholds, attribution, payout minimum/method/schedule, promotion restrictions and official approval process requested in email 11 Dec 2026."
+    },
+    {
+      "brand": "Velaris Markets",
+      "status": "researched; pending risk and India eligibility review",
+      "personal_link": false,
+      "gaps": "Official Refer & Earn Terms VMP-RE v1.4: 90-day cookie; 10–15% first challenge purchase by tier, 10% repeat; Instant Accounts 10%; USD 100 minimum; KYC; crypto-only payout to own-name wallet. India not named in restricted-country list but publisher eligibility unconfirmed. Provider FAQ states it is not licensed by a financial regulator; do not promote."
     }
   ],
   "last_website_refinement": "2026-12-06 design source updates; production deployment blocked by Vercel daily API deployment cap; latest live deployment must be independently rechecked",
@@ -189,13 +206,13 @@
     "tinyfish_monitor_count": 4
   },
   "pipeline_snapshot": {
-    "prospects": 67,
+    "prospects": 69,
     "partner_applications": 0,
-    "affiliate_links": 11,
+    "affiliate_links": 14,
     "vault_orders": 0,
-    "site_events": 30,
+    "site_events": 34,
     "site_events_are_not_unique_visitors": true,
-    "outreach": 17
+    "outreach": 18
   },
   "next_product_experiment": {
     "name": "Pocket Page + QR Kit",
@@ -469,34 +486,72 @@
     }
   ],
   "latest_affiliate_inbox_run": {
-    "date": "2026-12-13",
-    "report": "data/affiliate-inbox-run-2026-12-13.md",
-    "confirmed_sent": [],
-    "incoming": {
-      "AquaFunded": "11 Dec explicit Welcome to Our Affiliate Program email issued personal registration and checkout referral URLs. Existing approved affiliate record rechecked. Official terms verified: 15% first USD 50k, 20% thereafter, 5% sub-affiliate; first purchase only; USD 100 payout minimum; first on demand then every 14 days; crypto below USD 1k, Rise from USD 1k; KYC. Attribution window and India publisher payout eligibility not publicly specified.",
-      "LumenFutures": "10 Dec full terms reply remains latest; no new response.",
-      "AIFO": "10 Dec support says application under review; 11 Dec strategic contact reply remains latest.",
-      "CMCFunded": "8 Dec requested one-page brief; sent 8 Dec; one follow-up sent 12 Dec; no response since.",
-      "GoGreenCharging": "6 Dec inbound asked for phone number; replied 6 and 9 Dec with email-first scope clarification; no response since."
-    },
-    "bounces_10d": 0,
-    "waitlist_marketing_sent": false,
-    "new_prospects": [
+    "date": "2026-12-14",
+    "report": "data/affiliate-inbox-run-2026-12-14.md",
+    "confirmed_sent": [
       {
-        "name": "Nasher Miles",
-        "status": "researched",
-        "source": "https://indianretailer.com/interview/retail-people/new-commerce/nasher-miles-target-rs-180-cr-revenue-year-aggressive-retail",
-        "source_date": "2026-12-12",
-        "contact_route": "https://nashermiles.com/pages/contact-us",
-        "contact_consent": false,
-        "deduplicated": true
+        "brand": "AquaFunded",
+        "to": "support@aquafunded.com",
+        "subject": "Re: Welcome to Our Affiliate Program",
+        "message_id": "1a272bcb9160ac09",
+        "thread_id": "1a266628211c1149",
+        "purpose": "Asked for India publisher/payout eligibility and attribution window; flagged unusable checkout destination."
       }
     ],
+    "incoming": {
+      "SEQUIANT": "13 Dec partner response confirms individuals may join in own name, referral model with SEQUIANT handling sales/delivery, free joining and CRM application. User replied 13 Dec asking for draft signed Partner Agreement/NDA, minimum payout and recurring fees; no further reply as of 14 Dec.",
+      "AquaFunded": "11 Dec affiliate welcome email; personal registration URL verified by direct fetch; HTML href is malformed array string. Checkout destination is unavailable. One clarification sent 14 Dec.",
+      "AIFO": "10 Dec support says application under review; 11 Dec strategic contact reply remains latest.",
+      "LumenFutures": "10 Dec full terms reply remains latest; no new response.",
+      "CMCFunded": "8 Dec requested one-page brief; brief sent 8 Dec and one follow-up sent 12 Dec; no response.",
+      "GoGreenCharging": "6 Dec asked for phone number; email-first scope replies sent 6 and 9 Dec; no new reply."
+    },
+    "bounces_14d": [
+      "BharatFunded: final delivery failure 8 Dec 2026",
+      "FundedSmart affiliate Google Group: delivery failure 6 Dec 2026",
+      "OFP Funding: partners@ofpfunding.com address not found 3 Dec 2026",
+      "Leofins: contact address not found 1 Dec 2026",
+      "The Forex Funder: support@theforexfunder.com final delivery failure 1 Dec 2026"
+    ],
+    "waitlist_marketing_sent": false,
+    "customer_replies": "No new genuine customer/buyer question requiring a routine reply; no customer email sent.",
+    "new_partner_candidates": [
+      {
+        "name": "SEQUIANT",
+        "status": "pending; official guide and draft terms reviewed; no application or link",
+        "source_urls": [
+          "https://sequiant.com/legal/partner-program-terms",
+          "https://sequiant.com/partners/program-guide"
+        ],
+        "contact_thread": "1a19660dc109d590"
+      },
+      {
+        "name": "Velaris Markets",
+        "status": "pending research only; unregulated status disclosed by provider; no application or link",
+        "source_urls": [
+          "https://velarismarkets.com/faq.html",
+          "https://prop.velarismarkets.com/legal/09-refer-and-earn-terms.pdf"
+        ]
+      }
+    ],
+    "vendor_research": [
+      {
+        "name": "TenaxCode",
+        "status": "official technology vendor candidate; no affiliate terms/contacted",
+        "url": "https://tenaxcode.com/contact"
+      },
+      {
+        "name": "TeamForce Technologies",
+        "status": "official MT4/MT5/cTrader/Match-Trader CRM vendor candidate; no affiliate terms/contacted",
+        "url": "https://teamforcetechnologies.com/contact"
+      }
+    ],
+    "deduplication": "Match-Trader already existed; no duplicate. Freshleaf Tea headline not verified through an official company source; not inserted.",
     "supabase_snapshot": {
       "prospects": 69,
       "partner_leads": 0,
       "outreach_activity": 18,
-      "affiliate_link_records": 12,
+      "affiliate_link_records": 14,
       "vault_orders": 0,
       "site_events": 34,
       "site_events_are_not_unique_visitors": true
@@ -509,41 +564,36 @@
     },
     "commissions_usd": 0,
     "customer_revenue_usd": 0,
-    "website": "Added AquaFunded approved affiliate card with verified personal link and disclosed commission/payout terms; source commit 585ac570a1a081838398f328182b0e0512acc657. Vercel deployment dpl_6cU6gu4wdtnyuJQZSfE7T7qt67G4 QUEUED. Fresh public www fetch still showed prior page; deployment not live/verified yet.",
+    "website": "Public www Vault fetched 14 Dec and contains AquaFunded card with verified personal registration link and explicit attribution/India eligibility gaps. Paid report saving remains paused. No website source change in this run.",
+    "deployment": {
+      "id": "dpl_AvZhUvEfvuWhckcA5WB2rim2FiAt",
+      "status": "READY",
+      "commit": "70e4045b518bdeba439522703b0564d36e624325"
+    },
     "blockers": [
-      "AquaFunded affiliate attribution window not stated in public terms; India-specific affiliate payout eligibility not explicitly confirmed.",
-      "No new customer consented enquiry requiring reply.",
-      "Nasher Miles public contact is general contact only; no marketing consent.",
-      "CMC, AIFO and FundingTraders awaiting existing-thread responses."
+      "AquaFunded: attribution window and India affiliate payout eligibility awaiting provider response; checkout link unavailable.",
+      "SEQUIANT: signed Agreement/NDA, minimum payout and recurring fees needed before any application acknowledgement or account creation.",
+      "AWeber: affiliate ID drops from redirect; dashboard/provider confirmation needed; India PayPal payout unconfirmed.",
+      "Velaris: unregulated provider; India publisher eligibility and local legal review remain unresolved.",
+      "No consented customer enquiry or verified purchase."
     ],
-    "website_source_commit": "585ac570a1a081838398f328182b0e0512acc657",
-    "website_deployment": "dpl_6cU6gu4wdtnyuJQZSfE7T7qt67G4",
-    "website_deployment_status": "QUEUED",
-    "website_public_verification": "Not yet live; public fetch returned old page"
+    "next_retry": "Wait for AquaFunded and SEQUIANT replies; no duplicate follow-up until reasonable wait or a new response."
   },
   "last_autonomous_run": {
-    "checked_at": "2026-12-12T09:06:24+05:30",
-    "inbox": "Searched inbox (14d), all mail/provider-specific terms (180d), consented customer/partner terms (30d), sent, and 50 drafts. Retrieved complete threads for Lumen Futures, AIFO, CMC Funded, GoGreen, FundedSquad and FTMO.",
-    "confirmed_email_sent": "CMC Funded one-time same-thread follow-up; Gmail ID 1a26853979c498f4; thread 1a23b41e969be6c2.",
-    "customer_replies": "No new routine customer question left unanswered; GoGreen already answered 9 Dec. CMC follow-up sent after one-page brief remained unanswered.",
-    "affiliate_updates": "Lumen terms now in Supabase; FTMO Global/US approval and URLs rechecked; FundedSquad personal URL remains null/unverified; AIFO pending; no new partner approval.",
-    "website": "Corrected index.html to remove unverified FundedSquad tracking URL and state that only FTMO Global/US are Selene personal links. Official FundedSquad competition URL remains as non-tracking link.",
-    "website_commit": "08d60f5ff859290dbcec1fb56488bec349cf5fcd",
-    "public_routes_checked": [
-      "https://www.seleneetherealbutterfly.space/",
-      "https://www.seleneetherealbutterfly.space/vault.html"
-    ],
-    "public_status": "Correction is live: Vercel deployment dpl_5tVbefRsRHuiw5sNeQxqpfXVmAHw READY on commit 08d60f5ff859290dbcec1fb56488bec349cf5fcd; fresh public www fetch confirms pending FundedSquad status, official competition link, and old candidate URL absent.",
-    "lead_discovery": "Frido added as researched only from 11 Dec funding signal; official customer-support contact is not marketing consent; no outreach.",
-    "tinyfish_monitors": "All four existing monitors run successfully, HTTP 200 and 10 results each. No paid Deep Research/FastPass/agent/browser actions.",
+    "checked_at": "2026-12-14T04:10:00Z",
+    "inbox": "Searched Inbox (45d, latest 50), broad all-mail partner/application terms (90d), provider-specific terms, Sent, 50 drafts and partner replies after 12 Dec.",
+    "confirmed_email_sent": "AquaFunded one-time same-thread clarification; Gmail message 1a272bcb9160ac09; thread 1a266628211c1149.",
+    "customer_replies": "No new genuine customer question requiring response; no customer email sent. SEQUIANT provider reply had already been answered by the account holder on 13 Dec.",
+    "affiliate_updates": "AquaFunded registration link verified; checkout unavailable; clarification sent. FTMO link retains affiliate ID after redirect. AWeber link loses ID after redirect; unverified/not promoted. FundedSquad personal link remains null. Added pending SEQUIANT and Velaris research records.",
+    "website": "Public www Vault route verified live with AquaFunded approved card and disclosure; paid report remains paused. No website source change.",
+    "lead_discovery": "Freshleaf Tea signal not verified from official source; TenaxCode and TeamForce official vendor routes researched; Match-Trader deduplicated. No new customer outreach.",
+    "tinyfish_monitors": "All four existing monitors ran successfully, HTTP 200 and 10 results each. No paid agent, Deep Research, FastPass or browser actions.",
     "blockers": [
-      "No personal FundedSquad tracking URL; official dashboard confirmation needed.",
-      "Lumen Futures application requires user-approved account creation and application; no personal URL until approved.",
-      "AIFO review pending.",
-      "FundingTraders requires privacy-safe public channel evidence alternative response; no repeated follow-up.",
-      "Frido has no verified commercial contact."
+      "AquaFunded attribution window and India payout eligibility pending.",
+      "SEQUIANT Agreement/NDA, minimum payout and recurring fees pending.",
+      "AWeber referral tracking and India payout route unverified.",
+      "Velaris unregulated status and India eligibility require review."
     ],
-    "deployment_after_change": "dpl_5tVbefRsRHuiw5sNeQxqpfXVmAHw",
-    "deployment_status_at_check": "READY"
+    "website_deployment": "dpl_AvZhUvEfvuWhckcA5WB2rim2FiAt READY; public www Vault content independently fetched and verified."
   }
 }
