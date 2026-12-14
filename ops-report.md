@@ -1,6 +1,6 @@
 # Selene Ops Sentinel
 
-Checked: 2026-12-13T18:09+00:00 UTC
+Checked: 2026-12-14T09:40+00:00 UTC
 
 **Health:** needs_attention
 
@@ -15,10 +15,11 @@ Checked: 2026-12-13T18:09+00:00 UTC
 - [200] /insights/ai-agent-control-gap-2026.html — title: The AI Agent Control Gap: The 99% Warning | Selene Insights; mobile viewport: True
 
 ## Navigation audit
-- Repository source links: 13
+- Repository source links: 14
 - Live production links: 13
 - Source target: present — /business.html
 - Source target: present — /ecommerce-storefront-audit-checklist.html
+- Source target: present — /free-prop-firm-trial-vs-funded-account.html
 - Source target: present — /guide.html
 - Source target: present — /insights/ai-agent-control-gap-2026.html
 - Source target: present — /network-dashboard.html
@@ -52,6 +53,7 @@ Checked: 2026-12-13T18:09+00:00 UTC
 - Valid
 
 ## Warnings
+- Production has fewer internal links than the current repository source; deployment may be behind.
 - Apex domain serves different page content from www. Domain assignment needs owner review; no DNS change was made.
 
 ## Issues
