@@ -96,7 +96,7 @@
       "brand": "SEQUIANT",
       "status": "pending; referral terms reviewed; no application submitted",
       "personal_link": false,
-      "gaps": "Draft public Partner Terms v1.1 is under legal review; user requested signed Partner Agreement and NDA, minimum payout, and recurring platform/transaction fees on 13 Dec. Official Guide v3.2: 10% services and 20% SaaS on net collected fees for 12 months; 90-day accepted-lead protection; INR bank transfer; minimum payout set only in signed agreement. No acknowledgements ticked, account created or terms accepted."
+      "gaps": "Provider replied 14 Dec: no separate agreement/NDA; online Guide and Partner Terms are accepted by ticking three application acknowledgements. Minimum payout appears only inside CRM after account creation. No joining/platform/recurring/transaction fees, only partner bank/transfer charges. Do not tick, create account or apply without explicit owner approval because this accepts binding terms. No link or approval."
     },
     {
       "brand": "Lumen Futures",
@@ -108,7 +108,7 @@
       "brand": "AIFO",
       "status": "support review pending; strategic partnership conversation open",
       "personal_link": false,
-      "gaps": "India eligibility, exact tier thresholds, attribution, payout minimum/method/schedule, promotion restrictions and official approval process requested in email 11 Dec 2026."
+      "gaps": "Written details still missing: India eligibility, commission tiers/thresholds, attribution, payout minimum/method/schedule, promotion restrictions and approval/link issuance. One same-thread follow-up sent 15 Dec (Gmail message 1a277f4bbaea31d0); awaiting response."
     },
     {
       "brand": "Velaris Markets",
@@ -595,82 +595,97 @@
     "next_retry": "Wait for AquaFunded and SEQUIANT replies; no duplicate follow-up until reasonable wait or a new response."
   },
   "last_autonomous_run": {
-    "checked_at": "2026-12-14T15:07:55+05:30",
+    "checked_at": "2026-12-15T09:55:52+05:30",
     "engines": {
       "website_conversion": {
-        "status": "deployed_verified",
-        "change": "Added homepage secondary CTA to the free-trial due-diligence guide; refreshed monitoring desk timestamp and direct latest report link. Existing CTAs/features preserved.",
-        "commit": "42df174117733c8972a295bf504216489719e41e",
-        "deployment_id": "dpl_2RpNcbSeS8yRPFF7EuZWp8K8eyvH",
+        "status": "deployed_verified_no_source_change",
+        "deployment_id": "dpl_Fgz1RoDys5gChTr81GTfG9iZkFZT",
         "deployment_state": "READY",
-        "verified_routes": [
-          "https://www.seleneetherealbutterfly.space/",
-          "https://www.seleneetherealbutterfly.space/free-prop-firm-trial-vs-funded-account.html",
-          "https://www.seleneetherealbutterfly.space/vault.html"
-        ],
-        "checks": "Homepage guide CTA and Vault link present; monitor status reads 14 Dec 2026 09:42 IST and points to the 14 Dec prop report; canonical, viewport and robots metadata verified."
+        "commit": "2dca0ff5720085c7e51ee5e6b6562459de38fa89",
+        "note": "Latest production deployment is READY. No site source/payment/DNS change this run. www route remains primary; apex/www mismatch unchanged."
       },
       "organic_acquisition": {
-        "status": "audited",
-        "findings": "Sitemap contains the free-trial guide; robots and sitemap previously returned HTTP 200 in 13 Dec Ops Sentinel. New guide remains index,follow with canonical www URL. No ranking or visitor claims.",
-        "analytics": "34 site events only; no unique visitor or conversion attribution."
+        "status": "monitors_checked",
+        "note": "D2C monitor surfaced Solara $27m funding coverage from Economic Times; official-company corroboration/contact qualification not completed, so not inserted as a lead. No rankings/traffic claims."
       },
       "customer_acquisition": {
-        "status": "one_new_researched_prospect",
-        "new_record": {
-          "company": "P-TAL",
-          "id": "2a72410d-5da6-4432-9b11-5e6f6a825ff3",
-          "category": "ecommerce_brand",
-          "signal": "₹15.78 crore extended pre-Series A reported 11 Dec 2026; official D2C storefront and public business contact route verified.",
-          "source": "https://thedtcnews.com/news/p-tal-raises-15-78-crore-led-by-rainmatter",
-          "official_site": "https://ptal.in/",
-          "public_contact": "https://ptal.in/pages/contact",
-          "dedupe": "No existing P-TAL/PTAL record; inserted as researched.",
-          "outreach": "None sent; public contact is not marketing consent."
-        },
-        "other_signals": "Basil and Frido were already present in the pipeline; no duplicates inserted.",
+        "status": "triaged_no_new_consent_or_buyer",
         "pipeline_counts": {
           "prospects": 70,
           "outreach": 18
-        }
+        },
+        "note": "Gmail inbox and all-mail searches reviewed. No new genuine customer reply or consented partner enquiry requiring acknowledgement. No waitlist marketing sent."
       },
       "affiliate_partners": {
-        "status": "reviewed",
+        "status": "one_followup_sent_and_partner_terms_recovered",
+        "email_actions": "1 same-thread follow-up sent to AIFO; Gmail confirmed message 1a277f4bbaea31d0 in thread 1a25efc66807420b. No other outbound.",
         "updates": [
-          "AquaFunded confirmed India affiliate participation eligibility on 14 Dec; attribution window remains pending. Personal registration URL works; checkout route unavailable; not promoted.",
-          "SEQUIANT agreement/NDA, minimum payout and recurring fee questions remain unanswered; no application or terms accepted.",
-          "Lumen Futures confirmed India publisher eligibility, 10/12/15% commission tiers, 30-day cookie, USD 200 payout threshold and Rise support; application and account creation not performed, so no personal link.",
-          "AIFO remains under review.",
-          "AquaFunded affiliate ledger updated: India affiliate participation confirmed by provider on 14 Dec; attribution and payout route still pending; checkout unavailable, so no promotion."
+          "SEQUIANT replied 14 Dec: no separate agreement/NDA; clicking three application acknowledgements accepts online terms. Minimum payout is shown only after CRM account creation. No platform/recurring/transaction fees beyond bank transfer charges. Application not submitted and no terms accepted.",
+          "AquaFunded 14 Dec provider reply confirms India affiliate participation; attribution window still referred to back office. Personal registration URL verified; checkout unavailable. 15 Dec promotional email is not a partner-terms response.",
+          "FundingTraders sent two near-identical account-registration welcome messages on 14 Dec. These confirm user registration only, not affiliate application, approval or personal referral URL.",
+          "FTMO approved with personal Global link; AWeber approval remains attribution and India PayPal payout unverified; FundedSquad application accepted but personal link unavailable/unverified.",
+          "AIFO remains pending after one follow-up. No application or account creation.",
+          "Intivion/AltimaCRM official product pages confirm MT4/MT5 support and IB/affiliate portal capability; technology vendor candidate only, no partner commission or referral terms found."
         ],
-        "email_actions": "No outbound email sent in this run; no new consented customer enquiry identified."
-      },
-      "internal_automation": {
-        "status": "state_refreshed",
-        "monitors": "Four existing monitors confirmed active by metadata; no duplicate monitors created and no manual run costs incurred.",
-        "wallet_usd": "1.556 at 2026-12-14T09:38:10Z",
-        "auto_reload": "unconfigured",
-        "runtime_logs": "Vercel runtime-log API returned 403 Forbidden; this is an access failure, not evidence of zero errors.",
-        "latest_github_action": "pages build and deployment run 49210697901 completed successfully for pre-change commit 348a054; new CTA deployment independently verified READY."
+        "counts": {
+          "affiliate_link_rows": 14,
+          "partner_leads": 0
+        },
+        "revenue": {
+          "new_customers": 0,
+          "affiliate_commissions_usd": 0,
+          "vault_orders": 0
+        }
       }
     },
-    "revenue": {
-      "new_verified_customers": 0,
-      "new_verified_revenue_usd": 0,
-      "affiliate_commissions_usd": 0,
-      "vault_orders": 0
+    "inbox": {
+      "searches": [
+        "inbox last 7 days",
+        "sent last 7 days",
+        "all-mail partner/provider terms 30 days",
+        "provider-specific AquaFunded, SEQUIANT, FTMO, FundedSquad, AWeber, FundingTraders, AIFO, Lumen Futures, CMC Funded"
+      ],
+      "confirmed_sent": [
+        {
+          "provider": "AIFO",
+          "date": "2026-12-15",
+          "message_id": "1a277f4bbaea31d0",
+          "thread_id": "1a25efc66807420b",
+          "purpose": "single follow-up requesting written programme terms"
+        }
+      ],
+      "incoming_replies": [
+        {
+          "provider": "SEQUIANT",
+          "date": "2026-12-14",
+          "thread_id": "1a19660dc109d590",
+          "status": "answered; application blocked pending owner approval to accept binding online terms"
+        },
+        {
+          "provider": "AquaFunded",
+          "date": "2026-12-14",
+          "thread_id": "1a266628211c1149",
+          "status": "India participation confirmed; attribution pending"
+        }
+      ],
+      "bounces": "No new bounce confirmed this run; historical bounces retained in prior report."
+    },
+    "monitors": {
+      "status": "all_four_success",
+      "ids": [
+        "84ce7767-aca4-4bd7-a78f-349ba06e71aa",
+        "fe0a2ce8-d5b2-4f7c-b1f6-390ac48bc9d4",
+        "6fd2203f-14a9-4da3-9bf2-faa700c74802",
+        "6208abb7-3566-4443-ae5d-d9984430965b"
+      ],
+      "wallet": "No paid enrichment or top-up; four scheduled monitor checks only."
     },
     "blockers": [
-      "Vercel runtime-log API 403; request logs not independently audited.",
-      "AquaFunded attribution window, payout route and working checkout URL remain unresolved; do not promote.",
-      "SEQUIANT draft agreement/NDA, minimum payout and recurring fee details pending.",
-      "No unique visitor/conversion analytics integration."
-    ],
-    "next_actions": [
-      "Verify AquaFunded attribution and working checkout destination before promotion.",
-      "Wait for SEQUIANT documents; do not accept terms or submit client data.",
-      "Continue deduplicated D2C discovery and only contact with lawful consent.",
-      "Recheck Vercel runtime-log permission and analytics integration."
+      "AquaFunded attribution window and working checkout path unresolved.",
+      "SEQUIANT application requires ticking binding online terms; minimum payout only visible after CRM account creation; explicit owner approval required before acceptance.",
+      "AIFO written partner terms still pending after one follow-up.",
+      "AWeber tracking redirect and India payout route remain unverified.",
+      "FundedSquad personal affiliate URL and India payout terms remain unverified."
     ]
   }
 }
