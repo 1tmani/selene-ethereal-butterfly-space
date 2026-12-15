@@ -687,5 +687,27 @@
       "AWeber tracking redirect and India payout route remain unverified.",
       "FundedSquad personal affiliate URL and India payout terms remain unverified."
     ]
+  },
+  "latest_run": {
+    "date": "2026-12-15",
+    "report": "data/daily-run-2026-12-15-autonomous-revenue-builder.md",
+    "prospect_fallback_commit": "467818a24e72b79c8c321fee5884b53125ff01d1",
+    "new_candidates": [
+      "SOLARA",
+      "Creme Castle"
+    ],
+    "candidate_status": "researched_unqualified",
+    "monitor_runs": [
+      "27759d11-b2a4-4147-a851-55ff050b5b22",
+      "2d88e216-b55f-4435-aa65-0a4d27394df7",
+      "39ec8fb4-0417-4031-b2ad-2f18a08fba24",
+      "56b119e6-7d04-4656-a5a7-47fc3c52ad58"
+    ],
+    "tinyfish_wallet_usd": "1.496",
+    "verified_production_deployment": "dpl_JDhnHMQPRAm7qaTDK2WAY8iYnAbF",
+    "production_commit": "b2fb68c61f9315763450d764824910a2ac58806a",
+    "runtime_error_access": "403 permission denied",
+    "site_events": 34,
+    "vault_orders": 0
   }
 }
