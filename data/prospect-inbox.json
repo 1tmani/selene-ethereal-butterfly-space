@@ -1,6 +1,39 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T17:55:20.154Z",
-  "records": [],
+  "updated_at": "2026-12-15T15:53:06+05:30",
+  "records": [
+    {
+      "company_name": "SOLARA",
+      "category": "D2C home and kitchen appliances",
+      "status": "researched_unqualified",
+      "signal": "Raised ₹250 crore (about USD 27 million) from Faering Capital in its first institutional round; plans new categories, R&D-led manufacturing and national offline expansion.",
+      "signal_date": "2026-12-15",
+      "source_urls": [
+        "https://entrackr.com/news/d2c-appliances-brand-solara-raises-27-mn-from-faering-capital-12910157",
+        "https://retail.economictimes.indiatimes.com/amp/news/home-and-decor/kitchen-and-dining/solara-raises-rs-250-crore-from-faering-capital-in-first-institutional-funding-round/136747826"
+      ],
+      "official_domain": "https://www.solara.in/",
+      "official_contact_route": "https://www.solara.in/pages/contact-us",
+      "contact_note": "Official contact page identifies Win The Buy Box Private Limited. Published address is customer support, not a verified marketing contact. No email sent.",
+      "deduplication": "Checked public.selene_prospect_pipeline by company name; no SOLARA record found.",
+      "next_step": "Find a verified marketing, ecommerce or partnerships contact before qualification or outreach."
+    },
+    {
+      "company_name": "Creme Castle",
+      "category": "D2C dessert and food retail",
+      "status": "researched_unqualified",
+      "signal": "Raised approximately USD 5 million Series A led by Sharrp Ventures; plans Bengaluru expansion and first offline outlets in Delhi-NCR.",
+      "signal_date": "2026-12-15",
+      "source_urls": [
+        "https://www.business-standard.com/companies/start-ups/dessert-brand-creme-castle-raises-5-million-to-expand-beyond-north-india-126121401271_1.html",
+        "https://yourstory.com/2026/12/dessert-brand-creme-castle-raises-5-million-in-series-a-led-by-sharrp-ventures"
+      ],
+      "official_domain": "https://cremecastle.in/",
+      "official_contact_route": "https://cremecastle.in/pages/contact-us",
+      "contact_note": "Official investor-relations page identifies Cremetech Tailored Foods Private Limited and contact@cremecastle.in for statutory/investor queries. Not treated as marketing consent or a verified growth contact. No email sent.",
+      "deduplication": "Checked public.selene_prospect_pipeline by company name; no Creme Castle record found.",
+      "next_step": "Identify an appropriate brand/growth contact before qualification or outreach."
+    }
+  ],
   "note": "Only named companies with direct source URLs, recent actionable signals and deduplication checks belong here. Raw RSS items belong in raw-source-signals.json."
 }
