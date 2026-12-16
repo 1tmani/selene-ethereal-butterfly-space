@@ -105,16 +105,22 @@
       "gaps": "Affiliate team confirms 30-day cookie, USD 200 payout threshold, Rise supports India and no promotion restrictions; exact commission tiers and prohibited claims not independently extracted. Application/account creation not performed."
     },
     {
-      "brand": "AIFO",
-      "status": "support review pending; strategic partnership conversation open",
-      "personal_link": false,
-      "gaps": "Written details still missing: India eligibility, commission tiers/thresholds, attribution, payout minimum/method/schedule, promotion restrictions and approval/link issuance. One same-thread follow-up sent 15 Dec (Gmail message 1a277f4bbaea31d0); awaiting response."
-    },
-    {
       "brand": "Velaris Markets",
       "status": "researched; pending risk and India eligibility review",
       "personal_link": false,
       "gaps": "Official Refer & Earn Terms VMP-RE v1.4: 90-day cookie; 10–15% first challenge purchase by tier, 10% repeat; Instant Accounts 10%; USD 100 minimum; KYC; crypto-only payout to own-name wallet. India not named in restricted-country list but publisher eligibility unconfirmed. Provider FAQ states it is not licensed by a financial regulator; do not promote."
+    },
+    {
+      "brand": "AIFO",
+      "status": "India eligibility and headline 30% commission stated by provider email 2026-12-16; public FAQ conflicts (standard 3%, partnership 5%/10%); pending reconciliation; no application/link",
+      "personal_link": false,
+      "gaps": "Attribution/payout timing/method absent from email; public FAQ says registration-link attribution, $100 minimum, KYC, usually 3 business days; confirm 30% in signed/written terms."
+    },
+    {
+      "brand": "OctoFunded",
+      "status": "Official affiliate terms researched 2026-12-16; not enrolled",
+      "personal_link": false,
+      "gaps": "30% amount paid, 10% discount, 60-day attribution, 14-day hold, $50 threshold, Friday USDT payout; free affiliate access requires account creation. India affiliate payout eligibility not separately confirmed; no account or personal link."
     }
   ],
   "last_website_refinement": "2026-12-14: Homepage now links directly to the free-trial vs funded-account guide and displays the latest verified prop research timestamp (14 Dec 2026, 09:42 IST) with a direct report link. Commit 42df174117733c8972a295bf504216489719e41e; Vercel deployment dpl_2RpNcbSeS8yRPFF7EuZWp8K8eyvH READY with www alias; homepage, guide and Vault verified.",
@@ -192,7 +198,7 @@
     }
   ],
   "resource_budget": {
-    "tinyfish_wallet_usd": "USD 1.556 observed 2026-12-14T09:38:10Z; auto-reload unconfigured.",
+    "tinyfish_wallet_usd": "USD 1.436 observed 2026-12-16T09:46:56Z; auto-reload unconfigured; no top-up.",
     "tinyfish_auto_reload": "off/unconfigured",
     "tinyfish_free_routes": [
       "Hobby Search $0/query",
@@ -759,5 +765,12 @@
       "aweber": "tracking redirect still unverified",
       "fundedsquad": "personal URL unverified"
     }
+  },
+  "last_run_report": "data/daily-run-2026-12-16-autonomous-revenue-builder.md",
+  "latest_verified_production_deployment": {
+    "id": "dpl_5Ub7q1qiZREtMzwP2nP9BXsZLh1y",
+    "state": "READY",
+    "commit": "532e3ad42df98b86392f88aea0f808e13613e97b",
+    "verified_at": "2026-12-16T09:46:56Z"
   }
 }
