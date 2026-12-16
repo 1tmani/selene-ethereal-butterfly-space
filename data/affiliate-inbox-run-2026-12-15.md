@@ -84,3 +84,9 @@
 - No customer data shared, no waitlist marketing, no application forms submitted, no accounts created, no terms accepted, no purchases, no payments, no paid research/top-ups, no DNS/payment/legal/production provisioning changes.
 - Next: wait for AIFO’s written clarification; wait for AquaFunded attribution/checkout resolution; keep SEQUIANT blocked pending explicit owner approval; seek an appropriate growth contact for SOLARA and Creme Castle; recheck OctoFunded official India and platform terms before considering any application.
 - Revenue and affiliate commissions confirmed this run: USD 0. No new customer sale.
+
+
+### Existing referral URL checks (16 Dec 2026)
+- FTMO personal Global URL `https://join.ftmo.com/kMIKOFAkGqOWyiGsTBCh` resolved successfully to FTMO's official site with the affiliate identifier preserved in the final URL. Destination reachable; this does not verify a conversion or commission.
+- AquaFunded personal registration URL `https://trading.aquafunded.com/register?referral_id=fe60f3b7c43614058055` resolved to its signup page with referral_id preserved. Official Refer & Earn page still displays 15% on the first USD 50,000 in referred revenue, then 20%, plus 5% sub-affiliate. The unresolved attribution window and unavailable checkout remain blockers, so the link is not promoted.
+- No other personal partner URL was promoted or newly approved. AWeber tracking redirect remains suspect; FundedSquad link remains unverified.
