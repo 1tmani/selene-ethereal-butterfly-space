@@ -1,0 +1,51 @@
+{
+  "bot_name": "Selene Gold Hunter",
+  "mode": "DEMO_ONLY",
+  "platform": "MetaTrader 5",
+  "symbol": "XAUUSD",
+  "starting_balance": 5000.00,
+  "account_currency": "USD",
+  "requested_gold_leverage": "1:60",
+  "risk": {
+    "preferred_max_loss_per_trade_usd": 5.00,
+    "hard_max_loss_per_trade_usd": 5.00,
+    "hard_daily_loss_usd": 40.00,
+    "max_concurrent_positions": 1,
+    "max_new_entries_per_day": 8,
+    "daily_loss_measurement": "account_equity_drawdown_from_day_start",
+    "include_floating_pnl": true,
+    "include_commission_and_swap_estimate": true,
+    "stop_opening_trades_at_daily_limit": true,
+    "close_bot_positions_at_daily_limit": true,
+    "martingale": false,
+    "grid": false,
+    "averaging_down": false
+  },
+  "strategy": {
+    "instrument": "XAUUSD",
+    "higher_timeframe_bias": "H1",
+    "structure_confirmation": "M15",
+    "entry_timeframe": "M5",
+    "entry_models": [
+      "bullish_swing_low_liquidity_sweep_and_reclaim",
+      "bearish_swing_high_liquidity_sweep_and_rejection",
+      "higher_high_higher_low_continuation",
+      "lower_high_lower_low_continuation"
+    ],
+    "require_closed_candle_confirmation": true,
+    "require_spread_filter": true,
+    "require_volatility_filter": true,
+    "avoid_chasing_extended_candles": true,
+    "minimum_reward_to_risk": 1.5
+  },
+  "execution": {
+    "auto_trading": false,
+    "demo_account_only": true,
+    "max_slippage_points": 30,
+    "risk_buffer_for_costs_percent": 20,
+    "broker_contract_specification_must_be_read_from_terminal": true,
+    "lot_size_must_be_calculated_from_stop_distance_and_tick_value": true
+  },
+  "status": "CONFIGURED_NOT_COMPILED_OR_RUNNING",
+  "safety_note": "The USD loss caps are targets enforced by EA logic, not guaranteed maximum losses. Gaps, slippage, execution delays, commissions, and terminal/network failure can exceed them. Demo test only."
+}
