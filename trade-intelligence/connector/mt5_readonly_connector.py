@@ -12,6 +12,7 @@ import MetaTrader5 as mt5
 import requests
 
 API_URL = os.getenv("MT5_MONITOR_URL", "https://twvizbytajcehvfeephj.supabase.co/functions/v1/mt5-monitor")
+SUPABASE_PUBLISHABLE_KEY = os.getenv("MT5_SUPABASE_PUBLISHABLE_KEY", "sb_publishable_C9a6_KaYJqTCgvnQ13ys2w_WqDCsMr4")
 TOKEN = os.getenv("MT5_CONNECTOR_TOKEN", "").strip()
 POLL_SECONDS = max(10, int(os.getenv("MT5_POLL_SECONDS", "15")))
 HISTORY_HOURS = max(1, int(os.getenv("MT5_HISTORY_HOURS", "24")))
@@ -93,6 +94,8 @@ def collect():
 def main():
     if not TOKEN:
         raise SystemExit("Set MT5_CONNECTOR_TOKEN first. Do not paste it into source code.")
+    if not SUPABASE_PUBLISHABLE_KEY:
+        raise SystemExit("Set MT5_SUPABASE_PUBLISHABLE_KEY.")
     if not mt5.initialize():
         raise SystemExit(f"Could not initialize MT5 terminal: {mt5.last_error()}")
     info = mt5.terminal_info()
@@ -104,7 +107,11 @@ def main():
                 response = requests.post(
                     API_URL,
                     json={"action": "ingest", **payload},
-                    headers={"x-connector-token": TOKEN, "Content-Type": "application/json"},
+                    headers={
+                        "apikey": SUPABASE_PUBLISHABLE_KEY,
+                        "x-connector-token": TOKEN,
+                        "Content-Type": "application/json",
+                    },
                     timeout=20,
                 )
                 if response.status_code >= 400:
