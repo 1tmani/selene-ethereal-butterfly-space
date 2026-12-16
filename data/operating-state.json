@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -709,5 +709,48 @@
     "runtime_error_access": "403 permission denied",
     "site_events": 34,
     "vault_orders": 0
+  },
+  "last_affiliate_inbox_run": {
+    "checked_at": "2026-12-16T09:39:39+05:30",
+    "report": "data/affiliate-inbox-run-2026-12-15.md",
+    "confirmed_sent": [
+      {
+        "provider": "AIFO",
+        "date": "2026-12-16",
+        "message_id": "1a27d0b9a36741b3",
+        "thread_id": "1a25efc66807420b",
+        "purpose": "clarify ambiguous approval statement and request written terms"
+      }
+    ],
+    "new_human_replies": [
+      {
+        "provider": "AIFO",
+        "date": "2026-12-15",
+        "thread_id": "1a25efc66807420b",
+        "status": "encouraging but approval scope and programme terms unconfirmed"
+      }
+    ],
+    "customer_replies_requiring_action": 0,
+    "consented_partner_intake_queue": 0,
+    "bounces_new": 0,
+    "affiliate_link_count": 14,
+    "approved_promoted_links": "FTMO Global only",
+    "no_change_statuses": [
+      "SEQUIANT pending binding online terms/minimum payout unknown",
+      "AquaFunded India participation confirmed but attribution and checkout unresolved",
+      "Lumen Futures terms known but application/link not issued",
+      "FundedSquad personal link unverified",
+      "FundingTraders welcome is registration only"
+    ],
+    "supabase_counts": {
+      "prospects": 70,
+      "outreach": 18,
+      "partner_leads": 0,
+      "affiliate_links": 14,
+      "vault_orders": 0
+    },
+    "tinyfish_monitors": "four existing monitors returned HTTP 200, 10 results each",
+    "revenue_usd": 0,
+    "next_retry": "await AIFO written terms; AquaFunded attribution and checkout; owner decision required for SEQUIANT; verify growth contacts for SOLARA/Creme Castle"
   }
 }
