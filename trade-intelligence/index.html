@@ -30,7 +30,7 @@
 <section class="panel"><div class="row"><h2>Recent closed deals</h2><span class="pill">Latest 50</span></div><div class="table-wrap"><table><thead><tr><th>Time</th><th>Symbol</th><th>Side</th><th>Volume</th><th>Profit</th></tr></thead><tbody id="deals"><tr><td colspan="5" class="muted">No deal data yet.</td></tr></tbody></table></div></section>
 </div><div>
 <section class="panel"><div class="row"><h2>Risk alerts</h2><button id="refresh">Refresh</button></div><div id="alerts"><p class="muted">No alerts loaded.</p></div></section>
-<section class="panel"><div class="row"><h2>Connector</h2><span class="pill" id="lastSeen">Not synced</span></div><p class="muted" style="font-size:13px">Issue a read-only token. It is shown once. Copy it into the connector's local environment variable. Never share it.</p><button class="primary" id="issue">Generate connector token</button><div id="tokenBox" class="hidden"><div class="token" id="tokenValue"></div><button id="copyToken">Copy token</button><p class="notice">This token cannot place, edit or close trades. Store it privately. If lost, revoke it and create another.</p></div><div id="keyStatus" class="notice"></div></section>
+<section class="panel"><div class="row"><h2>Connector</h2><span class="pill" id="lastSeen">Not synced</span></div><p class="muted" style="font-size:13px">Issue a read-only token. It is shown once. Copy it into the connector's local environment variable. Never share it.</p><button class="primary" id="issue">Generate connector token</button><div id="tokenBox" class="hidden"><div class="token" id="tokenValue"></div><button id="copyToken">Copy token</button><p class="notice">This token cannot place, edit or close trades. Store it privately. If lost, revoke it and create another.</p></div><div id="keyStatus" class="notice"></div><button id="revokeKey" class="danger hidden">Revoke active connector token</button></section>
 <section class="panel"><div class="row"><h2>Account</h2><button class="danger" id="logout">Sign out</button></div><div class="muted" id="accountEmail" style="font-size:13px"></div><p class="notice">Monitoring only. No trade execution permissions are implemented.</p></section>
 </div></div>
 </section>
@@ -40,7 +40,7 @@
 const SUPABASE_URL="https://twvizbytajcehvfeephj.supabase.co";
 const SUPABASE_KEY="sb_publishable_C9a6_KaYJqTCgvnQ13ys2w_WqDCsMr4";
 const client=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
-const $=id=>document.getElementById(id);let currentToken="";
+const $=id=>document.getElementById(id);let currentToken="";let activeConnectorId=null;
 const money=(n,c="USD")=>Number(n||0).toLocaleString(undefined,{style:"currency",currency:c,maximumFractionDigits:2});
 const safe=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 async function session(){const {data:{session}}=await client.auth.getSession();showSession(session)}
@@ -50,7 +50,7 @@ $("login").onclick=()=>auth("login");$("signup").onclick=()=>auth("signup");$("l
 async function functionCall(payload){const {data:{session}}=await client.auth.getSession();if(!session)throw Error("Sign in again.");const res=await fetch(SUPABASE_URL+"/functions/v1/mt5-monitor",{method:"POST",headers:{"Content-Type":"application/json","apikey":SUPABASE_KEY,"Authorization":"Bearer "+session.access_token},body:JSON.stringify(payload)});const data=await res.json();if(!res.ok)throw Error(data.error||"Request failed");return data}
 $("issue").onclick=async()=>{ $("issue").disabled=true;try{const d=await functionCall({action:"issue_key",label:"MT5 tablet monitor"});currentToken=d.token;$("tokenValue").textContent=currentToken;$("tokenBox").classList.remove("hidden");$("keyStatus").textContent="Token created. Copy it now; it will not be shown again."}catch(e){$("keyStatus").textContent=e.message}finally{$("issue").disabled=false}};
 $("copyToken").onclick=async()=>{try{await navigator.clipboard.writeText(currentToken);$("copyToken").textContent="Copied"}catch{$("copyToken").textContent="Select and copy the token above"}};
-async function refreshData(){try{
+$("revokeKey").onclick=async()=>{if(!activeConnectorId)return;if(!confirm("Revoke this connector token? The MT5 collector will stop syncing."))return;$("revokeKey").disabled=true;try{await functionCall({action:"revoke_key",connector_id:activeConnectorId});activeConnectorId=null;$("revokeKey").classList.add("hidden");$("keyStatus").textContent="Connector token revoked." ;refreshData()}catch(e){$("keyStatus").textContent=e.message}finally{$("revokeKey").disabled=false}};\nasync function refreshData(){try{
  const [{data:snap,error:se},{data:deals,error:de},{data:alerts,error:ae},{data:keys,error:ke}]=await Promise.all([
  client.from("mt5_account_snapshots").select("*").order("collected_at",{ascending:false}).limit(1),
  client.from("mt5_deals").select("*").order("deal_time",{ascending:false}).limit(50),
@@ -64,7 +64,7 @@ async function refreshData(){try{
  }else{$("connection").innerHTML='<span class="status-dot"></span>Awaiting first sync'}
  $("deals").innerHTML=deals?.length?deals.map(d=>'<tr><td>'+safe(d.deal_time?new Date(d.deal_time).toLocaleString():"—")+'</td><td>'+safe(d.symbol)+'</td><td>'+safe(d.side)+'</td><td>'+safe(d.volume)+'</td><td class="'+(Number(d.profit)>=0?"positive":"negative")+'">'+money(Number(d.profit)+Number(d.commission)+Number(d.swap))+'</td></tr>').join(""):'<tr><td colspan="5" class="muted">No closed deals received yet.</td></tr>';
  $("alerts").innerHTML=alerts?.length?alerts.map(x=>'<div class="alert '+safe(x.severity)+'"><strong>'+safe(x.code.replaceAll("_"," "))+'</strong><br>'+safe(x.message)+'<div class="notice">'+new Date(x.created_at).toLocaleString()+'</div></div>').join(""):'<p class="muted">No active alerts.</p>';
- if(keys?.length){const k=keys[0];$("keyStatus").textContent="Active connector: "+k.label+" · "+(k.last_seen_at?"last seen "+new Date(k.last_seen_at).toLocaleString():"not yet connected")}else $("keyStatus").textContent="No active connector token yet.";
+ if(keys?.length){const k=keys[0];activeConnectorId=k.id;$("revokeKey").classList.remove("hidden");$("keyStatus").textContent="Active connector: "+k.label+" · "+(k.last_seen_at?"last seen "+new Date(k.last_seen_at).toLocaleString():"not yet connected")}else{activeConnectorId=null;$("revokeKey").classList.add("hidden");$("keyStatus").textContent="No active connector token yet.";}
  }catch(e){$("connection").textContent="Data error";$("alerts").textContent=e.message}}
 $("refresh").onclick=refreshData;client.auth.onAuthStateChange((_event,s)=>showSession(s));session();setInterval(()=>{if(!$("app").classList.contains("hidden"))refreshData()},10000);
 </script></body></html>
