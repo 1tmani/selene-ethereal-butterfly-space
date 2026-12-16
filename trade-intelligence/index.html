@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090d18"><title>Selene Trade Intelligence</title>
+<style>
+:root{color-scheme:dark;--bg:#090d18;--panel:#111a2b;--panel2:#0d1524;--line:#263650;--text:#edf3ff;--muted:#91a2bd;--cyan:#79d8ed;--green:#5de0a0;--red:#ff7d86;--amber:#f5c56b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#18304c 0,transparent 40%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1100px;margin:auto;padding:22px 16px 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}.brand{font-size:12px;letter-spacing:.22em;color:var(--cyan);font-weight:800}.sub{color:var(--muted);font-size:12px}.title{font-size:clamp(25px,5vw,38px);font-weight:800;letter-spacing:-.04em;margin:5px 0}.pill{border:1px solid var(--line);border-radius:99px;padding:6px 10px;color:var(--muted);font-size:12px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}.card,.panel{background:linear-gradient(145deg,#142139,#0e1727);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 10px 35px #0003}.metric-label{color:var(--muted);font-size:12px}.metric{font-size:clamp(22px,4vw,30px);font-weight:750;margin-top:7px;font-variant-numeric:tabular-nums}.positive{color:var(--green)}.negative{color:var(--red)}.amber{color:var(--amber)}.layout{display:grid;grid-template-columns:1.2fr .8fr;gap:12px}.panel{margin-bottom:12px}.panel h2{font-size:15px;margin:0 0 12px}.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.muted{color:var(--muted)}button,input{font:inherit}button{background:#1a3550;color:var(--text);border:1px solid #315273;border-radius:10px;padding:10px 13px;cursor:pointer;font-weight:650}button.primary{background:linear-gradient(100deg,#16536c,#236b78);border-color:#367f91}button.danger{background:#401f2a;border-color:#74404a}button:disabled{opacity:.45;cursor:not-allowed}input{width:100%;background:#08111f;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:12px;margin:5px 0 12px;outline:none}input:focus{border-color:var(--cyan)}label{font-size:12px;color:var(--muted)}.auth{max-width:430px;margin:30px auto}.auth-actions{display:flex;gap:8px}.auth-actions button{flex:1}.hidden{display:none!important}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:520px;font-size:13px}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #263650;white-space:nowrap}th{color:var(--muted);font-weight:600}.alert{border:1px solid var(--line);border-left:3px solid var(--amber);padding:10px 12px;border-radius:10px;margin:8px 0;background:#0b1422;font-size:13px}.alert.critical{border-left-color:var(--red)}.alert.info{border-left-color:var(--cyan)}.token{background:#07101c;border:1px dashed #55728e;padding:12px;border-radius:10px;overflow-wrap:anywhere;font:12px ui-monospace,monospace;margin:10px 0}.notice{font-size:12px;color:var(--muted);margin-top:10px}.status-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:6px}.status-dot.online{background:var(--green)}.footer{text-align:center;color:var(--muted);font-size:11px;margin-top:20px}@media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:1fr}.wrap{padding:16px 12px 45px}.top{align-items:flex-start;flex-direction:column}.card,.panel{padding:13px}} 
+</style>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body><main class="wrap">
+<header class="top"><div><div class="brand">SELENE / TRADE SYSTEMS</div><div class="title">Trade Intelligence</div><div class="sub">MT5 · read-only monitoring · private journal</div></div><div class="pill" id="connection"><span class="status-dot"></span>Not connected</div></header>
+<section id="auth" class="panel auth">
+<h2>Secure sign in</h2><p class="muted" style="font-size:13px">Use your own account. Your dashboard data is isolated by database row-level security.</p>
+<label>Email</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com">
+<label>Password</label><input id="password" type="password" autocomplete="current-password" placeholder="At least 8 characters">
+<div class="auth-actions"><button class="primary" id="login">Sign in</button><button id="signup">Create account</button></div><p class="notice" id="authmsg">New accounts may require email confirmation.</p>
+</section>
+<section id="app" class="hidden">
+<div class="grid">
+<div class="card"><div class="metric-label">Balance</div><div class="metric" id="balance">—</div></div>
+<div class="card"><div class="metric-label">Equity</div><div class="metric" id="equity">—</div></div>
+<div class="card"><div class="metric-label">Floating P/L</div><div class="metric" id="floating">—</div></div>
+<div class="card"><div class="metric-label">Margin level</div><div class="metric" id="margin">—</div></div>
+</div>
+<div class="layout"><div>
+<section class="panel"><div class="row"><h2>Open positions</h2><span class="pill" id="positionCount">0 positions</span></div><div class="table-wrap"><table><thead><tr><th>Symbol</th><th>Side</th><th>Volume</th><th>Entry</th><th>Current</th><th>Floating</th><th>SL</th></tr></thead><tbody id="positions"><tr><td colspan="7" class="muted">Waiting for first MT5 sync…</td></tr></tbody></table></div></section>
+<section class="panel"><div class="row"><h2>Recent closed deals</h2><span class="pill">Latest 50</span></div><div class="table-wrap"><table><thead><tr><th>Time</th><th>Symbol</th><th>Side</th><th>Volume</th><th>Profit</th></tr></thead><tbody id="deals"><tr><td colspan="5" class="muted">No deal data yet.</td></tr></tbody></table></div></section>
+</div><div>
+<section class="panel"><div class="row"><h2>Risk alerts</h2><button id="refresh">Refresh</button></div><div id="alerts"><p class="muted">No alerts loaded.</p></div></section>
+<section class="panel"><div class="row"><h2>Connector</h2><span class="pill" id="lastSeen">Not synced</span></div><p class="muted" style="font-size:13px">Issue a read-only token. It is shown once. Copy it into the connector's local environment variable. Never share it.</p><button class="primary" id="issue">Generate connector token</button><div id="tokenBox" class="hidden"><div class="token" id="tokenValue"></div><button id="copyToken">Copy token</button><p class="notice">This token cannot place, edit or close trades. Store it privately. If lost, revoke it and create another.</p></div><div id="keyStatus" class="notice"></div><button id="revokeKey" class="danger hidden">Revoke active connector token</button></section>
+<section class="panel"><div class="row"><h2>Account</h2><button class="danger" id="logout">Sign out</button></div><div class="muted" id="accountEmail" style="font-size:13px"></div><p class="notice">Monitoring only. No trade execution permissions are implemented.</p></section>
+</div></div>
+</section>
+<div class="footer">SELENE TRADE INTELLIGENCE · private read-only monitor · never share API tokens</div>
+</main>
+<script>
+const SUPABASE_URL="https://twvizbytajcehvfeephj.supabase.co";
+const SUPABASE_KEY="sb_publishable_C9a6_KaYJqTCgvnQ13ys2w_WqDCsMr4";
+const client=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+const $=id=>document.getElementById(id);let currentToken="";let activeConnectorId=null;
+const money=(n,c="USD")=>Number(n||0).toLocaleString(undefined,{style:"currency",currency:c,maximumFractionDigits:2});
+const safe=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+async function session(){const {data:{session}}=await client.auth.getSession();showSession(session)}
+function showSession(s){$("auth").classList.toggle("hidden",!!s);$("app").classList.toggle("hidden",!s);if(s){$("accountEmail").textContent=s.user.email||"";refreshData()}}
+async function auth(mode){$("authmsg").textContent="Working…";const email=$("email").value.trim(),password=$("password").value;if(!email||!password){$("authmsg").textContent="Enter email and password.";return}const r=mode==="login"?await client.auth.signInWithPassword({email,password}):await client.auth.signUp({email,password});$("authmsg").textContent=r.error?r.error.message:(mode==="signup"?"Account created. Check your email if confirmation is enabled.":"Signed in.");if(!r.error&&r.data.session)showSession(r.data.session)}
+$("login").onclick=()=>auth("login");$("signup").onclick=()=>auth("signup");$("logout").onclick=async()=>{await client.auth.signOut();showSession(null)};
+async function functionCall(payload){const {data:{session}}=await client.auth.getSession();if(!session)throw Error("Sign in again.");const res=await fetch(SUPABASE_URL+"/functions/v1/mt5-monitor",{method:"POST",headers:{"Content-Type":"application/json","apikey":SUPABASE_KEY,"Authorization":"Bearer "+session.access_token},body:JSON.stringify(payload)});const data=await res.json();if(!res.ok)throw Error(data.error||"Request failed");return data}
+$("issue").onclick=async()=>{ $("issue").disabled=true;try{const d=await functionCall({action:"issue_key",label:"MT5 tablet monitor"});currentToken=d.token;$("tokenValue").textContent=currentToken;$("tokenBox").classList.remove("hidden");$("keyStatus").textContent="Token created. Copy it now; it will not be shown again."}catch(e){$("keyStatus").textContent=e.message}finally{$("issue").disabled=false}};
+$("copyToken").onclick=async()=>{try{await navigator.clipboard.writeText(currentToken);$("copyToken").textContent="Copied"}catch{$("copyToken").textContent="Select and copy the token above"}};
+$("revokeKey").onclick=async()=>{if(!activeConnectorId)return;if(!confirm("Revoke this connector token? The MT5 collector will stop syncing."))return;$("revokeKey").disabled=true;try{await functionCall({action:"revoke_key",connector_id:activeConnectorId});activeConnectorId=null;$("revokeKey").classList.add("hidden");$("keyStatus").textContent="Connector token revoked." ;refreshData()}catch(e){$("keyStatus").textContent=e.message}finally{$("revokeKey").disabled=false}};\nasync function refreshData(){try{
+ const [{data:snap,error:se},{data:deals,error:de},{data:alerts,error:ae},{data:keys,error:ke}]=await Promise.all([
+ client.from("mt5_account_snapshots").select("*").order("collected_at",{ascending:false}).limit(1),
+ client.from("mt5_deals").select("*").order("deal_time",{ascending:false}).limit(50),
+ client.from("mt5_alerts").select("*").is("acknowledged_at",null).order("created_at",{ascending:false}).limit(30),
+ client.from("mt5_connector_keys").select("id,label,last_seen_at,created_at,revoked_at").is("revoked_at",null).order("created_at",{ascending:false}).limit(5)
+ ]);
+ if(se||de||ae||ke)throw se||de||ae||ke;
+ const a=snap?.[0];if(a){$("balance").textContent=money(a.balance,a.currency||"USD");$("equity").textContent=money(a.equity,a.currency||"USD");const fp=Number(a.equity)-Number(a.balance);$("floating").textContent=money(fp,a.currency||"USD");$("floating").className="metric "+(fp>=0?"positive":"negative");$("margin").textContent=a.margin_level?Number(a.margin_level).toFixed(1)+"%":"—";
+ const age=(Date.now()-new Date(a.collected_at).getTime())/1000;const online=age<45;$("connection").innerHTML='<span class="status-dot '+(online?"online":"")+'"></span>'+(online?"Live sync":"Connector stale");$("lastSeen").textContent=online?Math.round(age)+"s ago":Math.round(age/60)+"m ago";
+ const ps=Array.isArray(a.positions)?a.positions:[];$("positionCount").textContent=ps.length+" positions";$("positions").innerHTML=ps.length?ps.map(p=>'<tr><td>'+safe(p.symbol)+'</td><td class="'+(p.side==="BUY"?"positive":"negative")+'">'+safe(p.side)+'</td><td>'+safe(p.volume)+'</td><td>'+safe(p.price_open)+'</td><td>'+safe(p.price_current)+'</td><td class="'+(Number(p.profit)>=0?"positive":"negative")+'">'+money(p.profit,a.currency||"USD")+'</td><td>'+(Number(p.sl)?safe(p.sl):'<span class="amber">None</span>')+'</td></tr>').join(""):'<tr><td colspan="7" class="muted">No open positions.</td></tr>';
+ }else{$("connection").innerHTML='<span class="status-dot"></span>Awaiting first sync'}
+ $("deals").innerHTML=deals?.length?deals.map(d=>'<tr><td>'+safe(d.deal_time?new Date(d.deal_time).toLocaleString():"—")+'</td><td>'+safe(d.symbol)+'</td><td>'+safe(d.side)+'</td><td>'+safe(d.volume)+'</td><td class="'+(Number(d.profit)>=0?"positive":"negative")+'">'+money(Number(d.profit)+Number(d.commission)+Number(d.swap))+'</td></tr>').join(""):'<tr><td colspan="5" class="muted">No closed deals received yet.</td></tr>';
+ $("alerts").innerHTML=alerts?.length?alerts.map(x=>'<div class="alert '+safe(x.severity)+'"><strong>'+safe(x.code.replaceAll("_"," "))+'</strong><br>'+safe(x.message)+'<div class="notice">'+new Date(x.created_at).toLocaleString()+'</div></div>').join(""):'<p class="muted">No active alerts.</p>';
+ if(keys?.length){const k=keys[0];activeConnectorId=k.id;$("revokeKey").classList.remove("hidden");$("keyStatus").textContent="Active connector: "+k.label+" · "+(k.last_seen_at?"last seen "+new Date(k.last_seen_at).toLocaleString():"not yet connected")}else{activeConnectorId=null;$("revokeKey").classList.add("hidden");$("keyStatus").textContent="No active connector token yet.";}
+ }catch(e){$("connection").textContent="Data error";$("alerts").textContent=e.message}}
+$("refresh").onclick=refreshData;client.auth.onAuthStateChange((_event,s)=>showSession(s));session();setInterval(()=>{if(!$("app").classList.contains("hidden"))refreshData()},10000);
+</script></body></html>
