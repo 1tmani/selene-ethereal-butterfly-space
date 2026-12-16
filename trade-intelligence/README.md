@@ -13,9 +13,8 @@ Private, tablet-friendly MT5 monitoring dashboard with a read-only Windows termi
 
 ## Dashboard
 
-Open `index.html` through a static host (or local web server). Create an account / sign in with your email. Then choose **Generate connector token** and copy the token once.
+Open [Selene Trade Intelligence](https://selene-trade-intelligence.vercel.app). Create an account / sign in with your email. Then choose **Generate connector token** and copy the token once.
 
-Dashboard: `https://selene-trade-intelligence-pyo6zrque-1tmanis-projects.vercel.app` (deployment is still building; use after Vercel reports Ready).  
 Supabase project: `twvizbytajcehvfeephj`  
 Edge Function: `https://twvizbytajcehvfeephj.supabase.co/functions/v1/mt5-monitor`
 
@@ -60,6 +59,6 @@ Alert thresholds are conservative starter defaults, not prop-firm-specific limit
 
 ## Current deployment state
 
-The database tables and `mt5-monitor` Edge Function are deployed in the connected Supabase project. The static dashboard source and Windows collector are in this repository branch. Vercel hosting has been created and its first deployment is still building. The Windows collector must run on an MT5 desktop/hosted Windows terminal before live data can flow.
+The database tables and `mt5-monitor` Edge Function are deployed in the connected Supabase project. The dashboard is deployed on Vercel. The Windows collector still needs to run on an MT5 desktop/hosted Windows terminal before live data can flow.
 
 No live account is connected yet. No broker trading credentials are required or requested.
