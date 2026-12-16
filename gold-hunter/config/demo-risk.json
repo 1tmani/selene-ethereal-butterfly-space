@@ -1,0 +1,52 @@
+{
+  "bot_name": "Selene Gold Hunter",
+  "mode": "DEMO_ONLY",
+  "broker_profile": {
+    "broker": "XM",
+    "platform": "MetaTrader 5",
+    "account_type": "DEMO",
+    "symbol": "XAUUSD",
+    "server": "ENTER_EXACT_XM_DEMO_SERVER_IN_MT5",
+    "account_number": "ENTER_LOCALLY_NOT_IN_REPOSITORY"
+  },
+  "starting_balance": 5000,
+  "account_currency": "USD",
+  "requested_gold_leverage": "1:60 (verify actual XM account and symbol specification)",
+  "risk": {
+    "preferred_max_loss_per_trade_usd": 5,
+    "hard_planned_loss_per_trade_usd": 5,
+    "hard_daily_loss_usd": 40,
+    "max_concurrent_positions": 1,
+    "max_new_entries_per_day": 8,
+    "daily_loss_measurement": "account_equity_drawdown_from_day_start",
+    "include_floating_pnl": true,
+    "include_commission_and_swap_estimate": true,
+    "stop_opening_trades_at_daily_limit": true,
+    "close_bot_positions_at_daily_limit": true,
+    "hedging": false,
+    "martingale": false,
+    "grid": false,
+    "averaging_down": false
+  },
+  "strategy": {
+    "higher_timeframe_bias": "H1",
+    "structure_confirmation": "M15",
+    "entry_timeframe": "M5",
+    "require_closed_candle_confirmation": true,
+    "require_spread_filter": true,
+    "require_volatility_filter": true,
+    "minimum_reward_to_risk": 1.5,
+    "status": "ENTRY_LOGIC_NOT_IMPLEMENTED"
+  },
+  "execution": {
+    "auto_trading": false,
+    "demo_account_only": true,
+    "one_xauusd_position_at_a_time": true,
+    "block_if_any_xauusd_position_exists": true,
+    "max_slippage_points": 30,
+    "broker_contract_specification_must_be_read_from_terminal": true,
+    "lot_size_must_be_calculated_from_stop_distance_and_tick_value": true
+  },
+  "status": "XM_PROFILE_CONFIGURED_EA_SCAFFOLD_NOT_COMPILED_OR_TRADING",
+  "safety_note": "This is a configuration and safety scaffold, not a functioning strategy. No order execution is implemented. Loss limits are not guaranteed caps; gaps, slippage, spread, commissions, swaps and outages can exceed them."
+}
