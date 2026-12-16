@@ -751,6 +751,13 @@
     },
     "tinyfish_monitors": "four existing monitors returned HTTP 200, 10 results each",
     "revenue_usd": 0,
-    "next_retry": "await AIFO written terms; AquaFunded attribution and checkout; owner decision required for SEQUIANT; verify growth contacts for SOLARA/Creme Castle"
+    "next_retry": "await AIFO written terms; AquaFunded attribution and checkout; owner decision required for SEQUIANT; verify growth contacts for SOLARA/Creme Castle",
+    "link_checks": {
+      "checked_at": "2026-12-16T09:44:00+05:30",
+      "ftmo_global": "HTTP fetch resolved to official FTMO with affiliate ID preserved",
+      "aquafunded_registration": "Signup page reachable; referral_id preserved; not promoted pending attribution and checkout",
+      "aweber": "tracking redirect still unverified",
+      "fundedsquad": "personal URL unverified"
+    }
   }
 }
