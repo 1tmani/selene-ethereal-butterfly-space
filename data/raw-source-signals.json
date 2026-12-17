@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T13:42:01.568Z",
+  "updated_at": "2026-12-17T08:47:15.355Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -1581,6 +1581,66 @@
       "direct_source": false,
       "source_published_at": "2026-11-30T08:00:00.000Z",
       "description": "Business Expansion: Planning and Implementation Steps (2026) &nbsp;&nbsp; Shopify",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": null,
+      "title": "MT5 or cTrader? Prop Firms That Support Both, and What Changes Between Them",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.nextbigfuture.com/2026/11/mt5-or-ctrader-prop-firms-that-support-both-and-what-changes-between-them.html",
+      "direct_source": true,
+      "source_published_at": "2026-11-23T08:10:00.000Z",
+      "description": "Most prop firms ask you to pick MT5 or cTrader when you buy a challenge. It takes seconds, but changing your mind later often isn’t possible. Say you buy a prop firm challenge, choose cTrader and ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": null,
+      "title": "Has the Traditional CFD Brokerage Model Worn Out? Why Brokers Are Adding Prop Trading, Prediction Markets and Perpetuals",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.financemagnates.com/thought-leadership/has-the-traditional-cfd-brokerage-model-worn-out-why-brokers-are-adding-prop-trading-prediction-markets-and-perpetuals/",
+      "direct_source": true,
+      "source_published_at": "2026-12-15T00:03:00.000Z",
+      "description": "A CFD broker already has a trading platform and a team that knows its clients. Adding prop trading gives it another way to earn revenue from those relationships.",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "D2C brands build a multiverse",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.msn.com/en-in/money/general/d2c-brands-build-a-multiverse/ar-AA2i7mMM",
+      "direct_source": true,
+      "source_published_at": "2026-11-23T21:30:00.000Z",
+      "description": "Last week, the parent of Bombay Shaving Company, Visage Lines Personal Care, made an unexpected move by entering the recovery and wellness market with the launch of rE, a new brand offering massage ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Myntra",
+      "title": "Myntra Adds CIDER to Its International Fashion Brands Portfolio - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTWxEa1VSVHJJd3pLanFHQzRsY19nbmIyZktQaTU0TC1vWVBDYmo5SW9vV1ZIQURMY0E2WmFGMEtObjR5RUFoaEVJSFBQRDVFSnQtT2RQOUl4em1BNk9FUi1LN2Ztc2VjMnUwaXhFQmoyZ0wwazZVaVNYZTg3X2ZVeUJGbjBNMzdkN2txdVRoSHJDVGFBUG1TNndEak4?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-16T12:52:57.000Z",
+      "description": "Myntra Adds CIDER to Its International Fashion Brands Portfolio &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Global Retail Brands Planning India Debut in 2026 - India Retailing",
+      "publisher": "India Retailing",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd2FxUi13ekFmUFVGMnRIaW9kUlV5d1VDVG9wS0tNQ0YxNWpwQ0VSTEVjVmExb3pzbEdLb2ZmOWtDZFVHMThqNi1SWWlQWXRxcTY0ZkZvZWRxb0ZodzVPajRUeGhLOHhHQzFFbnRuaGJwLWtLRHJHSXpXR19mWkx1QlVB?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-01-05T08:00:00.000Z",
+      "description": "Global Retail Brands Planning India Debut in 2026 &nbsp;&nbsp; India Retailing",
       "signal_quality": "raw_unverified"
     }
   ],
