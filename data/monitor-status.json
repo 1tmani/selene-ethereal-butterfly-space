@@ -1,6 +1,6 @@
 {
   "product": "Selene Prop Intelligence",
-  "checked_at": "2026-12-16T13:45:25+00:00",
+  "checked_at": "2026-12-17T08:54:11+00:00",
   "timezone_display": "Asia/Kolkata",
   "source_checks": [
     {
@@ -10,7 +10,7 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "BrightFunded | Top-Rated Prop Trading Experiences",
-      "checked_at": "2026-12-16T13:45:25+00:00",
+      "checked_at": "2026-12-17T08:54:11+00:00",
       "note": "Reachability only; offer terms and availability are NOT verified."
     },
     {
@@ -20,7 +20,7 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "Audacity Capital | Best Prop Trading Firm in 2026 : Empowering Traders Since 2012",
-      "checked_at": "2026-12-16T13:45:26+00:00",
+      "checked_at": "2026-12-17T08:54:12+00:00",
       "note": "Reachability only; offer terms and availability are NOT verified."
     },
     {
@@ -30,7 +30,7 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "FundedNext - Prop Trading Firm for CFDs and Futures",
-      "checked_at": "2026-12-16T13:45:26+00:00",
+      "checked_at": "2026-12-17T08:54:12+00:00",
       "note": "Reachability only; offer terms and availability are NOT verified."
     },
     {
@@ -40,7 +40,7 @@
       "http_status": null,
       "reachable": false,
       "page_title": null,
-      "checked_at": "2026-12-16T13:45:27+00:00",
+      "checked_at": "2026-12-17T08:54:12+00:00",
       "note": "Page check failed: HTTP Error 429: Too Many Requests"
     },
     {
@@ -50,7 +50,7 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "Alpha Capital | UK Prop Trading Firm | Evaluation up to $200K simulated funds",
-      "checked_at": "2026-12-16T13:45:27+00:00",
+      "checked_at": "2026-12-17T08:54:13+00:00",
       "note": "Reachability only; offer terms and availability are NOT verified."
     },
     {
@@ -60,7 +60,7 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "The5ers: Forex Prop Firm Trusted Since 2016",
-      "checked_at": "2026-12-16T13:45:27+00:00",
+      "checked_at": "2026-12-17T08:54:13+00:00",
       "note": "Reachability only; offer terms and availability are NOT verified."
     },
     {
@@ -70,7 +70,7 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "The Modern Prop Trading Firm since 2015 | FTMO",
-      "checked_at": "2026-12-16T13:45:28+00:00",
+      "checked_at": "2026-12-17T08:54:14+00:00",
       "note": "Reachability only; offer terms and availability are NOT verified."
     },
     {
@@ -80,7 +80,7 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "Leading Prop Firm | Funded Accounts Up To $4M | Funding Traders",
-      "checked_at": "2026-12-16T13:45:28+00:00",
+      "checked_at": "2026-12-17T08:54:14+00:00",
       "note": "Reachability only; offer terms and availability are NOT verified."
     },
     {
@@ -90,7 +90,7 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "SimFi™ Trading Platform — 150+ Markets, US-Based · E8Markets",
-      "checked_at": "2026-12-16T13:45:28+00:00",
+      "checked_at": "2026-12-17T08:54:14+00:00",
       "note": "Reachability only; offer terms and availability are NOT verified."
     },
     {
@@ -100,7 +100,7 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "Home - Lux Trading Firm - Prop Trading Firm & Funded Accounts",
-      "checked_at": "2026-12-16T13:45:29+00:00",
+      "checked_at": "2026-12-17T08:54:15+00:00",
       "note": "Reachability only; offer terms and availability are NOT verified."
     },
     {
@@ -110,7 +110,7 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "fundingsquad.com - This website is for sale! - fundingsquad Resources and Information.",
-      "checked_at": "2026-12-16T13:45:33+00:00",
+      "checked_at": "2026-12-17T08:54:18+00:00",
       "note": "Reachability only; offer terms and availability are NOT verified."
     },
     {
@@ -120,7 +120,7 @@
       "http_status": null,
       "reachable": false,
       "page_title": null,
-      "checked_at": "2026-12-16T13:45:34+00:00",
+      "checked_at": "2026-12-17T08:54:18+00:00",
       "note": "Page check failed: HTTP Error 403: Forbidden"
     },
     {
@@ -130,7 +130,7 @@
       "http_status": null,
       "reachable": false,
       "page_title": null,
-      "checked_at": "2026-12-16T13:45:34+00:00",
+      "checked_at": "2026-12-17T08:54:19+00:00",
       "note": "Page check failed: HTTP Error 403: Forbidden"
     },
     {
@@ -140,7 +140,7 @@
       "http_status": null,
       "reachable": false,
       "page_title": null,
-      "checked_at": "2026-12-16T13:45:34+00:00",
+      "checked_at": "2026-12-17T08:54:19+00:00",
       "note": "Page check failed: HTTP Error 403: Forbidden"
     },
     {
@@ -150,38 +150,38 @@
       "http_status": 200,
       "reachable": true,
       "page_title": "Topstep: Futures trading, funded accounts & more.",
-      "checked_at": "2026-12-16T13:45:34+00:00",
+      "checked_at": "2026-12-17T08:54:19+00:00",
       "note": "Reachability only; offer terms and availability are NOT verified."
     }
   ],
   "discovery_leads": [
     {
       "title": "Trading with someone else’s money? Understanding how free funded account challenges work",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2295ff04434b78a15dd65fbd120dfa&url=https%3a%2f%2fwww.msn.com%2fen-ae%2fmoney%2feconomy%2ftrading-with-someone-else-s-money-understanding-how-free-funded-account-challenges-work%2far-AA2jx1Ja&c=714682142255230935&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a33b07824b23ac27697373c5c8cc&url=https%3a%2f%2fwww.msn.com%2fen-ae%2fmoney%2finsurance%2ftrading-with-someone-else-s-money-understanding-how-free-funded-account-challenges-work%2far-AA2jx1Ja&c=11957819211090885734&mkt=en-us",
       "published": "Mon, 14 Dec 2026 08:51:15 GMT",
       "summary": "For many aspiring traders, getting enough capital is one of the biggest challenges. Developing strong trading skills takes time, but building a sizeable account using personal savings can take even ...",
       "discovery_query": "\"prop firm\" \"free trial\" funded account",
       "verification": "UNVERIFIED LEAD — check the firm's official terms"
     },
     {
-      "title": "PropFirmTrend Opens 2026 Prop Firm Awards Voting and Relaunches Its Comparison Platform",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2295ffd7db4a0b9c2f37bfe9beeeca&url=https%3a%2f%2fmarkets.businessinsider.com%2fnews%2fcurrencies%2fpropfirmtrend-opens-2026-prop-firm-awards-voting-and-relaunches-its-comparison-platform-1036795602&c=8725575189179773165&mkt=en-us",
-      "published": "Tue, 24 Nov 2026 05:00:00 GMT",
-      "summary": "Sheridan, Wyoming, USA, November 24th, 2026, FinanceWireTraders can vote in 12 categories each for futures and perpetuals ...",
-      "discovery_query": "prop firm trading competition registration 2026",
-      "verification": "UNVERIFIED LEAD — check the firm's official terms"
-    },
-    {
       "title": "Best Crypto Prop Firms of 2026: Top Funded Trader Programs Reviewed",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2295ffd7db4a0b9c2f37bfe9beeeca&url=https%3a%2f%2fwww.bitcoin.com%2ftrading%2fprop-trading%2f&c=14791467966180872881&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a33c86b543a7a6628e4117480204&url=https%3a%2f%2fwww.bitcoin.com%2ftrading%2fprop-trading%2f&c=14791467966180872881&mkt=en-us",
       "published": "Thu, 08 Oct 2026 05:47:00 GMT",
       "summary": "Crypto prop trading has moved from a niche subsection of the broader prop firm world to a category of its own. Search interest in the best crypto prop firms has roughly doubled since 2024, and the ...",
       "discovery_query": "prop firm trading competition registration 2026",
       "verification": "UNVERIFIED LEAD — check the firm's official terms"
     },
     {
+      "title": "PropFirmTrend Opens 2026 Prop Firm Awards Voting and Relaunches Its Comparison Platform",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a33c86b543a7a6628e4117480204&url=https%3a%2f%2fmarkets.businessinsider.com%2fnews%2fcurrencies%2fpropfirmtrend-opens-2026-prop-firm-awards-voting-and-relaunches-its-comparison-platform-1036795602&c=8725575189179773165&mkt=en-us",
+      "published": "Tue, 24 Nov 2026 05:00:00 GMT",
+      "summary": "Sheridan, Wyoming, USA, November 24th, 2026, FinanceWireTraders can vote in 12 categories each for futures and perpetuals ...",
+      "discovery_query": "prop firm trading competition registration 2026",
+      "verification": "UNVERIFIED LEAD — check the firm's official terms"
+    },
+    {
       "title": "FundedTrading named Best Prop Firm Comparison Platform at London Prop Trading Expo Awards 2026",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2295ffd7db4a0b9c2f37bfe9beeeca&url=https%3a%2f%2fwww.usatoday.com%2fpress-release%2fstory%2f57210%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2f&c=10536704998034293484&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a33c86b543a7a6628e4117480204&url=https%3a%2f%2fwww.usatoday.com%2fpress-release%2fstory%2f57210%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2f&c=10536704998034293484&mkt=en-us",
       "published": "Tue, 10 Nov 2026 16:00:00 GMT",
       "summary": "FundedTrading, a prop firm review and comparison platform operated by FinMedia Group, has been named Best Prop Firm ...",
       "discovery_query": "prop firm trading competition registration 2026",
@@ -189,7 +189,7 @@
     },
     {
       "title": "FundedFast Completes First Free Trading Championship on Its Proprietary App, Opens December Round",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2295ffd7db4a0b9c2f37bfe9beeeca&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2foptions%2farticles%2ffundedfast-completes-first-free-trading-173400160.html&c=2191788012401753449&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a33c86b543a7a6628e4117480204&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2foptions%2farticles%2ffundedfast-completes-first-free-trading-173400160.html&c=2191788012401753449&mkt=en-us",
       "published": "Mon, 07 Dec 2026 09:34:00 GMT",
       "summary": "The free monthly championship ranks traders on consistency rather than one lucky day. December entrants get a $100,000 virtual balance and compete for $2,000 in cash prizes. FundedFast's free monthly ...",
       "discovery_query": "prop firm trading competition registration 2026",
@@ -197,7 +197,7 @@
     },
     {
       "title": "Can a Demo Contest with a 2 Million Yen First Prize Serve as Practice for Prop Firms?",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2295ffd7db4a0b9c2f37bfe9beeeca&url=https%3a%2f%2fnote.com%2fgoldealab%2fn%2fn0b7009b8855e%3fhl%3den&c=14380071888088007890&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a33c86b543a7a6628e4117480204&url=https%3a%2f%2fnote.com%2fgoldealab%2fn%2fn0b7009b8855e%3fhl%3den&c=14380071888088007890&mkt=en-us",
       "published": "Thu, 26 Nov 2026 02:10:00 GMT",
       "summary": "Fundora, Fintokei, and Funded7—I have taken 11 challenges in total, with 3 passes, 1 withdrawal, and 8 disqualifications.In December, Fintokei is hosting a demo trading competition called the \"Triple ...",
       "discovery_query": "prop firm trading competition registration 2026",
@@ -205,7 +205,7 @@
     },
     {
       "title": "FundedTrading named Best Prop Firm Comparison Platform at London Prop Trading Expo Awards 2026",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2295ffd7db4a0b9c2f37bfe9beeeca&url=https%3a%2f%2fwww.wboc.com%2fonline_features%2fpress_releases%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2farticle_68d4d4f9-75b4-5417-9903-812ae0d1ddf2.html&c=14528062533018351422&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a33c86b543a7a6628e4117480204&url=https%3a%2f%2fwww.wboc.com%2fonline_features%2fpress_releases%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2farticle_68d4d4f9-75b4-5417-9903-812ae0d1ddf2.html&c=14528062533018351422&mkt=en-us",
       "published": "Wed, 11 Nov 2026 18:25:00 GMT",
       "summary": "\"Karol Cempa, CEO of FinMedia Group (left), receives the Best Prop Firm Comparison Platform award for FundedTrading from Simon Campbell, CEO of Investing Expos, at the London Prop Trading Expo Awards ...",
       "discovery_query": "prop firm trading competition registration 2026",
@@ -215,31 +215,31 @@
   "new_leads_this_run": [
     {
       "title": "Trading with someone else’s money? Understanding how free funded account challenges work",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2295ff04434b78a15dd65fbd120dfa&url=https%3a%2f%2fwww.msn.com%2fen-ae%2fmoney%2feconomy%2ftrading-with-someone-else-s-money-understanding-how-free-funded-account-challenges-work%2far-AA2jx1Ja&c=714682142255230935&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a33b07824b23ac27697373c5c8cc&url=https%3a%2f%2fwww.msn.com%2fen-ae%2fmoney%2finsurance%2ftrading-with-someone-else-s-money-understanding-how-free-funded-account-challenges-work%2far-AA2jx1Ja&c=11957819211090885734&mkt=en-us",
       "published": "Mon, 14 Dec 2026 08:51:15 GMT",
       "summary": "For many aspiring traders, getting enough capital is one of the biggest challenges. Developing strong trading skills takes time, but building a sizeable account using personal savings can take even ...",
       "discovery_query": "\"prop firm\" \"free trial\" funded account",
       "verification": "UNVERIFIED LEAD — check the firm's official terms"
     },
     {
-      "title": "PropFirmTrend Opens 2026 Prop Firm Awards Voting and Relaunches Its Comparison Platform",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2295ffd7db4a0b9c2f37bfe9beeeca&url=https%3a%2f%2fmarkets.businessinsider.com%2fnews%2fcurrencies%2fpropfirmtrend-opens-2026-prop-firm-awards-voting-and-relaunches-its-comparison-platform-1036795602&c=8725575189179773165&mkt=en-us",
-      "published": "Tue, 24 Nov 2026 05:00:00 GMT",
-      "summary": "Sheridan, Wyoming, USA, November 24th, 2026, FinanceWireTraders can vote in 12 categories each for futures and perpetuals ...",
-      "discovery_query": "prop firm trading competition registration 2026",
-      "verification": "UNVERIFIED LEAD — check the firm's official terms"
-    },
-    {
       "title": "Best Crypto Prop Firms of 2026: Top Funded Trader Programs Reviewed",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2295ffd7db4a0b9c2f37bfe9beeeca&url=https%3a%2f%2fwww.bitcoin.com%2ftrading%2fprop-trading%2f&c=14791467966180872881&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a33c86b543a7a6628e4117480204&url=https%3a%2f%2fwww.bitcoin.com%2ftrading%2fprop-trading%2f&c=14791467966180872881&mkt=en-us",
       "published": "Thu, 08 Oct 2026 05:47:00 GMT",
       "summary": "Crypto prop trading has moved from a niche subsection of the broader prop firm world to a category of its own. Search interest in the best crypto prop firms has roughly doubled since 2024, and the ...",
       "discovery_query": "prop firm trading competition registration 2026",
       "verification": "UNVERIFIED LEAD — check the firm's official terms"
     },
     {
+      "title": "PropFirmTrend Opens 2026 Prop Firm Awards Voting and Relaunches Its Comparison Platform",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a33c86b543a7a6628e4117480204&url=https%3a%2f%2fmarkets.businessinsider.com%2fnews%2fcurrencies%2fpropfirmtrend-opens-2026-prop-firm-awards-voting-and-relaunches-its-comparison-platform-1036795602&c=8725575189179773165&mkt=en-us",
+      "published": "Tue, 24 Nov 2026 05:00:00 GMT",
+      "summary": "Sheridan, Wyoming, USA, November 24th, 2026, FinanceWireTraders can vote in 12 categories each for futures and perpetuals ...",
+      "discovery_query": "prop firm trading competition registration 2026",
+      "verification": "UNVERIFIED LEAD — check the firm's official terms"
+    },
+    {
       "title": "FundedTrading named Best Prop Firm Comparison Platform at London Prop Trading Expo Awards 2026",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2295ffd7db4a0b9c2f37bfe9beeeca&url=https%3a%2f%2fwww.usatoday.com%2fpress-release%2fstory%2f57210%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2f&c=10536704998034293484&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a33c86b543a7a6628e4117480204&url=https%3a%2f%2fwww.usatoday.com%2fpress-release%2fstory%2f57210%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2f&c=10536704998034293484&mkt=en-us",
       "published": "Tue, 10 Nov 2026 16:00:00 GMT",
       "summary": "FundedTrading, a prop firm review and comparison platform operated by FinMedia Group, has been named Best Prop Firm ...",
       "discovery_query": "prop firm trading competition registration 2026",
@@ -247,7 +247,7 @@
     },
     {
       "title": "FundedFast Completes First Free Trading Championship on Its Proprietary App, Opens December Round",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2295ffd7db4a0b9c2f37bfe9beeeca&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2foptions%2farticles%2ffundedfast-completes-first-free-trading-173400160.html&c=2191788012401753449&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a33c86b543a7a6628e4117480204&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2foptions%2farticles%2ffundedfast-completes-first-free-trading-173400160.html&c=2191788012401753449&mkt=en-us",
       "published": "Mon, 07 Dec 2026 09:34:00 GMT",
       "summary": "The free monthly championship ranks traders on consistency rather than one lucky day. December entrants get a $100,000 virtual balance and compete for $2,000 in cash prizes. FundedFast's free monthly ...",
       "discovery_query": "prop firm trading competition registration 2026",
@@ -255,7 +255,7 @@
     },
     {
       "title": "Can a Demo Contest with a 2 Million Yen First Prize Serve as Practice for Prop Firms?",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2295ffd7db4a0b9c2f37bfe9beeeca&url=https%3a%2f%2fnote.com%2fgoldealab%2fn%2fn0b7009b8855e%3fhl%3den&c=14380071888088007890&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a33c86b543a7a6628e4117480204&url=https%3a%2f%2fnote.com%2fgoldealab%2fn%2fn0b7009b8855e%3fhl%3den&c=14380071888088007890&mkt=en-us",
       "published": "Thu, 26 Nov 2026 02:10:00 GMT",
       "summary": "Fundora, Fintokei, and Funded7—I have taken 11 challenges in total, with 3 passes, 1 withdrawal, and 8 disqualifications.In December, Fintokei is hosting a demo trading competition called the \"Triple ...",
       "discovery_query": "prop firm trading competition registration 2026",
@@ -263,7 +263,7 @@
     },
     {
       "title": "FundedTrading named Best Prop Firm Comparison Platform at London Prop Trading Expo Awards 2026",
-      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2295ffd7db4a0b9c2f37bfe9beeeca&url=https%3a%2f%2fwww.wboc.com%2fonline_features%2fpress_releases%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2farticle_68d4d4f9-75b4-5417-9903-812ae0d1ddf2.html&c=14528062533018351422&mkt=en-us",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a33c86b543a7a6628e4117480204&url=https%3a%2f%2fwww.wboc.com%2fonline_features%2fpress_releases%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2farticle_68d4d4f9-75b4-5417-9903-812ae0d1ddf2.html&c=14528062533018351422&mkt=en-us",
       "published": "Wed, 11 Nov 2026 18:25:00 GMT",
       "summary": "\"Karol Cempa, CEO of FinMedia Group (left), receives the Best Prop Firm Comparison Platform award for FundedTrading from Simon Campbell, CEO of Investing Expos, at the London Prop Trading Expo Awards ...",
       "discovery_query": "prop firm trading competition registration 2026",
