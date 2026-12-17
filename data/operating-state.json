@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -212,11 +212,11 @@
     "tinyfish_monitor_count": 4
   },
   "pipeline_snapshot": {
-    "prospects": 70,
+    "prospects": 71,
     "partner_applications": 0,
     "affiliate_links": 14,
     "vault_orders": 0,
-    "site_events": 34,
+    "site_events": 38,
     "site_events_are_not_unique_visitors": true,
     "outreach": 18
   },
@@ -266,72 +266,67 @@
     }
   ],
   "last_run": {
-    "date": "2026-12-10",
-    "run": "16",
-    "report": "data/affiliate-inbox-run-2026-12-10.md",
-    "latest_commit_before_run": "1f1d99200f6b1c7888c4fa864253694d5700bcd4",
+    "date": "2026-12-17",
+    "report": "data/affiliate-inbox-run-2026-12-17.md",
+    "latest_commit_before_run": "827b279e03d56ae9ae0dbc565a2e43fc1e4d88c0",
     "inbox": {
-      "searches": [
-        "inbox newer_than:2d",
-        "all mail affiliate/partner/application/referral terms",
-        "provider-specific FTMO, FundedSquad, FundingTraders, FundingPips, Tradeify, Zoho, Lumen Futures, AIFO, My Funded Futures, HFM",
-        "sent and drafts"
-      ],
-      "confirmed_messages_sent": 2,
+      "confirmed_messages_sent": 1,
       "sent_message_ids": [
-        "1a25e2821a4d16db",
-        "1a25e2824bce39c3"
+        "1a28221cc51ccf7b"
       ],
       "thread_ids": [
-        "1a230dff790ec991",
-        "1a234d54702f82dd"
+        "1a25efc66807420b"
       ],
-      "incoming_human_updates": [
-        "Lumen Futures confirms India publisher acceptance, 30-day cookie, USD 200 payout threshold, Rise supports India, no promotion restrictions; personal link only after approval",
-        "AIFO confirms request forwarded for internal review; no approval or link",
-        "My Funded Futures declined application on 1 Dec",
-        "HFM says individual account already exists; not an affiliate approval"
+      "incoming_partner_updates": [
+        "AIFO confirms India eligibility, 30% headline, 10% discount and $100 minimum; missing attribution/payout rails/timing/promotion rules and applicable tier",
+        "FundedSquad announces revised tiered commission and monthly payment dates effective 17 Dec"
       ],
-      "bounces_this_run": 0,
+      "customer_replies_needing_action": 0,
+      "bounces": 0,
       "waitlist_marketing_sent": false
     },
-    "partners": {
-      "ftmo": "Approved; Global and US personal URLs issued",
-      "aweber": "Approved; personal URL issued; India PayPal payout availability unverified",
-      "fundedsquad": "Application accepted; personal URL unverified; task revisions unanswered",
-      "fundingtraders": "Pending; privacy-safe evidence alternative sent 6 Dec; awaiting response",
-      "lumen_futures": "India accepted; 30-day cookie; $200 threshold; Rise supports India; no personal URL; application not submitted",
-      "aifo": "Acknowledged and forwarded for review; follow-up sent 10 Dec; pending",
-      "my_funded_futures": "Rejected 1 Dec",
-      "tradeify": "Rejected 7 Dec",
-      "zoho": "Rejected 10 Nov",
-      "sequiant": "Guide received 12 Nov; application not submitted",
-      "hfm": "Existing account detected; not affiliate approval"
+    "research": {
+      "new_prospect": "SOLARA / Win The Buy Box Private Limited",
+      "prospect_id": "5ca7ede1-551b-4e44-88c5-e0046497f161",
+      "status": "researched",
+      "outreach_sent": false,
+      "source_url": "https://www.faeringcapital.com/solara-raises-27-million-funding-from-faering-capital",
+      "official_contact": "rafi.ahmed@solara.in"
     },
     "supabase": {
-      "prospects": 65,
+      "prospects": 71,
       "partner_leads": 0,
-      "outreach": 17,
-      "affiliate_links": 10,
-      "vault_orders": 0,
-      "site_events": 28
+      "outreach": 18,
+      "affiliate_links": 14,
+      "site_events": 38,
+      "vault_orders": 0
     },
     "monitors": {
       "runs": 4,
       "results_each": 10,
       "status": "HTTP 200"
     },
-    "paid_enrichment_used": false,
+    "wallet": {
+      "usd": 1.326,
+      "auto_reload": "unconfigured",
+      "paid_research_used": false
+    },
+    "website": {
+      "www_home_vault_business": "fetched successfully",
+      "vault_paid_report": "paused",
+      "known_copy_issues": [
+        "AquaFunded card requires attribution/checkout status correction",
+        "FundedSquad card requires revised commission and eligibility status",
+        "AWeber business card should not imply usable India payout route"
+      ],
+      "apex_www_mismatch": "existing ops report warning; no DNS changes"
+    },
     "revenue": {
       "new_verified_customers": 0,
-      "new_verified_revenue": 0,
+      "new_verified_revenue_usd": 0,
       "affiliate_commissions_usd": 0,
       "vault_orders": 0
-    },
-    "deployment": {
-      "state": "No website source changes in this run; prior public site deployment not re-deployed"
-    },
-    "website_verification": "No website source edits this run; public Vault status unchanged."
+    }
   },
   "latest_recovery": {
     "date": "2026-12-06",
@@ -766,11 +761,53 @@
       "fundedsquad": "personal URL unverified"
     }
   },
-  "last_run_report": "data/daily-run-2026-12-16-autonomous-revenue-builder.md",
+  "last_run_report": "data/affiliate-inbox-run-2026-12-17.md",
   "latest_verified_production_deployment": {
     "id": "dpl_5Ub7q1qiZREtMzwP2nP9BXsZLh1y",
     "state": "READY",
     "commit": "532e3ad42df98b86392f88aea0f808e13613e97b",
     "verified_at": "2026-12-16T09:46:56Z"
+  },
+  "affiliate_link_ledger_updates": {
+    "checked_at": "2026-12-17T09:21:57+05:30",
+    "aifo": {
+      "status": "pending",
+      "india_eligibility": "provider confirmed 2026-12-16",
+      "provider_email_commission": "30% stated; exact personal tier unresolved",
+      "public_tiers": "10/15/20/25/30% based on cumulative qualified purchases; monthly commissions include repeat orders",
+      "discount": "10% community discount stated by provider",
+      "payout_minimum_usd": 100,
+      "tracking": "initial registration link permanently attributes referrals per official FAQ",
+      "payout_method_schedule": "unverified",
+      "personal_link": false,
+      "last_sent_message_id": "1a28221cc51ccf7b",
+      "thread_id": "1a25efc66807420b"
+    },
+    "fundedsquad": {
+      "status": "pending",
+      "effective_at": "2026-12-17T12:00:00+00:00",
+      "tiers": {
+        "platinum": "15% first / 12% repeat",
+        "gold": "12% / 10%",
+        "silver": "10% / 8%",
+        "bronze": "8% all orders"
+      },
+      "payment": "monthly 1st–5th for prior month",
+      "minimum_and_method": "dashboard unresolved",
+      "personal_link": false,
+      "india_eligibility": "unverified"
+    },
+    "aquafunded": {
+      "status": "approved but not promoted",
+      "india_affiliate_eligibility": "confirmed 2026-12-14",
+      "registration_url": "verified and referral_id preserved",
+      "attribution_window": "pending",
+      "checkout": "previously unavailable; hold promotion"
+    },
+    "aweber": {
+      "status": "approved but not promoted",
+      "india_paypal_payout": "unverified",
+      "tracking_redirect": "unverified"
+    }
   }
 }
