@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -121,6 +121,18 @@
       "status": "Official affiliate terms researched 2026-12-16; not enrolled",
       "personal_link": false,
       "gaps": "30% amount paid, 10% discount, 60-day attribution, 14-day hold, $50 threshold, Friday USDT payout; free affiliate access requires account creation. India affiliate payout eligibility not separately confirmed; no account or personal link."
+    },
+    {
+      "brand": "IdentiQ",
+      "status": "pending",
+      "personal_link": false,
+      "gaps": "Approval email claimed 30% one-time but personal referral/login URLs point to localhost; no public affiliate terms; temporary credential in email was not used or copied."
+    },
+    {
+      "brand": "FundedTick",
+      "status": "pending",
+      "personal_link": false,
+      "gaps": "Official terms: 15–25% first purchase, 30-day signup window, 14-day hold, $5 crypto minimum; India eligibility and full promotion rules not explicit. Account creation and acceptance of referral terms not performed."
     }
   ],
   "last_website_refinement": "2026-12-14: Homepage now links directly to the free-trial vs funded-account guide and displays the latest verified prop research timestamp (14 Dec 2026, 09:42 IST) with a direct report link. Commit 42df174117733c8972a295bf504216489719e41e; Vercel deployment dpl_2RpNcbSeS8yRPFF7EuZWp8K8eyvH READY with www alias; homepage, guide and Vault verified.",
@@ -809,5 +821,64 @@
       "india_paypal_payout": "unverified",
       "tracking_redirect": "unverified"
     }
+  },
+  "last_inbox_operator_run": {
+    "checked_at": "2026-12-18T09:22:54+05:30",
+    "gmail_sent_by_operator": 0,
+    "new_customer_replies": 0,
+    "new_customer_enquiries": 0,
+    "partner_provider_updates_reviewed": 5,
+    "partner_bounces_since_2026_12_05": 0,
+    "historical_partner_bounces": [
+      "FundedSmart group alias (2026-12-05)",
+      "partners@ofunded.com (2026-12-03)",
+      "partners@leofins.com (2026-12-01)"
+    ],
+    "supabase_counts": {
+      "prospects": 71,
+      "outreach_activity": 18,
+      "affiliate_links": 17,
+      "partner_leads": 0
+    },
+    "new_affiliate_ledger_records": {
+      "IdentiQ": "pending: approval email has unusable localhost referral/login URLs; no public programme terms",
+      "FundedTick": "pending: official terms researched; no personal link; India eligibility and promo rules not fully confirmed",
+      "Tradeify": "rejected: provider email 2026-12-07; no reason supplied"
+    },
+    "aqua_funded": {
+      "status": "approved",
+      "india_participation": "provider-confirmed 2026-12-14",
+      "personal_registration_link_verified": true,
+      "attribution_window": "pending",
+      "checkout_route": "unavailable",
+      "india_payout_rails": "not separately confirmed"
+    },
+    "funded_squad": {
+      "application": "accepted",
+      "personal_tracking_link": "unverified",
+      "india_eligibility": "unconfirmed",
+      "commission_update_effective": "2026-12-17",
+      "payout_minimum_and_method": "unconfirmed"
+    },
+    "aifo": {
+      "status": "pending",
+      "india_participation": "provider-stated",
+      "commission_claim": "30% email claim conflicts with public tier ladder; not accepted as Selene-specific",
+      "personal_link": false
+    },
+    "funding_traders": {
+      "status": "pending",
+      "last_provider_reply": "2026-12-01",
+      "last_owner_followup": "2026-12-06",
+      "private_dashboard_recording_not_shared": true
+    },
+    "site_update": {
+      "commit": "1c250d9ac9ceb9e1f3e13ece04694f834443dbbe",
+      "deployment": "dpl_Eq1idXgpF3DjFX6oUiEbN54g3G34",
+      "deployment_state": "READY",
+      "www_alias_verified": true,
+      "public_copy_verified": true
+    },
+    "next_retry": "Wait for outstanding written replies; do not send another follow-up to FundedSquad, AIFO or FundingTraders without a new reason. Check AquaFunded attribution response and FundedSquad portal link."
   }
 }
