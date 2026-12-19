@@ -14,7 +14,7 @@ Checked at 15:56 IST. Source repository: `1tmani/selene-ethereal-butterfly-space
 - Inspected the live-site sentinel and main source.
 - Found two H1 elements on the homepage. Changed the secondary “Trade first. Prove your performance.” heading to H2, preserving its text and styling. This is a narrow, reversible semantic/accessibility improvement.
 - Commit: `332110c5da50b046e403c6337483e801577379de`.
-- Vercel auto-deployment `dpl_GxhXbSxdMSAzru8tCNRbUKUW9MPZ` was INITIALIZING at the last check. Do not mark live until READY and route verification.
+- Verified production deployment for the homepage fix: `dpl_4EmNhk61FfkpURn6CuyBBXcTVxkG`, READY, commit `332110c5da50b046e403c6337483e801577379de`, alias includes `www.seleneetherealbutterfly.space`. GitHub Ops Sentinel workflow run `50476266428` completed successfully. Two subsequent documentation/state commits generated separate queued deployments; they do not change site source, and their deployment queue remains to be checked.
 - No payment, provisioning, legal, customer-data, DNS or domain settings changed.
 
 ## Engine B — organic acquisition / SEO
@@ -46,7 +46,7 @@ Checked at 15:56 IST. Source repository: `1tmani/selene-ethereal-butterfly-space
 - Updated durable operating state and this run report. No secrets or customer personal data recorded.
 
 ## Ranked queue / next retry
-1. Verify Vercel deployment `dpl_GxhXbSxdMSAzru8tCNRbUKUW9MPZ` reaches READY, then verify www homepage and `/vault.html`; retry only if deployment fails.
+1. Verify the latest documentation/state-only deployment queue settles; the homepage H1/H2 change itself is already READY on the www production alias. Recheck `/vault.html` in the next sentinel.
 2. Resolve apex/www routing only after explicit owner approval; do not change DNS.
 3. Review new D2C signals for a verified marketing/ecommerce contact that matches Selene's offer before qualifying or outreach.
 4. Verify FundedSquad personal referral URL in its portal/provider confirmation; keep unverified until then.
