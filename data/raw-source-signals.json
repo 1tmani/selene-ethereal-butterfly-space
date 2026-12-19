@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T08:41:20.105Z",
+  "updated_at": "2026-12-19T08:26:41.665Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -1641,6 +1641,90 @@
       "direct_source": false,
       "source_published_at": "2026-01-05T08:00:00.000Z",
       "description": "Global Retail Brands Planning India Debut in 2026 &nbsp;&nbsp; India Retailing",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "MSG91",
+      "title": "MSG91 expands into e-commerce, showcases Shopify checkout solution for D2C brands - ANI News",
+      "publisher": "ANI News",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUHg0Tzk5SWVUTVFNRkJWU21jdURQQkcyb2VzbEptU1B1YkJXLXotVnJ4eGlFeERFVG5sTEd5S2xrTXN2anV1VUM4WFM0eUtTYVp5TUVwcWpLVWNsUlM0aHBfbkJnT2hHN0NHOEpuX0JycjNJeDJNMWRHWFJWQkVRVnBhRnhwY01fWjRFZTRFdmc5djVReUV0b2JzVDZSSWlrbHQ4QUtMXzNtOVBaS0V4bmlsVDZxQ3RaZjdCR1R1LVdaQVZic1lTOXZwQ1U?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-09-21T07:00:00.000Z",
+      "description": "MSG91 expands into e-commerce, showcases Shopify checkout solution for D2C brands &nbsp;&nbsp; ANI News",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "B2B Ecommerce: Models, Trends, and Strategy (2026) - Shopify",
+      "publisher": "Shopify",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZRnhpejFQUll6TlVoSGJjaTFZRnBtZTFXZGIxQXVLXzlUQi1SaTNQR013RjFyQU9pTEl1X2lzQ2dtQm5SWDdyblU2SkY0SDhJNW5qYWJBaVdVZ2lZQTYxbm5icmxDTEE?oc=5",
+      "direct_source": false,
+      "source_published_at": "2024-02-23T01:30:26.000Z",
+      "description": "B2B Ecommerce: Models, Trends, and Strategy (2026) &nbsp;&nbsp; Shopify",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "B2B Ecommerce Website Development: 2026 Guide - Shopify",
+      "publisher": "Shopify",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQmd0MXl0UXNpS25qSEV4V3RwYW1XUUNpa3luM3g5U2t3MFFsWGJGRTVrMDZpN1loeHJLQlJDdHZEMWoyWHVOeFlpOHVWRDNCNmVTVDJxbExRSEdYOVI0LVRyV2VGTElSZVNGdkcxZDljX2RkT29CQTB4SExRbENPTkxB?oc=5",
+      "direct_source": false,
+      "source_published_at": "2024-10-08T22:51:13.000Z",
+      "description": "B2B Ecommerce Website Development: 2026 Guide &nbsp;&nbsp; Shopify",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Amazon India investment: Why Jeff Bezos’ company is betting billions on AI, cloud and e-commerce",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://brandequity.economictimes.indiatimes.com/news/business-of-brands/amazon-india-investment-why-jeff-bezos-company-is-betting-billions-on-ai-cloud-and-e-commerce/134500311",
+      "direct_source": true,
+      "source_published_at": "2026-09-26T03:26:00.000Z",
+      "description": "Amazon plans to invest USD 48 billion in India between 2026 and 2030, with more than USD 21 billion earmarked for AI and cloud infrastructure. The company is also expanding its e-commerce, fulfilment ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Vijay Deverakonda-backed Unhype sells 75,000 skincare units in two months, launches third routine - ET Retail",
+      "publisher": "ET Retail",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRTZvM1dJam8yY09IVXdIR01qaFZLQUpZNUFKdHZibTBzamsxUDhUcGRBVFN6WjU1SlNfUlg3WFlheFdwbE5ZNzVucElfaDRQTUJqdVJQU1lpSzVYY1VnZHV0Y0pvRlBKZ01BUXgyU3ZaT29UbVJvejh5RE1QTU0wYzBQUnRvQTUtdF9IeHk4U1NWODAzQzlxRkZ4WThZQUw2ZWU3bDZqTXY0c0Rhc0NadWpyUjctN1hrdGFHSV9XVlhqNnFfTUNrRzFkdGVCMnRBejFPdEFaRzZkSnowN0xqRThEa0k0MVJkYlJuNGZFS2RBYWNkUjR3M25jUG80Y2psa3fSAYcCQVVfeXFMTm5MWktBZWRJTTIyU19pWG1OeVR0MGZNYlo4N1lvOXVybjdkQkZDZldZeW9BMUZOVmVCczIxa05FUzFNZ0VJQ25GR0s5ZmdRMElUend2dUNkbUd2LWFtRG5VbVc5TGhZelJ0X2JlcGxUY0k3WEpZTnZ4cDZfZnNOTS1kelo3WWZrVmNMUVpGMVMyM3NYUEFIaUJMY1hnQTNxc1pBc3htVlQxcmEtaUdKb3VYVVQ1emtjcGptU0FYaF9tSHlzcElDYUZHUkpudXRfcTcySkluY0hTQUR4a2I4RzdOYkdOQTZKR0xBWktVbXdnWUtfaDRpTkdINXZaQTVZMzB3bnU1UUU?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-18T05:36:00.000Z",
+      "description": "Vijay Deverakonda-backed Unhype sells 75,000 skincare units in two months, launches third routine &nbsp;&nbsp; ET Retail",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Meezaan Jafri Ventures into Men's Jewellery with Zi Men - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa1R0WkdPSnZKX05fbm1wajhJYUNKYVR3WUVOU2lkeHRNQnVvRzdKNDZWN3NpSjhGbkpHMGx1T0hhN0U1QTE1R0h5YmJHMnU4dndYQjJnMkxCTlJnVkRZMXZ2elZlNEFLczAwV1BRNDJwQjN4OGhsZC15eTF2U2FTc1lSZ2NuUzA?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-18T10:31:41.000Z",
+      "description": "Meezaan Jafri Ventures into Men's Jewellery with Zi Men &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Jaipur Kurti",
+      "title": "Jaipur Kurti Opens Fifth Store In October, Advances Project 50 Retail Expansion - IFAB MEDIA",
+      "publisher": "IFAB MEDIA",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JZkNwejB0a2lXc3RjUUxnMUZNZjhYa0VNYm9oV1d4VWlaQmtUNGNtekJJN0ZzS21vNDhOLTB3YjVJcWkxTUgwd2REUU5PTjJLS281ai1IVzdVc0VOYWtpQnAwZ1hQdw?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-10-26T10:08:04.000Z",
+      "description": "Jaipur Kurti Opens Fifth Store In October, Advances Project 50 Retail Expansion &nbsp;&nbsp; IFAB MEDIA",
       "signal_quality": "raw_unverified"
     }
   ],
