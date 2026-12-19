@@ -65,7 +65,8 @@
       "brand": "FundedSquad",
       "status": "application accepted; personal link unverified",
       "personal_link": false,
-      "gaps": "Stored candidate URL removed from public ledger until dashboard or provider confirms; India eligibility and dashboard payout minimum/method still unconfirmed"
+      "gaps": "Personal referral URL unverified; India eligibility and payout method/minimum still unconfirmed.",
+      "commission_update_2026_12_17": "Platinum 15% first / 12% repeat; Gold 12% / 10%; Silver 10% / 8%; Bronze 8% all purchases. Monthly payments 1st–5th for previous month. Provider email 16 Dec 2026."
     },
     {
       "brand": "FundingTraders",
@@ -282,8 +283,8 @@
     "source_commit_before_run": "5d806c3924a964f46b5db292406ab681e4a35597",
     "website_commit": "332110c5da50b046e403c6337483e801577379de",
     "website_change": "Changed the secondary homepage h1 to h2 to retain a single primary page heading; production verification pending.",
-    "deployment_id": "dpl_GxhXbSxdMSAzru8tCNRbUKUW9MPZ",
-    "deployment_status_at_check": "INITIALIZING",
+    "deployment_id": "dpl_4EmNhk61FfkpURn6CuyBBXcTVxkG",
+    "deployment_status_at_check": "READY",
     "lead_pipeline_counts": {
       "total": 71,
       "researched": 50,
@@ -308,9 +309,17 @@
     ],
     "blockers": [
       "www and apex domains serve different projects/content; owner approval required before any domain change.",
-      "No Search Console/Search Analytics connector evidence available; site event table exists but counts do not establish unique visitors or conversions.",
-      "Vercel deployment was still INITIALIZING at final check; verify READY and public route before claiming deployment."
-    ]
+      "No Search Console/Search Analytics connector evidence available; site event table exists but counts do not establish unique visitors or conversions."
+    ],
+    "deployment_alias": "www.seleneetherealbutterfly.space",
+    "website_commit_verified": true,
+    "workflow": {
+      "name": "Selene Autonomous Ops Sentinel",
+      "run_id": 50476266428,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "next_retry": "Verify the queued documentation-only deployment, keep the www/apex routing mismatch unchanged, and pursue an appropriate verified D2C contact plus FundedSquad personal URL."
   },
   "latest_recovery": {
     "date": "2026-12-06",
