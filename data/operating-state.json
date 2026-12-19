@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -278,67 +278,39 @@
     }
   ],
   "last_run": {
-    "date": "2026-12-17",
-    "report": "data/affiliate-inbox-run-2026-12-17.md",
-    "latest_commit_before_run": "827b279e03d56ae9ae0dbc565a2e43fc1e4d88c0",
-    "inbox": {
-      "confirmed_messages_sent": 1,
-      "sent_message_ids": [
-        "1a28221cc51ccf7b"
-      ],
-      "thread_ids": [
-        "1a25efc66807420b"
-      ],
-      "incoming_partner_updates": [
-        "AIFO confirms India eligibility, 30% headline, 10% discount and $100 minimum; missing attribution/payout rails/timing/promotion rules and applicable tier",
-        "FundedSquad announces revised tiered commission and monthly payment dates effective 17 Dec"
-      ],
-      "customer_replies_needing_action": 0,
-      "bounces": 0,
-      "waitlist_marketing_sent": false
+    "checked_at": "2026-12-19T15:56:51+05:30",
+    "source_commit_before_run": "5d806c3924a964f46b5db292406ab681e4a35597",
+    "website_commit": "332110c5da50b046e403c6337483e801577379de",
+    "website_change": "Changed the secondary homepage h1 to h2 to retain a single primary page heading; production verification pending.",
+    "deployment_id": "dpl_GxhXbSxdMSAzru8tCNRbUKUW9MPZ",
+    "deployment_status_at_check": "INITIALIZING",
+    "lead_pipeline_counts": {
+      "total": 71,
+      "researched": 50,
+      "contacted": 10,
+      "drafted": 7,
+      "replied": 4
     },
-    "research": {
-      "new_prospect": "SOLARA / Win The Buy Box Private Limited",
-      "prospect_id": "5ca7ede1-551b-4e44-88c5-e0046497f161",
-      "status": "researched",
-      "outreach_sent": false,
-      "source_url": "https://www.faeringcapital.com/solara-raises-27-million-funding-from-faering-capital",
-      "official_contact": "rafi.ahmed@solara.in"
-    },
-    "supabase": {
-      "prospects": 71,
-      "partner_leads": 0,
-      "outreach": 18,
-      "affiliate_links": 14,
-      "site_events": 38,
-      "vault_orders": 0
-    },
-    "monitors": {
-      "runs": 4,
-      "results_each": 10,
-      "status": "HTTP 200"
-    },
-    "wallet": {
-      "usd": 1.326,
-      "auto_reload": "unconfigured",
-      "paid_research_used": false
-    },
-    "website": {
-      "www_home_vault_business": "fetched successfully",
-      "vault_paid_report": "paused",
-      "known_copy_issues": [
-        "AquaFunded card requires attribution/checkout status correction",
-        "FundedSquad card requires revised commission and eligibility status",
-        "AWeber business card should not imply usable India payout route"
-      ],
-      "apex_www_mismatch": "existing ops report warning; no DNS changes"
-    },
-    "revenue": {
-      "new_verified_customers": 0,
-      "new_verified_revenue_usd": 0,
-      "affiliate_commissions_usd": 0,
-      "vault_orders": 0
-    }
+    "orders": 0,
+    "trading_accounts": 0,
+    "payout_requests": 0,
+    "referral_events": 0,
+    "affiliate_links": 19,
+    "partner_leads": 0,
+    "site_events": 38,
+    "prospect_discovery": "SAMMMM signal found 2026-12-19; not qualified for outreach because public contact route is not an appropriate fit for Selene's current service offer. No email sent.",
+    "affiliate_update": "FundedSquad commission schedule revised effective 2026-12-17: Platinum 15% first/12% repeat; Gold 12%/10%; Silver 10%/8%; Bronze 8% all purchases. Personal referral URL remains unverified; not promoted.",
+    "tinyfish_monitor_run_ids": [
+      "6e113604-8a27-436e-ad9e-1874f70ee99a",
+      "e77927e8-dae2-472f-92cd-5caa99809b6a",
+      "63972c24-2560-45eb-b19e-a2404cccb174",
+      "49aea5b5-e1b5-4b2b-a5a2-53210cdf98fe"
+    ],
+    "blockers": [
+      "www and apex domains serve different projects/content; owner approval required before any domain change.",
+      "No Search Console/Search Analytics connector evidence available; site event table exists but counts do not establish unique visitors or conversions.",
+      "Vercel deployment was still INITIALIZING at final check; verify READY and public route before claiming deployment."
+    ]
   },
   "latest_recovery": {
     "date": "2026-12-06",
