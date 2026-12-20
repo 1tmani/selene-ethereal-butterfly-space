@@ -225,11 +225,11 @@
     "tinyfish_monitor_count": 4
   },
   "pipeline_snapshot": {
-    "prospects": 71,
+    "prospects": 72,
     "partner_applications": 0,
-    "affiliate_links": 14,
+    "affiliate_links": 19,
     "vault_orders": 0,
-    "site_events": 38,
+    "site_events": 44,
     "site_events_are_not_unique_visitors": true,
     "outreach": 18
   },
@@ -279,47 +279,30 @@
     }
   ],
   "last_run": {
-    "checked_at": "2026-12-19T15:56:51+05:30",
-    "source_commit_before_run": "5d806c3924a964f46b5db292406ab681e4a35597",
-    "website_commit": "332110c5da50b046e403c6337483e801577379de",
-    "website_change": "Changed the secondary homepage h1 to h2 to retain a single primary page heading; production verification pending.",
-    "deployment_id": "dpl_4EmNhk61FfkpURn6CuyBBXcTVxkG",
-    "deployment_status_at_check": "READY",
-    "lead_pipeline_counts": {
-      "total": 71,
-      "researched": 50,
-      "contacted": 10,
-      "drafted": 7,
-      "replied": 4
+    "checked_at": "2026-12-20T15:05:52+05:30",
+    "source_commit_before_run": "b8cc63daab5c0031b173f4868a7eb5dc60440e8d",
+    "website_status": "www homepage and /vault.html, robots.txt and sitemap.xml HTTP 200; latest production deployment READY; no runtime errors in last 7 days.",
+    "website_commit": "e088ab7cf04ed697d783c3436c459907810337f6",
+    "deployment_id": "dpl_EZynVwvh8HPja8nsa5QHuW5wLqFw",
+    "deployment_status": "READY",
+    "seo_status": "robots and sitemap accessible; sitemap lists 11 URLs; Search Console performance data unavailable.",
+    "customer_research": "Basil added to local fallback as researched_unqualified; public founder email is for hiring, not commercial consent; no outreach sent.",
+    "affiliate_status": "FundedSquad commission schedule effective 17 Dec recorded; personal URL and India payout terms remain unverified; no promotion.",
+    "automation_status": "Four existing TinyFish monitors active; wallet USD 1.116; auto-reload unconfigured; no paid research used.",
+    "supabase_snapshot": {
+      "prospects": 72,
+      "outreach": 18,
+      "affiliate_links": 19,
+      "partner_leads": 0,
+      "site_events": 44,
+      "vault_orders": 0
     },
-    "orders": 0,
-    "trading_accounts": 0,
-    "payout_requests": 0,
-    "referral_events": 0,
-    "affiliate_links": 19,
-    "partner_leads": 0,
-    "site_events": 38,
-    "prospect_discovery": "SAMMMM signal found 2026-12-19; not qualified for outreach because public contact route is not an appropriate fit for Selene's current service offer. No email sent.",
-    "affiliate_update": "FundedSquad commission schedule revised effective 2026-12-17: Platinum 15% first/12% repeat; Gold 12%/10%; Silver 10%/8%; Bronze 8% all purchases. Personal referral URL remains unverified; not promoted.",
-    "tinyfish_monitor_run_ids": [
-      "6e113604-8a27-436e-ad9e-1874f70ee99a",
-      "e77927e8-dae2-472f-92cd-5caa99809b6a",
-      "63972c24-2560-45eb-b19e-a2404cccb174",
-      "49aea5b5-e1b5-4b2b-a5a2-53210cdf98fe"
-    ],
     "blockers": [
-      "www and apex domains serve different projects/content; owner approval required before any domain change.",
-      "No Search Console/Search Analytics connector evidence available; site event table exists but counts do not establish unique visitors or conversions."
+      "Search Console integration unavailable",
+      "FundedSquad personal tracking URL and India payout method/minimum unconfirmed",
+      "Apex/www content routing differs; owner approval required"
     ],
-    "deployment_alias": "www.seleneetherealbutterfly.space",
-    "website_commit_verified": true,
-    "workflow": {
-      "name": "Selene Autonomous Ops Sentinel",
-      "run_id": 50476266428,
-      "status": "completed",
-      "conclusion": "success"
-    },
-    "next_retry": "Verify the queued documentation-only deployment, keep the www/apex routing mismatch unchanged, and pursue an appropriate verified D2C contact plus FundedSquad personal URL."
+    "next_retry": "Next run: inspect partner replies, latest deployment, monitor reports and pipeline deduplication."
   },
   "latest_recovery": {
     "date": "2026-12-06",
