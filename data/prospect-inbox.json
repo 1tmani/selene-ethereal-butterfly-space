@@ -33,6 +33,23 @@
       "contact_note": "Official investor-relations page identifies Cremetech Tailored Foods Private Limited and contact@cremecastle.in for statutory/investor queries. Not treated as marketing consent or a verified growth contact. No email sent.",
       "deduplication": "Checked public.selene_prospect_pipeline by company name; no Creme Castle record found.",
       "next_step": "Identify an appropriate brand/growth contact before qualification or outreach."
+    },
+    {
+      "company_name": "Basil (YourBasil)",
+      "category": "D2C kids' lifestyle / ecommerce",
+      "status": "researched_unqualified",
+      "signal": "Raised INR 60 crore Series A on 9 Dec 2026; plans expansion across school essentials, product design, supply chain, D2C, marketplaces, quick commerce and offline channels.",
+      "signal_date": "2026-12-09",
+      "source_urls": [
+        "https://www.vertexventures.sg/news/kids-lifestyle-brand-basil-raises-inr-60-crores-series-a-led-by-vertex-ventures-sea-india/",
+        "https://www.vertexventures.sg/projects/basil/",
+        "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%E2%82%B960-cr-to-expand-into-new-categories/"
+      ],
+      "official_domain": "https://yourbasil.com/",
+      "official_contact_route": "https://www.linkedin.com/in/r-harini/",
+      "contact_note": "Public founder hiring posts list harini@yourbasil.com for role applications. This is purpose-specific, not commercial outreach consent. Do not use for sales outreach.",
+      "deduplication": "Supabase contains 72 prospect rows; exact Basil-name match not separately confirmed. Kept in local fallback as unqualified to avoid database mutation.",
+      "next_step": "Find a suitable commercial partnerships/ecommerce contact; do not email hiring address for sales."
     }
   ],
   "note": "Only named companies with direct source URLs, recent actionable signals and deduplication checks belong here. Raw RSS items belong in raw-source-signals.json."
