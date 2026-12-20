@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T08:26:41.665Z",
+  "updated_at": "2026-12-20T08:41:05.204Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -1725,6 +1725,42 @@
       "direct_source": false,
       "source_published_at": "2026-10-26T10:08:04.000Z",
       "description": "Jaipur Kurti Opens Fifth Store In October, Advances Project 50 Retail Expansion &nbsp;&nbsp; IFAB MEDIA",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_software_buyer",
+      "company_candidate": null,
+      "title": "Trade Tech Solutions Supports the Launch of 15 Perpetual Prop Firms Amid Growing Market Demand",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.reuters.com/press-releases/trade-tech-solutions-15-perpetual-prop-firms-launch-2026-12-17/",
+      "direct_source": true,
+      "source_published_at": "2026-12-17T06:09:00.000Z",
+      "description": "The prop trading technology provider is supporting a growing number of established and emerging firms entering the perpetuals market ahead of 2027 ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Nat Habit",
+      "title": "D2C brand Nat Habit raises ₹142 cr to scale offline expansion",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.msn.com/en-in/lifestyle/other/d2c-brand-nat-habit-raises-142-cr-to-scale-offline-expansion/ar-AA2dXlH7",
+      "direct_source": true,
+      "source_published_at": "2026-10-10T03:32:00.000Z",
+      "description": "D2C personal care brand Nat Habit has raised ₹142 Cr (around $14.7 Mn) in an all-primary Series C funding round led by Trident Growth Partners to expand its distribution, product portfolio, and ...",
+      "signal_quality": "candidate"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Theorem Invites Shopify Brands to Join Founding Partner Program for Upward",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.morningstar.com/news/business-wire/20261104087401/theorem-invites-shopify-brands-to-join-founding-partner-program-for-upward",
+      "direct_source": true,
+      "source_published_at": "2026-11-03T22:00:00.000Z",
+      "description": "Brands selected for the 90-day program will receive free access to Upward to improve and close their storefront conversion gap Theorem, a digital marketing solutions provider, today announced the ...",
       "signal_quality": "raw_unverified"
     }
   ],
