@@ -1,9 +1,9 @@
 # Selene Prop Intelligence daily monitor
 
-Checked: 2026-12-20T08:45+00:00 UTC
+Checked: 2026-12-21T09:41+00:00 UTC
 
 - Official firm homepages reachable: **11/15** (reachability only)
-- New discovery leads: **8** (unverified; review required)
+- New discovery leads: **6** (unverified; review required)
 
 ## Official source checks
 - [OK] [BrightFunded](https://brightfunded.com/) — HTTP 200
@@ -23,13 +23,11 @@ Checked: 2026-12-20T08:45+00:00 UTC
 - [OK] [Topstep](https://www.topstep.com/) — HTTP 200
 
 ## New unverified leads
-- [OneFunded Prop Firm Review](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2795bc25924655b01466594e75120a&url=https%3a%2f%2fcryptoslate.com%2fprop-firms%2fonefunded-review%2f&c=12076179121292165677&mkt=en-us) — Wed, 19 Aug 2026 02:48:00 GMT — UNVERIFIED
-- [Trading With Someone Else’s Money? Understanding How Free Funded Account Challenges Work](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2795bc25924655b01466594e75120a&url=https%3a%2f%2fwww.msn.com%2fen-ae%2fnews%2fother%2ftrading-with-someone-else-s-money-understanding-how-free-funded-account-challenges-work%2far-AA2jx1Ja&c=8912503652998783160&mkt=en-us) — Mon, 14 Dec 2026 08:51:15 GMT — UNVERIFIED
-- [Best Crypto Prop Firms of 2026: Top Funded Trader Programs Reviewed](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2795bdd7624ee49dc8269514939fd3&url=https%3a%2f%2fwww.bitcoin.com%2ftrading%2fprop-trading%2f&c=14791467966180872881&mkt=en-us) — Thu, 08 Oct 2026 05:47:00 GMT — UNVERIFIED
-- [PropFirmTrend Opens 2026 Prop Firm Awards Voting and Relaunches Its Comparison Platform](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2795bdd7624ee49dc8269514939fd3&url=https%3a%2f%2fmarkets.businessinsider.com%2fnews%2fcurrencies%2fpropfirmtrend-opens-2026-prop-firm-awards-voting-and-relaunches-its-comparison-platform-1036795602&c=8725575189179773165&mkt=en-us) — Tue, 24 Nov 2026 05:00:00 GMT — UNVERIFIED
-- [FundedFast Completes First Free Trading Championship on Its Proprietary App, Opens December Round](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2795bdd7624ee49dc8269514939fd3&url=https%3a%2f%2fmarkets.businessinsider.com%2fnews-release%2f2026%2f12%2f07%2f3416761%2f0%2fen%2ffundedfast-completes-first-free-trading-championship-on-its-proprietary-app-opens-december-round-iyk2ye&c=16179519948717804216&mkt=en-us) — Mon, 07 Dec 2026 09:34:00 GMT — UNVERIFIED
-- [FundedTrading named Best Prop Firm Comparison Platform at London Prop Trading Expo Awards 2026](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2795bdd7624ee49dc8269514939fd3&url=https%3a%2f%2fwww.wboc.com%2fonline_features%2fpress_releases%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2farticle_68d4d4f9-75b4-5417-9903-812ae0d1ddf2.html&c=14528062533018351422&mkt=en-us) — Wed, 11 Nov 2026 18:25:00 GMT — UNVERIFIED
-- [Prop Firm Match New CEO Kathy Lien Says Sales “Won’t Play a Role” in New Rankings](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2795bdd7624ee49dc8269514939fd3&url=https%3a%2f%2fwww.financemagnates.com%2fforex%2fprop-firm-match-new-ceo-kathy-lien-says-sales-wont-play-a-role-in-new-rankings%2f&c=1719112254051352304&mkt=en-us) — Wed, 16 Dec 2026 04:20:00 GMT — UNVERIFIED
-- [FundedTrading named Best Prop Firm Comparison Platform at London Prop Trading Expo Awards 2026](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2795bdd7624ee49dc8269514939fd3&url=https%3a%2f%2fwww.usatoday.com%2fpress-release%2fstory%2f57210%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2f&c=10536704998034293484&mkt=en-us) — Tue, 10 Nov 2026 16:00:00 GMT — UNVERIFIED
+- [Trading with someone else’s money? Understanding how free funded account challenges work](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28f46bdd1349c5a5343f3385c62c59&url=https%3a%2f%2fwww.msn.com%2fen-ae%2fnews%2fother%2ftrading-with-someone-else-s-money-understanding-how-free-funded-account-challenges-work%2far-AA2jx1Ja&c=8912503652998783160&mkt=en-ca) — Mon, 14 Dec 2026 08:51:15 GMT — UNVERIFIED
+- [FundedNext Review](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28f46b38e34a68b75c7f74b03360eb&url=https%3a%2f%2fcryptoslate.com%2fprop-firms%2ffundednext-review%2f&c=13903837076043308091&mkt=en-ca) — Fri, 14 Aug 2026 13:15:00 GMT — UNVERIFIED
+- [Best Funded Trading Programs for Traders in India](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28f46b38e34a68b75c7f74b03360eb&url=https%3a%2f%2fsmestreet.in%2fcrypto-blockchain%2fbest-funded-trading-programs-for-traders-in-india-12878507&c=10307830536269851834&mkt=en-ca) — Tue, 08 Dec 2026 09:45:00 GMT — UNVERIFIED
+- [FundedFast Completes First Free Trading Championship on Its Proprietary App, Opens December Round](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28f46c3b9b4611a786ec2a249d6085&url=https%3a%2f%2fwww.theglobeandmail.com%2finvesting%2fmarkets%2fcommodities%2fISU22%2fpressreleases%2f9172792%2ffundedfast-completes-first-free-trading-championship-on-its-proprietary-app-opens-december-round%2f&c=1537910701416231398&mkt=en-ca) — Mon, 07 Dec 2026 13:00:00 GMT — UNVERIFIED
+- [FundedTrading named Best Prop Firm Comparison Platform at London Prop Trading Expo Awards 2026](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28f46c3b9b4611a786ec2a249d6085&url=https%3a%2f%2fwww.wboc.com%2fonline_features%2fpress_releases%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2farticle_68d4d4f9-75b4-5417-9903-812ae0d1ddf2.html&c=14528062533018351422&mkt=en-ca) — Wed, 11 Nov 2026 18:25:00 GMT — UNVERIFIED
+- [Liquidity Arena 2026 Enters Dual-Track Main Competition on September 9, Bringing AI Agents and Professional Quant Traders Into One Live Trading Arena](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28f46c3b9b4611a786ec2a249d6085&url=https%3a%2f%2fbeincrypto.com%2fliquidity-arena-2026-dual-track-main-competition%2f&c=119670384418487414&mkt=en-ca) — Wed, 09 Sep 2026 00:57:00 GMT — UNVERIFIED
 
 No registrations, purchases, deposits, trading, or automatic changes to published offer rules are performed.
