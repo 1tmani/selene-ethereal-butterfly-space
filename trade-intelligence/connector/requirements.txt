@@ -1,0 +1,2 @@
+MetaTrader5==5.0.5430
+requests==2.32.3
