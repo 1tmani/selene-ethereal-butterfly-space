@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-21",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -279,30 +279,22 @@
     }
   ],
   "last_run": {
-    "checked_at": "2026-12-20T15:05:52+05:30",
-    "source_commit_before_run": "b8cc63daab5c0031b173f4868a7eb5dc60440e8d",
-    "website_status": "www homepage and /vault.html, robots.txt and sitemap.xml HTTP 200; latest production deployment READY; no runtime errors in last 7 days.",
-    "website_commit": "e088ab7cf04ed697d783c3436c459907810337f6",
-    "deployment_id": "dpl_EZynVwvh8HPja8nsa5QHuW5wLqFw",
-    "deployment_status": "READY",
-    "seo_status": "robots and sitemap accessible; sitemap lists 11 URLs; Search Console performance data unavailable.",
-    "customer_research": "Basil added to local fallback as researched_unqualified; public founder email is for hiring, not commercial consent; no outreach sent.",
-    "affiliate_status": "FundedSquad commission schedule effective 17 Dec recorded; personal URL and India payout terms remain unverified; no promotion.",
-    "automation_status": "Four existing TinyFish monitors active; wallet USD 1.116; auto-reload unconfigured; no paid research used.",
-    "supabase_snapshot": {
-      "prospects": 72,
-      "outreach": 18,
-      "affiliate_links": 19,
-      "partner_leads": 0,
-      "site_events": 44,
-      "vault_orders": 0
-    },
+    "checked_at": "2026-12-21T09:18:11+05:30",
+    "source_commit_before_run": "b2af6b6f07f37146a0cf88ab47eff83058f32d3a",
+    "website_status": "www homepage and /vault.html fetched successfully; Vault paid checkout explicitly paused; no deployment performed",
+    "customer_research": "D2C monitor surfaced Tuco Kids coverage but no official growth contact/corroboration; no new prospect record",
+    "affiliate_status": "AIFO no new response after 17 Dec clarification; AquaFunded 18 Dec messages are promotional only; no new approvals/links",
+    "automation_status": "four existing TinyFish monitors returned HTTP 200 / 10 results each; monitor checks cost USD 0.020; wallet not rechecked; auto-reload unconfigured",
+    "site_events_or_revenue": "No customer order or revenue claimed",
     "blockers": [
-      "Search Console integration unavailable",
-      "FundedSquad personal tracking URL and India payout method/minimum unconfirmed",
-      "Apex/www content routing differs; owner approval required"
-    ],
-    "next_retry": "Next run: inspect partner replies, latest deployment, monitor reports and pipeline deduplication."
+      "BrightFunded one-claim/no-active-account restriction; exact XAUUSD symbol and India eligibility unresolved",
+      "AIFO written commission/attribution/payout reconciliation pending",
+      "AquaFunded attribution and usable checkout pending",
+      "SEQUIANT binding online terms require owner approval",
+      "FundedSquad/AWeber India payout and tracking unresolved",
+      "Apex/www content routing mismatch requires owner approval",
+      "Vault paid checkout paused pending end-to-end verification"
+    ]
   },
   "latest_recovery": {
     "date": "2026-12-06",
@@ -666,24 +658,34 @@
     ]
   },
   "latest_run": {
-    "date": "2026-12-18",
-    "report": "data/daily-run-2026-12-18-free-funding-partner-hunter.md",
-    "starting_commit": "c82a69d5d1c00f3fab16a80d2c5685db6f2ca58d",
-    "free_funding_result": "no_new_qualifying_india_eligible_no_fee_self_paced_MT5_XAUUSD_offer",
+    "date": "2026-12-21",
+    "report": "data/daily-run-2026-12-21-free-funding-partner-hunter.md",
+    "starting_commit": "b2af6b6f07f37146a0cf88ab47eff83058f32d3a",
+    "free_funding_result": "no_new_qualifying_user_available_india_eligible_no_fee_self_paced_MT5_XAUUSD_offer",
     "reviewed_official_offers": [
-      "PropFunding",
-      "Uni Virtual Funding",
-      "QuickFunded",
-      "FundingPips Free Trial",
-      "FTMO Free Trial"
+      "BrightFunded Free $1K",
+      "FTMO Free Trial",
+      "FundedNext Free Trial",
+      "Audacity Capital Free Trial/Competition",
+      "The5ers",
+      "Alpha Capital Group"
     ],
     "monitor_status": "four_existing_monitors_completed_http_200",
-    "tinyfish_wallet_usd": "1.256",
+    "monitor_run_ids": [
+      "a1301bc4-5712-4e72-adf6-fa913a921d1a",
+      "e3dcbb7d-ffc0-47aa-892e-02b22ba6f5e9",
+      "0c00131a-ef22-4edd-972f-3b4d23f77888",
+      "3b1a2e84-ac2b-4eea-8c43-0602814f59fe"
+    ],
+    "tinyfish_monitor_cost_usd": "0.020",
+    "tinyfish_wallet_usd": "not rechecked; last observed USD 1.116 on 2026-12-20",
     "tinyfish_auto_reload": "unconfigured",
-    "site_edits": 0,
+    "site_status": "www homepage and /vault.html fetched successfully; paid Vault checkout remains paused; homepage research timestamp stale at 14 Dec; no edit/deployment",
     "new_partner_approvals": 0,
     "new_outbound_messages": 0,
-    "next_retry": "2026-12-19 AIFO/AquaFunded; 2026-12-20 FundedSquad; authenticated FundingPips portal only"
+    "new_customer_leads_qualified": 0,
+    "vault_orders": 0,
+    "next_retry": "2026-12-23 AIFO/AquaFunded written terms; 2026-12-26 BrightFunded official rules and claim availability; SEQUIANT only after explicit owner approval"
   },
   "last_affiliate_inbox_run": {
     "checked_at": "2026-12-16T09:39:39+05:30",
