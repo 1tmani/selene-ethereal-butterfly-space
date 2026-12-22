@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T09:31:48.234Z",
+  "updated_at": "2026-12-22T09:27:04.480Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -1821,6 +1821,42 @@
       "direct_source": true,
       "source_published_at": "2026-10-08T01:43:00.000Z",
       "description": "This year's TBBD comes with a larger focus on technology, faster fulfilment and the changing way consumers discover and shop for products. The campaign theme, \"Luck Badal Sakta Hai, Yahan Kuch Bhi Ho ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": "Salesforce stock",
+      "title": "Salesforce stock surges 12%: did earnings just kill ‘SaaSpocalypse’ fears? - Invezz",
+      "publisher": "Invezz",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWm0tRlkwckhoSFJnV1VKeUhPMnl3TzBlUzB1RkVWM2xPLV9CRFB3Ym1KV3pZNWtNaGh2Qko1REN1TWF6WTNFaF9tbGJEeEloN3J1OXJLUEZWWVpuTk5KbkZ5MkcxVEJVdkplQU9qRzdYdUhTZEdWZnBpa193N2NxY01Mc24wT0dKVU1zdE56MzZzTnRsVTZ1cGdveHVvWWFmYWdqVTJRNndmaFY3ZF9LMmFTMFpaUQ?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-08-27T07:00:00.000Z",
+      "description": "Salesforce stock surges 12%: did earnings just kill ‘SaaSpocalypse’ fears? &nbsp;&nbsp; Invezz",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": null,
+      "title": "Nexo Returns to U.S. With Crypto Platform, Yield Programs, and Lending - Finance Magnates",
+      "publisher": "Finance Magnates",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR3ZRVXdDcjNuOFlCWTBjNnU5ZWV6OEVoTlhxWDNHcDBDcWt1UUZHNTR6dWc0OUtwQ1JiZkhHVHlRdDdjV3dSTE12VGRaUkJfaTgxN1hTM01jbzF2M2hZaDQtNHJqdTBRWGVvSlV5S0NaUGhZWmE4QUR3OWphTTIyRDlKdldKdlNmSjZWVXowVy1WT1JwLVlEREZCZHdKSnVjQWI4UUlpVmxMLWJOa0w5MVVPNkI?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-02-16T08:00:00.000Z",
+      "description": "Nexo Returns to U.S. With Crypto Platform, Yield Programs, and Lending &nbsp;&nbsp; Finance Magnates",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "GUESS",
+      "title": "GUESS Opens 36th Store in India at The Edition Mall Srinagar - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVpmbHNsS3M0YjNIajAxbzhxZFZ6MWRCN2JXc3F4RFhMeFAtemgwbjBJVnFwSmxFTHpqVlFhVU5uNXZjOXhRSGlLbWpyRi1sbHF6RklvTkhDWXh4ejJTR2RmV3g3NVVjclJGeHFiMEtkVHFPU2h2X2V0ZUhjU3lkbURLYTM1MVBIMUhnaVJJdUk4bm5UcWRuS05YSUdjYnpTWDVFYmdpcDBMU28?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-21T10:58:35.000Z",
+      "description": "GUESS Opens 36th Store in India at The Edition Mall Srinagar &nbsp;&nbsp; Indian Retailer",
       "signal_quality": "raw_unverified"
     }
   ],
