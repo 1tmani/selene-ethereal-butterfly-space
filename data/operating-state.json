@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -844,5 +844,14 @@
       "public_copy_verified": true
     },
     "next_retry": "Wait for outstanding written replies; do not send another follow-up to FundedSquad, AIFO or FundingTraders without a new reason. Check AquaFunded attribution response and FundedSquad portal link."
+  },
+  "latest_run_2026_12_22": {
+    "checked_at": "2026-12-22T09:20:47+05:30",
+    "prop_funding": "No currently verified available no-fee individual funded challenge meeting India, MT5 and XAUUSD. FundingTraders public Try Out article conflicts with prior 6 Dec support reply that it ended; do not count as open. FTMO and Audacity free trials are practice-only. Axi Select requires $500 own funds. Mast starts $49/month subscription when funded.",
+    "partner_reply": "Blueberry Funded declined affiliate application on 2026-12-21 because supplied X profile could not be found and channel lacks active following/measurable reach. No personal tracking URL or approval.",
+    "monitor_runs": "All four existing TinyFish monitors returned HTTP 200 / 10 results. No new qualifying prop offer, affiliate or MT5 integration partner; D2C signals need further contact validation.",
+    "website": "No changes or deployment; no new verified approved offer/link.",
+    "safety": "No paid research, top-up, account creation, challenge purchase, application fee, outreach, form submission, payment/DNS change.",
+    "next_retry": "2026-12-23: verify distinct official MT5 CFD firms; FundingTraders only if direct support clarifies current Try Out status."
   }
 }
