@@ -147,7 +147,7 @@
     "price_usd": 1,
     "payment_chain": "Solana mainnet",
     "payment_status": "deployed_edge_functions_pending_live_end_to_end_test",
-    "website_deployment": "dpl_JWJwrx99EEeRQfkCLBmsQH8ibDVK",
+    "website_deployment": "dpl_EDv5FsSGAASXNW2zdzrZCVDNeCR2",
     "website_deployment_state": "READY",
     "production_alias": "www.seleneetherealbutterfly.space",
     "partner_model": "two_sided_referral_pilot",
@@ -211,7 +211,7 @@
     }
   ],
   "resource_budget": {
-    "tinyfish_wallet_usd": "USD 1.436 observed 2026-12-16T09:46:56Z; auto-reload unconfigured; no top-up.",
+    "tinyfish_wallet_usd": "USD 0.996 observed 2026-12-22T10:20:55Z; auto-reload unconfigured; no top-up.",
     "tinyfish_auto_reload": "off/unconfigured",
     "tinyfish_free_routes": [
       "Hobby Search $0/query",
@@ -229,7 +229,7 @@
     "partner_applications": 0,
     "affiliate_links": 19,
     "vault_orders": 0,
-    "site_events": 44,
+    "site_events": 55,
     "site_events_are_not_unique_visitors": true,
     "outreach": 18
   },
@@ -279,22 +279,23 @@
     }
   ],
   "last_run": {
-    "checked_at": "2026-12-21T09:18:11+05:30",
-    "source_commit_before_run": "b2af6b6f07f37146a0cf88ab47eff83058f32d3a",
-    "website_status": "www homepage and /vault.html fetched successfully; Vault paid checkout explicitly paused; no deployment performed",
-    "customer_research": "D2C monitor surfaced Tuco Kids coverage but no official growth contact/corroboration; no new prospect record",
-    "affiliate_status": "AIFO no new response after 17 Dec clarification; AquaFunded 18 Dec messages are promotional only; no new approvals/links",
-    "automation_status": "four existing TinyFish monitors returned HTTP 200 / 10 results each; monitor checks cost USD 0.020; wallet not rechecked; auto-reload unconfigured",
-    "site_events_or_revenue": "No customer order or revenue claimed",
+    "checked_at": "2026-12-22T15:52:00+05:30",
+    "source_commit_before_run": "02b474a4323ff456124e100524515e5ceee15ed0",
+    "website_status": "www homepage, /vault.html, /sitemap.xml and /robots.txt returned HTTP 200. Production deployment dpl_EDv5FsSGAASXNW2zdzrZCVDNeCR2 is READY from current main commit. Runtime errors: none in last 24h. Added a direct free risk snapshot CTA to the homepage hero and added canonical guide pages to sitemap; owner workspace remains excluded because it is noindex,nofollow.",
+    "customer_research": "72 prospect rows, 18 outreach records. Current D2C candidates SOLARA, Creme Castle and Basil remain unqualified due missing appropriate commercial contacts; Jewelbox official domain surfaced but no verified marketing contact or corroborated funding signal. No new lead inserted and no outreach sent.",
+    "affiliate_status": "AIFO last substantive reply 16 Dec; 17 Dec request for remaining written terms has no reply. AquaFunded confirmed India affiliate eligibility but attribution remains pending and checkout unavailable. SEQUIANT application would require acceptance of online terms; no account or terms accepted. Blueberry Funded declined 21 Dec. FundedSquad personal tracking link remains unverified. No new link promoted.",
+    "automation_status": "Four existing TinyFish monitors remain listed active; latest prop monitor report checked 22 Dec 09:34 UTC. TinyFish wallet USD 0.996, auto-reload unconfigured; no paid TinyFish or Firecrawl action used. Vercel Web Analytics is not enabled; count_pageviews returned web_analytics_not_enabled. Vercel runtime error query returned none in 24h.",
+    "site_events_or_revenue": "Supabase counts: 55 site events (not unique visitors), 0 Vault orders, 0 partner leads. No customer, payment, commission or revenue claim.",
     "blockers": [
-      "BrightFunded one-claim/no-active-account restriction; exact XAUUSD symbol and India eligibility unresolved",
-      "AIFO written commission/attribution/payout reconciliation pending",
-      "AquaFunded attribution and usable checkout pending",
-      "SEQUIANT binding online terms require owner approval",
-      "FundedSquad/AWeber India payout and tracking unresolved",
-      "Apex/www content routing mismatch requires owner approval",
-      "Vault paid checkout paused pending end-to-end verification"
-    ]
+      "Vercel Web Analytics disabled; unique visitors and pageview totals unavailable through Vercel analytics. Supabase site_events count is not a unique-visitor metric.",
+      "AIFO commission attribution window, qualifying basis, payout method/schedule and promotion restrictions remain unconfirmed; public FAQ rate conflicts with email headline.",
+      "AquaFunded attribution window and working checkout destination remain unresolved.",
+      "SEQUIANT application requires ticking online terms; minimum payout visible only after CRM account creation. Owner approval required before acceptance/account creation.",
+      "FundedSquad personal link and India payout terms remain unverified.",
+      "Apex and www still serve different content; no DNS or domain assignment change made.",
+      "Vault paid checkout remains paused pending end-to-end payment and fulfilment test."
+    ],
+    "latest_run_report": "data/daily-run-2026-12-22-revenue-builder.md"
   },
   "latest_recovery": {
     "date": "2026-12-06",
