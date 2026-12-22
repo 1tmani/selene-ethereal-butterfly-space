@@ -13,7 +13,7 @@ Checked: 2026-12-22 15:52 IST
 
 ## Engine A — Website / conversion
 - Added a clear `Open free risk snapshot` CTA to the homepage hero, linking to the existing `/vault.html` browser-side calculator. Existing checkout, account, legal and customer-data flows were not changed.
-- Production deployment already present for the pre-edit main commit. This new source commit will trigger the normal Git-connected production pipeline; deployment verification is pending.
+- Verified live: Vercel deployment `dpl_AWbahnLkrLf73PJYTqJKJwRFCiAV` is READY from commit `85ad963a6114701d4c1ae3d4078d4c185bdf3734`, with `www.seleneetherealbutterfly.space` as production alias. Post-deploy fetches confirmed the homepage CTA, both sitemap additions and `/vault.html` (HTTP 200). A follow-on operations-report-only commit is building; the website change itself is live.
 - The Vault's paid report/checkout remains explicitly paused pending end-to-end payment and fulfilment testing. The free browser-side calculator remains available.
 - Mobile layout uses responsive CSS breakpoints; no pixel/screenshot test was available in this run.
 
@@ -36,7 +36,7 @@ Checked: 2026-12-22 15:52 IST
 
 ## Engine E — Internal automation / resilience
 - Customer-research workflow retains GitHub OIDC ingestion and RSS-first fallback. No new prospect was written because the evidence threshold was not met.
-- Current production deployment succeeded for the previous main commit; this run's commit requires normal deployment verification.
+- Current production deployment for the website change is READY and the public alias has been verified. The Ops Sentinel run for the change completed successfully; the follow-on report-only commit triggered another build.
 - Runtime errors: none reported in the last 24 hours. Vercel Web Analytics remains the exact missing measurement integration.
 - No monitor duplication, wallet top-up, auto-reload, paid browser/agent, Deep Research, FastPass, or Firecrawl enrichment used.
 

@@ -279,9 +279,9 @@
     }
   ],
   "last_run": {
-    "checked_at": "2026-12-22T15:52:00+05:30",
+    "checked_at": "2026-12-22T15:58:00+05:30",
     "source_commit_before_run": "02b474a4323ff456124e100524515e5ceee15ed0",
-    "website_status": "www homepage, /vault.html, /sitemap.xml and /robots.txt returned HTTP 200. Production deployment dpl_EDv5FsSGAASXNW2zdzrZCVDNeCR2 is READY from current main commit. Runtime errors: none in last 24h. Added a direct free risk snapshot CTA to the homepage hero and added canonical guide pages to sitemap; owner workspace remains excluded because it is noindex,nofollow.",
+    "website_status": "Homepage, /vault.html and /sitemap.xml returned HTTP 200 after deployment dpl_AWbahnLkrLf73PJYTqJKJwRFCiAV (READY, commit 85ad963a6114701d4c1ae3d4078d4c185bdf3734). Verified homepage CTA 'Open free risk snapshot' and both new canonical guide URLs in the live sitemap. /robots.txt also returned HTTP 200. Runtime errors: none in the last 24h. A follow-on operations-report-only commit is building; the verified site change is already live.",
     "customer_research": "72 prospect rows, 18 outreach records. Current D2C candidates SOLARA, Creme Castle and Basil remain unqualified due missing appropriate commercial contacts; Jewelbox official domain surfaced but no verified marketing contact or corroborated funding signal. No new lead inserted and no outreach sent.",
     "affiliate_status": "AIFO last substantive reply 16 Dec; 17 Dec request for remaining written terms has no reply. AquaFunded confirmed India affiliate eligibility but attribution remains pending and checkout unavailable. SEQUIANT application would require acceptance of online terms; no account or terms accepted. Blueberry Funded declined 21 Dec. FundedSquad personal tracking link remains unverified. No new link promoted.",
     "automation_status": "Four existing TinyFish monitors remain listed active; latest prop monitor report checked 22 Dec 09:34 UTC. TinyFish wallet USD 0.996, auto-reload unconfigured; no paid TinyFish or Firecrawl action used. Vercel Web Analytics is not enabled; count_pageviews returned web_analytics_not_enabled. Vercel runtime error query returned none in 24h.",
