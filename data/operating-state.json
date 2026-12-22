@@ -853,5 +853,15 @@
     "website": "No changes or deployment; no new verified approved offer/link.",
     "safety": "No paid research, top-up, account creation, challenge purchase, application fee, outreach, form submission, payment/DNS change.",
     "next_retry": "2026-12-23: verify distinct official MT5 CFD firms; FundingTraders only if direct support clarifies current Try Out status."
+  },
+  "latest_affiliate_inbox_reconciliation": {
+    "checked_at": "2026-12-22T09:52:03+05:30",
+    "gmail": "Searched recent inbox, sent, all-mail partner/application terms and provider-specific senders; reviewed drafts. No new genuine customer/SaaS buyer reply requiring a routine response was found. No waitlist outreach sent. Existing Blur India and Match-Prop drafts were left untouched and unsent.",
+    "blueberry_funded": "Direct partner reply on 2026-12-21 declined the affiliate application because the supplied X profile could not be found and the channel lacked active following/measurable reach. The earlier generic welcome email is superseded. No personal URL; database status corrected to rejected on 2026-12-22.",
+    "outreach": "Two same-thread follow-ups were already sent on 2026-12-21 to PropLaunch and Match-Trader; no provider reply was found by this check. No additional outreach sent.",
+    "approved_links": "FTMO Global personal URL remains verified. AquaFunded personal registration URL is verified and India publisher eligibility confirmed, but the checkout destination is unavailable; do not promote until usable checkout route is restored. AWeber tracking redirect drops the referral ID and India PayPal payout eligibility is unconfirmed; do not promote. Blueberry Funded is rejected and has no personal URL.",
+    "supabase_snapshot": "72 prospects, 18 outreach rows, 19 affiliate-link rows, 0 partner leads, 0 Vault orders. Blueberry Funded status reconciled to rejected.",
+    "website": "Vercel notification reports project selene-trade-intelligence deployment at commit f1a9c49 failed because configured Root Directory trade-intelligence does not exist. No project setting changed; public www routing/deployment was not modified.",
+    "next_retry": "Recheck outstanding provider replies and verify any new personal tracking URL directly in provider dashboard/email; fix the separate Vercel Root Directory only after confirming the intended project configuration and explicit owner approval."
   }
 }
