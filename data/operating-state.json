@@ -864,5 +864,44 @@
     "supabase_snapshot": "72 prospects, 18 outreach rows, 19 affiliate-link rows, 0 partner leads, 0 Vault orders. Blueberry Funded status reconciled to rejected.",
     "website": "Vercel notification reports project selene-trade-intelligence deployment at commit f1a9c49 failed because configured Root Directory trade-intelligence does not exist. No project setting changed; public www routing/deployment was not modified.",
     "next_retry": "Recheck outstanding provider replies and verify any new personal tracking URL directly in provider dashboard/email; fix the separate Vercel Root Directory only after confirming the intended project configuration and explicit owner approval."
+  },
+  "latest_free_funding_partner_run_2026_12_23": {
+    "checked_at": "2026-12-23T09:48:03+05:30",
+    "report": "data/free-funding-partner-run-2026-12-23.md",
+    "funding": {
+      "new_qualifying_offer": false,
+      "fundingtraders_tryout": "Official current $1K Try Out page found; existing-user exclusion makes user ineligible. Current public offer supersedes stale 6 Dec closure note for new users. India eligibility and Try Out-specific XAUUSD leverage remain unverified due documentation conflict (1:10 in Try Out article vs 1:20 current markets page).",
+      "brightfunded": "Still advertised, but existing account/one-claim rule makes user ineligible.",
+      "rejected": [
+        "FXIFY monthly leaderboard competition",
+        "Lark Funding: no MT5",
+        "FundedHive: $19 access fee plus funded fee"
+      ]
+    },
+    "partners": {
+      "new_substantive_replies": 0,
+      "blueberry": "Declined 21 Dec; 22 Dec message only asks whether decline was received. No reply sent.",
+      "prop_launch_match_trader": "No new inbound response after 21 Dec follow-ups; do not resend.",
+      "aquafunded": "21 Dec message promotional only; attribution and checkout remain unresolved."
+    },
+    "monitors": {
+      "count": 4,
+      "status": "all HTTP 200; 10 results each"
+    },
+    "tinyfish": {
+      "balance_usd": 0.961,
+      "auto_reload": "unconfigured",
+      "monitor_cost_usd": 0.02,
+      "paid_research": false
+    },
+    "website": {
+      "deployment_id": "dpl_C9m8VAHYN8PWMLUGadzNng4hgGbS",
+      "state": "ERROR",
+      "error": "Root Directory trade-intelligence does not exist",
+      "www_fetch": "failed",
+      "vault_fetch": "failed",
+      "changes_made": false
+    },
+    "next_retry": "Await PropLaunch and Match-Trader replies; Blueberry only after measurable channel growth; FundingTraders India/XAUUSD clarification only if needed; Vercel project root requires owner-approved config review."
   }
 }
