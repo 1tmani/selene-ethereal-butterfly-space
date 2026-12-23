@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T09:00:33.520Z",
+  "updated_at": "2026-12-23T10:52:00Z",
   "records": [
     {
       "company_name": "SOLARA",
@@ -50,6 +50,22 @@
       "contact_note": "Public founder hiring posts list harini@yourbasil.com for role applications. This is purpose-specific, not commercial outreach consent. Do not use for sales outreach.",
       "deduplication": "Supabase contains 72 prospect rows; exact Basil-name match not separately confirmed. Kept in local fallback as unqualified to avoid database mutation.",
       "next_step": "Find a suitable commercial partnerships/ecommerce contact; do not email hiring address for sales."
+    },
+    {
+      "company_name": "Mainrōse",
+      "category": "D2C fragrance-led body care",
+      "status": "researched_unqualified",
+      "signal": "Raised ₹15 crore from Unilever Ventures; reported 22 Dec 2026. The Economic Times describes an owned D2C website and product expansion plans.",
+      "signal_date": "2026-12-22",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/small-biz/entrepreneurship/mainrse-raises-rs-15-crore-from-unilever-ventures/articleshow/136944151.cms",
+        "https://www.indianretailer.com/news/unilever-ventures-invests-rs-15-cr-fragrance-first-brand-mainrose"
+      ],
+      "official_domain": "https://mainrose.in/",
+      "official_contact_route": "https://mainrose.in/pages/b2b",
+      "contact_note": "Official B2B page lists hello@mainrose.in and a business enquiry route. This is a generic wholesale/B2B channel, not a confirmed marketing decision-maker or consent to receive unsolicited marketing. No outreach sent.",
+      "deduplication": "Checked public.selene_prospect_pipeline by lowercased company name on 2026-12-23; zero exact-name matches. Checked local inbox; no Mainrōse/Mainrose record.",
+      "next_step": "Verify whether the B2B contact accepts ecommerce/marketing service enquiries and identify the decision-maker before qualification or outreach."
     }
   ],
   "note": "Only named companies with direct source URLs, recent actionable signals and deduplication checks belong here. Raw RSS items belong in raw-source-signals.json."
