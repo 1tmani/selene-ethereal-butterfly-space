@@ -52,3 +52,11 @@
 - Affiliate: surfaced OctoFunded and general affiliate explainers. OctoFunded remains unapproved; India eligibility and personal referral URL are still unverified. No promotion.
 - Free resources: surfaced public directories and startup-credit aggregators, but no new offer was verified against an official provider page with usable terms. No new resource added.
 - Monitor run IDs: `cf182536-f550-42f9-80b4-6335d89f4343`, `b0658ba9-bb39-4a8a-b863-1e4f76b9fef0`, `6bf1c701-68fb-485a-9bc6-76bbd9b6d675`, `4601a6f0-d25d-41c0-a8fa-1dee4dc122ec`.
+
+## Post-commit deployment verification
+- Vercel deployment `dpl_43LggpouD78E9yqmSx16jTZ63GHy` reached READY for commit `0fcae51e0678f27f35b89469ecf4ba544480b013`. That commit includes the software checklist and Mainrōse inbox record from earlier commits in this run.
+- Public `https://www.seleneetherealbutterfly.space/software.html` returned HTTP 200 and the new seven-check buyer section was present.
+- Public `https://www.seleneetherealbutterfly.space/vault.html` returned HTTP 200; the verified partner section and free-resource cards were present, and paid reports remained clearly paused.
+- The later report-only commit `600f00669dd55db12b4cf963a8ac4bc458e5cc26` was QUEUED at the last Vercel check. It does not change site assets; the website changes themselves are already on the READY deployment above.
+- Runtime error query for the correct Vercel project name returned no runtime errors for the last 24 hours. The first query used an incorrect project ID and returned 403; it was corrected by using the mapped project name.
+- GitHub Selene Autonomous Ops Sentinel run 77 completed successfully after the website commit: https://github.com/1tmani/selene-ethereal-butterfly-space/actions/runs/51308789872
