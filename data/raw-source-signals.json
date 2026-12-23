@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T09:27:04.480Z",
+  "updated_at": "2026-12-23T09:00:33.518Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -1857,6 +1857,150 @@
       "direct_source": false,
       "source_published_at": "2026-12-21T10:58:35.000Z",
       "description": "GUESS Opens 36th Store in India at The Edition Mall Srinagar &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": null,
+      "title": "Palantir stock climbs as Nvidia partnership boosts AI growth outlook - Invezz",
+      "publisher": "Invezz",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTjR2NXljRnVZejJzWENhaTdlWWRSc0hkS3MzUFZDbFlfSllzWERMeS1DcHZ6SFlkVmpveml6OE9yVU4tWnpWVmx5WGhxRURXQ0k3RkJlYWpWcEtva1pXR3A0YWZyNFVJTUlsdkkxMFdObXJLWmJQSl9EcjNuZ2FNY2RWejRabXlJX3MzUHZFY0Rsa0pEeDFpUndId0JobHJOM1lFOW5OUkVaOE0?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-06-29T07:00:00.000Z",
+      "description": "Palantir stock climbs as Nvidia partnership boosts AI growth outlook &nbsp;&nbsp; Invezz",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Open commerce is rewriting the economics of D2C selling in India",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.msn.com/en-in/money/economy/open-commerce-is-rewriting-the-economics-of-d2c-selling-in-india/ar-AA2icLqR",
+      "direct_source": true,
+      "source_published_at": "2026-11-25T03:45:00.000Z",
+      "description": "BENGALURU, November 25, 2026 — India’s D2C e-commerce market is expected to be worth USD 108.8 billion in 2026 and grow to USD 322.1 billion by 2031, according to Mordor Intelligence. But for most of ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Best Ecommerce Agencies Compared (2026) - Shopify",
+      "publisher": "Shopify",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NcEtSMlFqNUNnZWRUaU9xOHZSX3hJNTNlaHJyVjdGdmlUQ3NwRXhoaUNRQUJnVTBHRndmQnhTaE1JRVUyblVzMHQycktRWkdVaHRlZVNWcmZqbFdW?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-01T08:00:00.000Z",
+      "description": "Best Ecommerce Agencies Compared (2026) &nbsp;&nbsp; Shopify",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Global Ecommerce Statistics and Trends (2027) - Shopify",
+      "publisher": "Shopify",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vU2h1UXlaTjEydkhRaThPVDUyVW5ya18weWdnX1hTSlJkcTBYblFMMnlQdjg4SXRpcHRHQUVrNmdVRlpCaE50S1RDUFhfSENnWFhkRU50ZWlXQW9CUlJoZEMtVi1XSDQ0aVp0LXNJMHg1cDRfVmZ6VjFQYzJrdw?oc=5",
+      "direct_source": false,
+      "source_published_at": "2024-02-24T12:31:27.000Z",
+      "description": "Global Ecommerce Statistics and Trends (2027) &nbsp;&nbsp; Shopify",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "D2C Ecommerce Strategy: Framework and Steps (2026) - Shopify",
+      "publisher": "Shopify",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORUFGR050aWNaYmtURWRyOWRXenJlaFktZzZYMngydk1ndlJobXVLZWRxcUZ4Q3lMNVVPd2hfbHgwQmdlUGkxdmJ5YThaaXQxQVdqWXFSMDhJdDFLOGRmRDVWaUxuX2R1SFN3eGJQUmt2bmRydEs1aDNqdGdNTENnVU5sblpEWmtRbW5YeWdFNmw3bDg?oc=5",
+      "direct_source": false,
+      "source_published_at": "2024-02-23T01:56:30.000Z",
+      "description": "D2C Ecommerce Strategy: Framework and Steps (2026) &nbsp;&nbsp; Shopify",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "DTC Brands: Examples and Strategies to Stand Out - Shopify",
+      "publisher": "Shopify",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XUVp6d1Z4U0pYbGVYc0tLM2FFNFRKWHNMSzNtSzRkYVcyTzdyaFA4cDRscjhCeUMwUnJYcnJYaUtwUnhpcm96VURWMnlWc25rZXAybm9qWVJOZTFOdXBqdkdvRQ?oc=5",
+      "direct_source": false,
+      "source_published_at": "2024-02-22T22:24:58.000Z",
+      "description": "DTC Brands: Examples and Strategies to Stand Out &nbsp;&nbsp; Shopify",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "9 Best Beauty Ecommerce Websites (2026) - Shopify",
+      "publisher": "Shopify",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE16Nkl4c2c5aHgtdTVCRUprOHFhX205MVVLSUF2RXNLZ3ItMnR2LWdsUXg2eEpYWGV2VUhZanNRc0R6OXBNamJVRzZoTUs3TTZqM25LX0dTcENPNHFaNEF4d1g4Z3lwc3lWMEpFN3A5WUY5SXEtRUcybFNB?oc=5",
+      "direct_source": false,
+      "source_published_at": "2024-02-22T23:07:05.000Z",
+      "description": "9 Best Beauty Ecommerce Websites (2026) &nbsp;&nbsp; Shopify",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "How To Make Money Online: 23 Ways To Get Started (2027) - Shopify",
+      "publisher": "Shopify",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fM1B4OVJpb1ZKTVlXZHI4dXdiekszd2dnUzJULTBQbEwzUWQxY0ZPNjJrNFVMZGo0cVRmcnNwRktCdUpialZaZy0xbURiQXVaRFlXb2VtcDFDNHVxUXc?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-10T08:00:00.000Z",
+      "description": "How To Make Money Online: 23 Ways To Get Started (2027) &nbsp;&nbsp; Shopify",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "OVS",
+      "title": "OVS targets 7 stores by 2027, eyes 25-40 outlets in 5-7 years; India to be largest subsidiary outside Italy - ET Retail",
+      "publisher": "ET Retail",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNU0s4MUNvZGlrLWppTzB5VGNMX1JaNHdHZE4wQjRMN1ljcmRDN3NONHA5SHpyd2VFR2Via3JOVE5qVVJ3anJEeFJpY1Z1T1MweFVVSVg2eVNnZFJhUktFWWZKY0VETjhDQUM4b043NnJaaTRPcS1pamFRSjZleDU5MHZNZFFySWhqU2VwOGxMWmMwTGlZdjVhLVBJMEhoTTdjSEszOWNiR3BrbzBZemU3RzJyblFkZ2djZjBsNjVSSVdnaDRCbVF0S3MwRGNkNkhWS0JQem9zSU9tYXU1ZFgxdGJUd3phV1BlS2xxbl9KUUlLREVPdjFFbDV6a29kLWNSSWFRMU5ESEh1MnUz0gGSAkFVX3lxTE5SMThyN1lFZl8yR3VpWndIZDVsWkowLTV6eGxUbUROM1VqcUUyQjIycWJfSVlaQVQ5bUp6NU9oalRpa0ZzR2RPWExvNHlOREFBUE94TlpJcjZzZUs4WW41V1kzNnZnbURISXhWd09QWXR6N3NiQmVoOWt4aFdWSDNRU3dLdGpEcy1vVzhZOHFlNDFTVmFiZlpaa0lFam84R1pycFZqMnAtbHZDd1JJaUp5RHlNRXFBek5lZkRsYlZUQ3JIVlZYWlM2dnJqYmc2RHFsRjlvNDVWemk4Sl9VbjhPOV9Lc1NfUEdzMm1QMU9JVHpjZU5WSVdJNktnMUFzRE5tVHpPbGNHby1rcGZCVlNuSnc?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-10-23T07:00:00.000Z",
+      "description": "OVS targets 7 stores by 2027, eyes 25-40 outlets in 5-7 years; India to be largest subsidiary outside Italy &nbsp;&nbsp; ET Retail",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Flipkart-backed super.money",
+      "title": "Flipkart-backed super.money expands into e-commerce with zero-interest instalment marketplace - Storyboard18",
+      "publisher": "Storyboard18",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOSzB0QjhfWnRZVmhpNTJ1YUVVdmF6bVhGS3Q5N09KWDNnQ0d3UEx3bTJ2U0Z6Y0VoTnVCWnExWW5xYVVkNG4yRzdLOTFlbVQtZkh3ZEJ4Zm9RQnczQ195Wlp5MVEzOE1MZ1JhSWNqdkZHTzNYRTJ5Y2d0czBIN1pXR2ZKWE1ScXZvb0dodl9pUjdxTHdzNmFXU1ViV3IzV2pjX3RHNUY4clZ6cE43LUhVbXZ1Sy1GQURVN2h6d3N5akt1LXRnV2pDeE1pVW0taFFXYTQyQjh4ekZySlVhbGxNUGwzV1lyN3p6QVHSAe8BQVVfeXFMTVp6dXVpaWJnM3kzS0FpSlVwa3RwRTdIRHZxX2cyaXRiYkdVSUFYR1kyX1ljWDBYejM1NUhaWTFjMk5XZFJXeFFwd1FkcXhsVG9xOHJlQ3FMWElmS2tyM2oxOEFGampIMWZrV2c3RW94MEhlZkkySmpkdXoycWNQdWNwdFFyQ2RmbFJzQVYtR1piUnNpMmVKV3NKMjA4U3dOeGpCTlRrQzRTZVljNmhjbDY3ajFBX2hLQjR4RU1MTVZJbmduVGlBQXc4b3R4dEM1cUxobkdIVnhnR2xsVzN0Q3lUNFg2dHRrY0YwMmdtY2c?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-08-06T07:00:00.000Z",
+      "description": "Flipkart-backed super.money expands into e-commerce with zero-interest instalment marketplace &nbsp;&nbsp; Storyboard18",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Onida",
+      "title": "Onida Partners Pepperfry to Expand Online Retail Presence - Passionate In Marketing",
+      "publisher": "Passionate In Marketing",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORE1qRzBPQVpidC1Hc2M0U0U4dEw3OG5tTUpjTFJjd1NIZUZjbXZtZ3hEZ2psdnpMa3IxYXhVeHVXcGlrSUNiUVJ2b0VSc0ZqeUxFV0lpdlpWd2RlQU5qU1hnbVBVejI5WGk3N2FJbFIwTmtTRm95WE1WS2xmSHlBZkMtaXNka281Qi00OWtaOUxxZjdwVVVLcWJjMHRxa2hDay05M3pmMmR5NUZVbnhGY3BUNnBpa1F1VDh1Sw?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-08T08:00:00.000Z",
+      "description": "Onida Partners Pepperfry to Expand Online Retail Presence &nbsp;&nbsp; Passionate In Marketing",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Jaipur Kurti",
+      "title": "Jaipur Kurti Opens Fifth Store in October 2026 - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTFpxbEoxbHpXY2tULTQzelBhajVSSFRUNDVtd2Y2SDZFVmFQTGJSQlJib3E2b1R1X1plU0k0dE5NQ0s5QjdETU1VclBwUjNWRUdVM1BtYURBQTVuNzY1OXl1SW1Hb0p2WWJSVDlXU2FMUHJJVW83MkpOTmdnNFlHUGc5c3dlN1gwZEJnQ0lJT0tib1BUVUJ5Umx2R2xKMzdWbHc?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-10-26T07:00:00.000Z",
+      "description": "Jaipur Kurti Opens Fifth Store in October 2026 &nbsp;&nbsp; Indian Retailer",
       "signal_quality": "raw_unverified"
     }
   ],
