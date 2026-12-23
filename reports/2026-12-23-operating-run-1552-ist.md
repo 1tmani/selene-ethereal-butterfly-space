@@ -8,7 +8,7 @@
 - Latest operations report dated 22 Dec showed primary routes reachable, sitemap valid, mobile viewport metadata present, and no runtime issues. Apex and www still serve different content; no DNS changes made.
 - Latest Actions observation: GitHub Pages build/deployment for commit `0290ff6` completed successfully on 23 Dec 09:09 UTC. Workflow-specific scheduled runs need separate review; no new push workflow run was returned for that commit.
 - Supabase aggregate counts: 73 prospects, 18 outreach activity rows, 20 affiliate links, 0 partner leads, 55 site events. Site events are page_view only through 21 Dec; no conversion event evidence yet.
-- Four TinyFish monitors remain active. Wallet observed at USD 0.936 on 23 Dec 10:22 UTC; auto-reload unconfigured. No paid monitor runs, agent steps, top-ups or paid research were triggered.
+- Four TinyFish monitors remain active and were manually checked once during this run at the configured user-authorized USD 0.005/run rate (USD 0.020 total). Wallet was USD 0.936 before the four runs; auto-reload unconfigured. No agent steps, top-ups or paid research were triggered.
 
 ## Engine A — Website / conversion
 - Added a reversible, mobile-responsive buyer due-diligence section to `software.html`: seven concrete checks covering MT5/server coverage, data freshness, rule definitions, breach handling, tenant security, recovery and sandbox proof.
@@ -45,3 +45,10 @@
 - The existing site-event stream does not currently evidence conversion completion.
 - No qualified business contact/consent exists for Mainrōse, so outreach is withheld.
 - No verified new affiliate personal link or complete partner terms were available.
+
+## TinyFish monitor results checked during this run
+- D2C: repeated Mainrōse coverage and a new Zouk Series C funding signal from Entrackr (23 Dec 2026). Mainrōse is already in the local inbox. Zouk's official contact page identifies `online@zouk.co.in` as an order/product support route only, so it is not suitable for unsolicited commercial outreach; no Zouk lead was qualified or contacted.
+- MT5 technology: surfaced ScaleTrade, TeamForce, L7 Prime and related industry material. No new verified partnership offer or public commercial contact with terms suitable for addition to the partner ledger.
+- Affiliate: surfaced OctoFunded and general affiliate explainers. OctoFunded remains unapproved; India eligibility and personal referral URL are still unverified. No promotion.
+- Free resources: surfaced public directories and startup-credit aggregators, but no new offer was verified against an official provider page with usable terms. No new resource added.
+- Monitor run IDs: `cf182536-f550-42f9-80b4-6335d89f4343`, `b0658ba9-bb39-4a8a-b863-1e4f76b9fef0`, `6bf1c701-68fb-485a-9bc6-76bbd9b6d675`, `4601a6f0-d25d-41c0-a8fa-1dee4dc122ec`.
