@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1422">
+<meta name="description" content="Learn how floating profit and loss can affect prop-firm drawdown when limits use equity instead of balance, with a worked $10,000 account example.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://www.seleneetherealbutterfly.space/floating-loss-equity-drawdown-prop-firm.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Floating Loss and Equity Drawdown: How Open Trades Affect Prop Limits">
+<meta property="og:description" content="A clear balance-versus-equity example showing how unrealised losses can reduce remaining drawdown room.">
+<meta property="og:url" content="https://www.seleneetherealbutterfly.space/floating-loss-equity-drawdown-prop-firm.html">
+<meta name="twitter:card" content="summary">
+<title>Floating Loss and Equity Drawdown: Balance vs Equity | Selene</title>
+<style>
+:root{color-scheme:dark;--bg:#090e18;--panel:#111c2c;--line:#2c4059;--text:#f3f6fb;--muted:#aab7c9;--gold:#e6bd70;--cyan:#81c9ff;--green:#70d6ae}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0,#18304a 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.75 Inter,system-ui,sans-serif}.wrap{width:min(900px,92%);margin:auto}.nav{padding:22px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;align-items:center}.brand{font-weight:850;letter-spacing:.12em;color:var(--gold)}a{color:var(--cyan)}.nav a{font-size:13px}.hero{padding:58px 0 34px}.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:800}.hero h1{font:clamp(36px,7vw,62px)/1.06 Georgia,serif;letter-spacing:-.03em;margin:16px 0}.lead{font-size:19px;color:#c2cede;max-width:760px}.meta{font-size:12px;color:var(--muted)}article{padding-bottom:60px}h2{font:31px/1.2 Georgia,serif;margin:40px 0 12px}h3{font-size:19px;margin:24px 0 8px}p,li{color:#c3cede}strong{color:#fff}.panel{background:linear-gradient(145deg,#15253a,#0d1726);border:1px solid var(--line);border-radius:18px;padding:22px;margin:24px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.stat{background:#0a1422;border:1px solid #30445f;border-radius:13px;padding:16px}.stat b{display:block;font:30px Georgia,serif;color:var(--gold)}.stat span{font-size:12px;color:var(--muted)}table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--gold)}.callout{border-left:3px solid var(--gold);padding:12px 16px;background:#171e29;color:#d7dfeb}.cta{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0}.btn{display:inline-block;padding:12px 17px;border-radius:10px;background:linear-gradient(135deg,#e8c77f,#b8873c);color:#161b24;text-decoration:none;font-weight:800}.btn.secondary{background:#111d2e;border:1px solid var(--line);color:#eaf1fb}footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}@media(max-width:640px){.grid{grid-template-columns:1fr}.hero{padding-top:40px}h2{font-size:26px}table{font-size:12px}th,td{padding:8px}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Floating Loss and Equity Drawdown: How Open Trades Affect Prop Limits","description":"An educational guide to balance-based and equity-based drawdown calculations, floating profit and loss, and daily loss floors.","datePublished":"2026-12-24","dateModified":"2026-12-24","author":{"@type":"Organization","name":"Selene Prop Intelligence"},"publisher":{"@type":"Organization","name":"Selene Prop Intelligence"},"mainEntityOfPage":"https://www.seleneetherealbutterfly.space/floating-loss-equity-drawdown-prop-firm.html"}
+</script>
+<script src="/selene-analytics.js?v=1" defer></script>
+<link rel="stylesheet" href="/selene-experience.css?v=1">
+</head>
+<body><div class="wrap">
+<nav class="nav"><a class="brand" href="/">SELENE PROP</a><a href="/vault.html">Free risk tools ↗</a></nav>
+<header class="hero">
+<div class="eyebrow">Trader education · Equity risk · Open positions</div>
+<h1>Floating loss and equity drawdown: why your balance can mislead you.</h1>
+<p class="lead">An open trade can reduce account equity before it changes balance. If a prop firm's loss rule is equity-based, that floating loss may use up drawdown room even while the closed balance still looks comfortable.</p>
+<p class="meta">Published 24 December 2026 · Independent educational research · No firm endorsement</p>
+</header>
+<article>
+<div class="panel"><strong>Short answer:</strong> Balance usually reflects closed trades and booked charges. Equity typically includes floating profit or loss on open positions, plus applicable costs. A firm that measures its daily or maximum loss against equity can therefore record less remaining room than a balance-only calculation suggests. The provider's rulebook defines the exact method.</div>
+<h2>1. Balance and equity are not the same number</h2>
+<p><strong>Balance</strong> is generally the account value after closed trades and booked cash adjustments. <strong>Equity</strong> usually starts with balance and adds or subtracts the current unrealised result of open positions. Depending on the broker and account, swaps, commissions and other charges can also affect equity.</p>
+<p>That difference matters most while a position is open. A trade can be temporarily negative, reducing equity, even though the balance does not change until the trade closes.</p>
+<h2>2. A worked $10,000 example</h2>
+<p>Assume a hypothetical account starts the trading day with $10,000 of equity and has a 5% daily loss limit measured from that reference. The illustrative daily floor is $9,500.</p>
+<div class="grid">
+<div class="stat"><b>$9,900</b><span>Balance after a closed $100 loss</span></div>
+<div class="stat"><b>$9,600</b><span>Equity after another $300 floating loss</span></div>
+<div class="stat"><b>$9,500</b><span>Illustrative daily equity floor</span></div>
+<div class="stat"><b>$100</b><span>Equity above the floor in this example</span></div>
+</div>
+<p>A balance-only glance might suggest $400 remains above the $9,500 floor. But if the firm's rule measures current equity, the open loss leaves only $100 of calculated room. If the trade moves further against the account, equity can reach the floor before the position is closed.</p>
+<div class="callout"><strong>Important:</strong> This is a simplified arithmetic example, not a universal prop-firm rule. A provider may use balance, equity, a high-water mark, end-of-day snapshots, intraday values, or a different daily reference. Do not treat the $100 figure as a live breach warning.</div>
+<h2>3. What changes when the limit is trailing?</h2>
+<p>A trailing maximum-loss rule may move its floor when the account reaches a new qualifying high. If the provider uses intraday equity, floating profit can affect the high-water mark while a position remains open. A later pullback can then leave less room than a balance chart suggests.</p>
+<p>Other firms use closed balance or end-of-day equity instead. The words “trailing drawdown” alone do not tell you which method applies. Read the definition of the reference value and the time at which it updates.</p>
+<p>For the difference between fixed and moving loss floors, see <a href="/static-vs-trailing-drawdown-prop-firm.html">static vs trailing drawdown explained</a>.</p>
+<h2>4. Questions to verify in the rulebook</h2>
+<ul>
+<li>Is daily loss measured from balance, equity, or a fixed start-of-day snapshot?</li>
+<li>Does the current loss calculation include floating P/L on every open position?</li>
+<li>Do commissions, swaps, financing or other costs count toward the limit?</li>
+<li>Does an intraday floating profit move a trailing high-water mark?</li>
+<li>What server time resets the daily reference, and what happens over weekends or holidays?</li>
+<li>Is a breach triggered by touching the floor or only by closing beyond it?</li>
+<li>Do evaluation, funded and payout stages use the same calculation?</li>
+</ul>
+<h2>5. Why gold traders should check contract details</h2>
+<p>XAUUSD can move quickly, but the drawdown calculation is still determined by the provider's contract. Before trading, confirm the symbol specification, contract size, tick value, spread, commission, swap, leverage, margin rules and whether the provider monitors equity continuously. Leverage changes margin requirements; it does not make a drawdown limit larger.</p>
+<div class="cta"><a class="btn" href="/vault.html">Open the free risk snapshot ↗</a><a class="btn secondary" href="/xauusd-mt5-prop-firm-checklist.html">Read the XAUUSD + MT5 checklist</a></div>
+<h2>Frequently asked questions</h2>
+<h3>Can floating loss breach a prop account before a trade closes?</h3><p>It can if the applicable loss rule measures equity and the account's equity reaches the defined threshold. A balance-based rule may treat the same open loss differently. Check the contract's reference value and breach trigger.</p>
+<h3>Does a positive balance mean the account is safe?</h3><p>No. Balance does not show the current unrealised result of open positions. Compare both balance and equity with the exact daily and maximum-loss floors.</p>
+<h3>Does the free Selene calculator read my live MT5 account?</h3><p>No. The calculator runs in your browser using the values you enter. It does not connect to MT5, read positions or certify a provider's rules.</p>
+<p class="meta">Selene Prop Intelligence is an independent educational research project. This page is not financial advice and does not guarantee challenge outcomes. Provider contracts and dashboards take precedence; rules can change.</p>
+</article>
+<footer>© Selene Prop Intelligence · <a href="/">Home</a> · <a href="/vault.html">Free risk tools</a> · <a href="/static-vs-trailing-drawdown-prop-firm.html">Static vs trailing drawdown</a> · <a href="/xauusd-mt5-prop-firm-checklist.html">XAUUSD checklist</a><p style="font-size:11px;line-height:1.6;color:#8fa4bd;margin:14px 0">Privacy note: Selene's first-party analytics records page paths, referring domains and campaign source only. It does not store IP addresses, email addresses or chat text.</p></footer>
+</div></body></html>

@@ -911,7 +911,7 @@
     },
     "next_retry": "Await PropLaunch and Match-Trader replies; Blueberry only after measurable channel growth; FundingTraders India/XAUUSD clarification only if needed; Vercel project root requires owner-approved config review."
   },
-  "latest_run_report": "data/free-funding-partner-run-2026-12-24-refresh.md",
+  "latest_run_report": "data/daily-run-2026-12-24-1506.md",
   "latest_free_funding_partner_run_2026_12_24": {
     "checked_at": "2026-12-24T09:24:00+05:30",
     "report": "data/free-funding-partner-run-2026-12-24-refresh.md",
@@ -952,5 +952,80 @@
     "safety": "No applications, account creation, outreach, payment, paid research, top-up, Firecrawl, or site/domain/payment changes.",
     "next_retry": "26 Dec 2026: verify MyFundedPerps India partner terms, Zouk/Yu Foods official contacts/deduplication and one distinct MT5 technology partner; 31 Dec 2026: revisit Mast only if subscription-free tier and price conflict resolved.",
     "inbox_check": "2026-12-24 09:25 IST: no new substantive provider reply; FundingTraders messages are promotional only; SEQUIANT latest remains acknowledgement sent 24 Dec 03:39 UTC; no duplicate follow-up."
+  },
+  "latest_autonomous_run_2026_12_24_1506": {
+    "checked_at": "2026-12-24T15:06:18+05:30",
+    "report": "data/daily-run-2026-12-24-1506.md",
+    "repo_head_before": "df87b1f982c2f089e3752ca91a33446a47419474",
+    "website": {
+      "www_home": 200,
+      "vault": 200,
+      "robots": 200,
+      "sitemap": 200,
+      "prechange_deployment": "dpl_E6wBFpkM1ab5Srv5XEcAUxJVjXbF",
+      "deployment_state": "READY",
+      "runtime_errors_24h": 0,
+      "postchange_deployment": "pending"
+    },
+    "seo": {
+      "new_page": "/floating-loss-equity-drawdown-prop-firm.html",
+      "sitemap_updated": true,
+      "internal_link_updated": true
+    },
+    "analytics": {
+      "vercel_web_analytics": "disabled",
+      "first_party_site_events": 55,
+      "unique_visitors": "not measured"
+    },
+    "pipeline": {
+      "prospects": 73,
+      "outreach": 18,
+      "partner_leads": 0,
+      "affiliate_links": 21,
+      "site_events": 55,
+      "vault_orders": 0,
+      "prospect_statuses": {
+        "researched": 52,
+        "contacted": 10,
+        "drafted": 7,
+        "replied": 4
+      },
+      "affiliate_statuses": {
+        "pending": 15,
+        "approved": 3,
+        "rejected": 2,
+        "paused": 1
+      }
+    },
+    "acquisition": {
+      "new_local_unqualified": [
+        "Zouk",
+        "Yu Foods Co"
+      ],
+      "supabase_duplicates": 0,
+      "local_duplicates": 0,
+      "outreach_sent": 0
+    },
+    "partners": {
+      "fundedsquad_terms_updated": "2026-12-17: Platinum 15% first/12% repeat; Gold 12%/10%; Silver 10%/8%; Bronze 8%; monthly payout 1st-5th",
+      "personal_referral_url": "unverified; not promoted"
+    },
+    "monitors": {
+      "active": 4,
+      "last_reported_runs": "all 4 HTTP 200 at 09:24 IST",
+      "wallet_usd": 0.856,
+      "auto_reload": "unconfigured",
+      "paid_actions": 0
+    },
+    "inbox": {
+      "new_consenting_enquiries": 0,
+      "existing_blur_match_prop_drafts": "preserved unsent",
+      "outbound_sent": 0
+    },
+    "blockers": [
+      "post-commit deployment verification",
+      "apex/www content mismatch",
+      "no Search Console or Vercel Web Analytics"
+    ]
   }
 }

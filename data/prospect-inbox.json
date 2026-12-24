@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T09:14:03.402Z",
+  "updated_at": "2026-12-24T09:58:00Z",
   "records": [
     {
       "company_name": "SOLARA",
@@ -66,6 +66,38 @@
       "contact_note": "Official B2B page lists hello@mainrose.in and a business enquiry route. This is a generic wholesale/B2B channel, not a confirmed marketing decision-maker or consent to receive unsolicited marketing. No outreach sent.",
       "deduplication": "Checked public.selene_prospect_pipeline by lowercased company name on 2026-12-23; zero exact-name matches. Checked local inbox; no Mainrōse/Mainrose record.",
       "next_step": "Verify whether the B2B contact accepts ecommerce/marketing service enquiries and identify the decision-maker before qualification or outreach."
+    },
+    {
+      "company_name": "Zouk",
+      "category": "D2C lifestyle and fashion accessories",
+      "status": "researched_unqualified",
+      "signal": "Reported ₹75 crore Series C led by Tata Capital on 23 Dec 2026; funding intended for business expansion and working capital. This is a media-reported funding signal.",
+      "signal_date": "2026-12-23",
+      "source_urls": [
+        "https://entrackr.com/exclusive/exclusive-zouk-raises-rs-75-cr-from-tata-capital-at-rs-805-cr-valuation-12939353",
+        "https://www.indianretailer.com/news/funding-alert-d2c-lifestyle-brand-zouk-raises-rs-75-cr-tata-capital"
+      ],
+      "official_domain": "https://zouk.co.in/",
+      "official_contact_route": "https://zouk.co.in/pages/contact-us",
+      "contact_note": "Official contact page lists online@zouk.co.in for order/product support and corporatesales@zouk.co.in for bulk gifting. Neither is a verified marketing/ecommerce decision-maker or consent for unsolicited service outreach. No email sent.",
+      "deduplication": "Normalized company-name check against public.selene_prospect_pipeline returned zero matches; local prospect-inbox also had no Zouk record.",
+      "next_step": "Find a verified marketing, ecommerce or partnerships decision-maker and a suitable business enquiry channel before qualification or outreach."
+    },
+    {
+      "company_name": "Yu Foods Co",
+      "category": "D2C instant meals and consumer food",
+      "status": "researched_unqualified",
+      "signal": "Media reported a nearly USD 7 million funding round led by Capitar Ventures, published 21–23 Dec 2026. Inc42 reports the company declined to comment, so treat the funding as reported rather than company-confirmed.",
+      "signal_date": "2026-12-23",
+      "source_urls": [
+        "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/",
+        "https://food.economictimes.indiatimes.com/news/food-start-ups/yu-foods-raises-nearly-7-million-in-fresh-funding-led-by-capitar-ventures/136978397"
+      ],
+      "official_domain": "https://yufoodsco.com/",
+      "official_contact_route": "https://yufoodsco.com/pages/contact",
+      "contact_note": "Official site identifies Ikayu Foodlabs and provides a general contact/customer-support route; hello@yufoodlabs.com is published for customer queries. A founder's public post notes the D2C site has been revamped, but no verified marketing decision-maker or commercial-consent channel was found. No email sent.",
+      "deduplication": "Normalized company-name check against public.selene_prospect_pipeline returned zero matches; local prospect-inbox also had no Yu Foods/Yu Foodlabs record.",
+      "next_step": "Verify a marketing, growth or partnerships contact and whether the published channel accepts service enquiries before qualification or outreach."
     }
   ],
   "note": "Only named companies with direct source URLs, recent actionable signals and deduplication checks belong here. Raw RSS items belong in raw-source-signals.json."
