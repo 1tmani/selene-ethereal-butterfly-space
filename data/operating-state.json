@@ -911,5 +911,45 @@
     },
     "next_retry": "Await PropLaunch and Match-Trader replies; Blueberry only after measurable channel growth; FundingTraders India/XAUUSD clarification only if needed; Vercel project root requires owner-approved config review."
   },
-  "latest_run_report": "data/daily-run-2026-12-24.md"
+  "latest_run_report": "data/free-funding-partner-run-2026-12-24-refresh.md",
+  "latest_free_funding_partner_run_2026_12_24": {
+    "checked_at": "2026-12-24T09:24:00+05:30",
+    "report": "data/free-funding-partner-run-2026-12-24-refresh.md",
+    "qualifying_offer_for_existing_user": false,
+    "fundingtraders": "Official Try Out page active for new users only; user already has profile, therefore ineligible. $1k MT5; no fees; 10% target; 3% daily; 10% trailing; 2% risk/idea; metals 1:10; 50% consistency; 21-day payout cadence; $25 profit eligibility; $500 lifetime cap; Rise $200 / crypto $50 if Rise unavailable. India eligibility and exact XAUUSD symbol spec unverified.",
+    "brightfunded": "Free $1k offer remains advertised, but one claim per person and user already has account. 10% target; 5 days; 3% daily/6% trailing; no time limit; 80%; $40 minimum; free-account XAUUSD leverage and country platform assignment unverified.",
+    "mast": "India page advertises no-fee test on own MT5, 3 days/5 trades/$500 max loss then $5k and 80%, but funded subscription required ($49 or $59/month conflict); rejected for no-fee requirement.",
+    "practice_only": [
+      "FundedNext Free Trial",
+      "FTMO Free Trial"
+    ],
+    "rejected_competition": [
+      "Goat Funded Trader monthly leaderboard; no withdrawals"
+    ],
+    "monitors": {
+      "count": 4,
+      "status": "all HTTP 200; 10 results each",
+      "cost_usd": 0.02,
+      "wallet_last_observed_usd": 0.911,
+      "checked_at": "2026-12-24T03:39:02Z"
+    },
+    "partner_and_lead_signals": {
+      "d2c": [
+        "Zouk Series C report 23 Dec; unqualified pending official contact and dedupe",
+        "Yu Foods raise report 23 Dec; unqualified pending official contact and dedupe"
+      ],
+      "technology": [
+        "Trade Tech Solutions and TeamForce surfaced; partner terms unverified"
+      ],
+      "affiliate": [
+        "MyFundedPerps official guide surfaced; India eligibility and assigned rate unverified"
+      ]
+    },
+    "website": {
+      "live_fetch": "web retrieval failed for www homepage, /vault.html and guide; live status unverified this pass",
+      "deployment_blocker": "Vercel Root Directory trade-intelligence missing; no settings changed"
+    },
+    "safety": "No applications, account creation, outreach, payment, paid research, top-up, Firecrawl, or site/domain/payment changes.",
+    "next_retry": "26 Dec 2026: verify MyFundedPerps India partner terms, Zouk/Yu Foods official contacts/deduplication and one distinct MT5 technology partner; 31 Dec 2026: revisit Mast only if subscription-free tier and price conflict resolved."
+  }
 }
