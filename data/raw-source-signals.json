@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T09:00:33.518Z",
+  "updated_at": "2026-12-24T09:14:03.401Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -2001,6 +2001,54 @@
       "direct_source": false,
       "source_published_at": "2026-10-26T07:00:00.000Z",
       "description": "Jaipur Kurti Opens Fifth Store in October 2026 &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": "Bitget",
+      "title": "Bitget Expands CFD Business with Institutional-Grade Liquidity Solutions - Bitget",
+      "publisher": "Bitget",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM0JtMlgtb25vb3JfM3AzZ0FqUDhNa01QbGxqX05kbHpFREVpRG5sSlJXU3hHWF9DamQya1c2b1pnZW9wSUNuaGd6bEVpN0VKRk9BclpOQTR2R2R3Z3NxVHBRTC0tak81LUNueFNLWERBdVEwNVRWNVR4T3BEc3oyQUFB?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-08-12T07:00:00.000Z",
+      "description": "Bitget Expands CFD Business with Institutional-Grade Liquidity Solutions &nbsp;&nbsp; Bitget",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": null,
+      "title": "Hantec Markets Brings Copy Trading to MetaTrader Users with Brokeree Integration - Finance Magnates",
+      "publisher": "Finance Magnates",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSDczUl9oY2tRRjd6ZGxJcnJOalRiVXRGTEZwREcxZzVrT05qOUJfRncxV0YybTZhdnJYZ0Q3TVNGazd4cEVxZjlhUjFFTjk1UzRwQlViNGhvVHhhMGtYaTZ5UWdXaklJZ2tMT2hYWGZDR2FBQjRXYWQyamxoM2RFT2Q2Mi1yS1k2MmxRV2pjcHItZWRyd1VOcl94Z1gxbWdZcE1zMzk0NGV6ZGhDRnlrZXVJSldhMDdMRktr?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-06-30T07:00:00.000Z",
+      "description": "Hantec Markets Brings Copy Trading to MetaTrader Users with Brokeree Integration &nbsp;&nbsp; Finance Magnates",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Retail India News: Lava",
+      "title": "Retail India News: Lava Expands Its Affordable 5G Smartphone Portfolio - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLVJ1QlBqdGdxeVY2ZkxkWEZGbzhhTkh1dWhEaHJNQWxobnJfN1JRSU9lQlJUcDRVR0trRk4zZnVpRzNtOGRvZFJRMUlrOUlpYkl2RGhudWRjdWxRRTBaTlBZT3dqTUZEUzJRcmpmb25pcUo0QlNoSkJJdmsxS3k5QU9zOVNYazZWQWZLc2wyN3lVUnFJVjBQMDFMdXhaTGFHdVFTcG9XU0w?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-23T12:18:24.000Z",
+      "description": "Retail India News: Lava Expands Its Affordable 5G Smartphone Portfolio &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Sector Trend Analysis – E-commerce market trends in India - Agriculture and Agri-food Canada",
+      "publisher": "Agriculture and Agri-food Canada",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLW5hWE5TMm1fVC1ISnF0c2o4QjZwbVBRMG1Jc2ZFOG4xZ2JSZ0NEMUZZSHM0dkFDek9Jb1R4WUc5N0dEMDZoRl9UZ1QzbzUtbldPcmFxSU1RNU83aDBvWk92bGRoOFZnLWFxd0Z5T1hBdjIwbVhJTVkzMW9lRjRFNm1IOXp4TU82b0FaT3RTcWo0VGxER3BMUDI3V2JtbnRvSFRoSEJvNk9QSC1RQlpBRUlHa3lPMU1KaXlXQUhVbnFKdw?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-04-29T07:00:00.000Z",
+      "description": "Sector Trend Analysis – E-commerce market trends in India &nbsp;&nbsp; Agriculture and Agri-food Canada",
       "signal_quality": "raw_unverified"
     }
   ],
