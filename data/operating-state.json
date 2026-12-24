@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-24",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -95,9 +95,9 @@
     },
     {
       "brand": "SEQUIANT",
-      "status": "pending; referral terms reviewed; no application submitted",
+      "status": "pending; draft terms not accepted",
       "personal_link": false,
-      "gaps": "Provider replied 14 Dec: no separate agreement/NDA; online Guide and Partner Terms are accepted by ticking three application acknowledgements. Minimum payout appears only inside CRM after account creation. No joining/platform/recurring/transaction fees, only partner bank/transfer charges. Do not tick, create account or apply without explicit owner approval because this accepts binding terms. No link or approval."
+      "gaps": "Provider email 23 Dec 2026 confirms 10% net service fees and 20% SaaS fees for 12 months, ₹5,000 minimum, INR bank transfer on the 7th after client payment, 90-day accepted-lead protection and 5-business-day review. Provider says Terms page remains draft pending legal review. Same-thread acknowledgement sent 24 Dec; wait for final terms. No application/CRM/acceptance/link."
     },
     {
       "brand": "Lumen Futures",
@@ -134,6 +134,13 @@
       "status": "pending",
       "personal_link": false,
       "gaps": "Official terms: 15–25% first purchase, 30-day signup window, 14-day hold, $5 crypto minimum; India eligibility and full promotion rules not explicit. Account creation and acceptance of referral terms not performed."
+    },
+    {
+      "brand": "cTrader Affiliate Programme",
+      "status": "researched pending; no application or personal link",
+      "personal_link": false,
+      "application_url": "https://affiliate.ctrader.com/",
+      "gaps": "Official overview: 10–20% base Store commission by tier, special promotions up to 50%, 30-day cookie, Impact.com payouts every 15 days from USD 100 in local currency. India publisher eligibility, complete promotion restrictions and broker-specific rates remain unverified. No terms accepted."
     }
   ],
   "last_website_refinement": "2026-12-14: Homepage now links directly to the free-trial vs funded-account guide and displays the latest verified prop research timestamp (14 Dec 2026, 09:42 IST) with a direct report link. Commit 42df174117733c8972a295bf504216489719e41e; Vercel deployment dpl_2RpNcbSeS8yRPFF7EuZWp8K8eyvH READY with www alias; homepage, guide and Vault verified.",
@@ -211,7 +218,7 @@
     }
   ],
   "resource_budget": {
-    "tinyfish_wallet_usd": "USD 0.996 observed 2026-12-22T10:20:55Z; auto-reload unconfigured; no top-up.",
+    "tinyfish_wallet_usd": "USD 0.911 observed 2026-12-24T03:39:02Z; auto-reload unconfigured; no top-up.",
     "tinyfish_auto_reload": "off/unconfigured",
     "tinyfish_free_routes": [
       "Hobby Search $0/query",
@@ -225,9 +232,9 @@
     "tinyfish_monitor_count": 4
   },
   "pipeline_snapshot": {
-    "prospects": 72,
+    "prospects": 73,
     "partner_applications": 0,
-    "affiliate_links": 19,
+    "affiliate_links": 21,
     "vault_orders": 0,
     "site_events": 55,
     "site_events_are_not_unique_visitors": true,
@@ -903,5 +910,6 @@
       "changes_made": false
     },
     "next_retry": "Await PropLaunch and Match-Trader replies; Blueberry only after measurable channel growth; FundingTraders India/XAUUSD clarification only if needed; Vercel project root requires owner-approved config review."
-  }
+  },
+  "latest_run_report": "data/daily-run-2026-12-24.md"
 }
