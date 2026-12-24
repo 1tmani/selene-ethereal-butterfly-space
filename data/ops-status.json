@@ -1,7 +1,7 @@
 {
   "product": "Selene Ops Sentinel",
-  "checked_at": "2026-12-23T10:36:07+00:00",
-  "source_commit": "2bf373c2e8687d9ffb4d17b000deadcb6887443d",
+  "checked_at": "2026-12-24T09:40:30+00:00",
+  "source_commit": "93f94432c109d5c6a22d70c6da48edf23e25043b",
   "base_url": "https://www.seleneetherealbutterfly.space",
   "apex_domain": {
     "url": "https://seleneetherealbutterfly.space/",
@@ -126,6 +126,10 @@
       "source_exists": true
     },
     {
+      "path": "/floating-loss-equity-drawdown-prop-firm.html",
+      "source_exists": true
+    },
+    {
       "path": "/free-prop-firm-trial-vs-funded-account.html",
       "source_exists": true
     },
@@ -202,7 +206,7 @@
       "error": null
     }
   ],
-  "source_internal_link_count": 14,
+  "source_internal_link_count": 15,
   "live_internal_link_count": 14,
   "assets": [
     {
@@ -236,6 +240,7 @@
   "sitemap_ok": true,
   "issues": [],
   "warnings": [
+    "Production has fewer internal links than the current repository source; deployment may be behind.",
     "Apex domain serves different page content from www. Domain assignment needs owner review; no DNS change was made."
   ],
   "health": "needs_attention",
