@@ -91,7 +91,23 @@ body{background:radial-gradient(ellipse at 83% 0,#244d7555,transparent 34%),radi
 <div class="field wide"><label for="pm">What would you like to connect?</label><textarea id="pm" rows="2" maxlength="1800" placeholder="Describe your tool, API, offer or audience."></textarea></div>
 <div class="field wide"><label style="display:flex;gap:8px;align-items:start;font-weight:500"><input id="pcn" type="checkbox" required style="width:auto;margin-top:4px"> I agree Selene may contact me about this application and store these details for review.</label></div>
 </div><div class="actions"><button class="btn" id="partner-submit">Submit partner application</button><span id="partner-status" class="status"></span></div></form></div></div>
-</section></main>
+</section>
+<section class="section" id="payout-preparation-guide" aria-labelledby="payout-guide-title">
+  <div class="kicker">A practical record-keeping guide</div>
+  <h2 id="payout-guide-title">Prepare your payout evidence before you need it</h2>
+  <p class="sub">A printable passport is a personal record, not an approval from a prop firm. Keep the source documents that let you check your own account history against the firm's current rules.</p>
+  <div class="grid">
+    <article class="card"><h3>1. Save the current rulebook</h3><p>Record the rulebook version or date, payout cycle, minimum active days, consistency formula and any prohibited trading methods. Recheck the firm's live terms before each request.</p></article>
+    <article class="card"><h3>2. Capture balance and equity</h3><p>Keep dated platform screenshots or exports showing balance, equity, open exposure and the account's daily reset reference. Do not rely on a single end-of-day balance.</p></article>
+    <article class="card"><h3>3. Reconcile drawdown correctly</h3><p>Write down whether daily loss is measured from balance or equity and whether the overall limit is static, trailing or high-water-mark based. Compare the rulebook with the dashboard.</p></article>
+    <article class="card"><h3>4. Check payout conditions</h3><p>Confirm minimum trading days, consistency, profit split, payout window, verification steps and any review period directly with the provider. A calculator cannot determine acceptance.</p></article>
+    <article class="card"><h3>5. Keep a clean trade record</h3><p>Export the relevant statement and note deposits, withdrawals, fees, corrections and any support ticket reference. Store files securely and never include passwords or wallet seed phrases.</p></article>
+    <article class="card"><h3>6. Keep the evidence dated</h3><p>Use timestamps and retain original exports. If a rule or dashboard figure changes, keep the older record so the sequence is clear.</p></article>
+  </div>
+  <div class="notice">Selene's snapshot only calculates from figures you enter in your browser. It does not connect to a trading account, verify a firm's rules, certify compliance, or guarantee a payout or trading result.</div>
+  <div class="actions"><a class="btn gold" href="#passport">Build your free printable snapshot ↗</a><a class="btn ghost" href="/xauusd-mt5-prop-firm-checklist.html">XAUUSD rule checklist</a><a class="btn ghost" href="/static-vs-trailing-drawdown-prop-firm.html">Static vs trailing drawdown</a><a class="btn ghost" href="/floating-loss-equity-drawdown-prop-firm.html">Floating-loss guide</a></div>
+</section>
+</main>
 <footer class="footer"><div class="wrap footrow"><div><strong style="color:var(--blue)">SELENE UTILITY VAULT</strong><br>Independent tools, risk intelligence and partner connections.</div><div><a href="/">Prop Intelligence</a> · <a href="/business.html">Business Studio</a> · <a href="/software.html">Selene Engine</a></div><div>© <span id="year"></span> Selene</div></div><p class="wrap fine">Educational information only. Selene is not a broker, prop firm, investment adviser or provider of funded capital. Trading involves risk. The $1 report is based on user inputs and is not a payout guarantee. Solana payments are irreversible once finalized. Partner commissions require an approved written agreement.</p></footer>
 <script type="module">
 const API="https://twvizbytajcehvfeephj.supabase.co/functions/v1/";
