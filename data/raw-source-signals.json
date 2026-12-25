@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T09:14:03.401Z",
+  "updated_at": "2026-12-25T09:25:11.012Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -2049,6 +2049,54 @@
       "direct_source": false,
       "source_published_at": "2026-04-29T07:00:00.000Z",
       "description": "Sector Trend Analysis – E-commerce market trends in India &nbsp;&nbsp; Agriculture and Agri-food Canada",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "broker",
+      "company_candidate": null,
+      "title": "Leverate Offers Free-to-Start CFD Brokerage Tech as Pricing Competition Heats Up - Finance Magnates",
+      "publisher": "Finance Magnates",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzh3WHhsdUYzUkIyeF9ZanE0MGR3ZkkzRFB6cFdpUTBqbDRLZktXdlE3azBrTXdSejhGcXdqZ3Yyb2RSS1pMVnQweVhjaV9WRERXVWlhZVNFbXdrT1dMQTQ2YmdyUnMtMjVRSFpRc3ZSN1pCQlhQRTQzdGhFWVFDVDdUQkREc3lYeXhNdk1wOUJpYURhekFqZ185M3I?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-02-04T08:00:00.000Z",
+      "description": "Leverate Offers Free-to-Start CFD Brokerage Tech as Pricing Competition Heats Up &nbsp;&nbsp; Finance Magnates",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Top Expert Shopify Developers in India for Your Store - ClickPost",
+      "publisher": "ClickPost",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ocFFWSmx5MExyU09FbGtHRjVYUXJjSVYtR3dRWWJ1bDl5UC01SnE4YVRuSmN2QVBCX0cyei13NE9BSklIZUp1VV9JWXJmWnVnOVFYYWlpUV9mcDF2ZUJ1SHdJZTE0dw?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-11-23T08:00:00.000Z",
+      "description": "Top Expert Shopify Developers in India for Your Store &nbsp;&nbsp; ClickPost",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Product Drop Marketing: Strategy, Steps, and Examples - Shopify",
+      "publisher": "Shopify",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVJ6Tm5aZngzVXhmVHRaUDd4ZC1lSG8zMGo0M21rbTJOQnhINlBTYWVvV3BvanhjOXRsS01GNUR4aHp4d1ZQWTluRnpOUzFfdHVocERUS2JaOWVrZF83eVpjMU9zdXlEcEFJNkV0elpVSy01aDFRVHBjQ1pmM0F2Ml9vdnhSWnc?oc=5",
+      "direct_source": false,
+      "source_published_at": "2024-02-23T01:10:43.000Z",
+      "description": "Product Drop Marketing: Strategy, Steps, and Examples &nbsp;&nbsp; Shopify",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Business Expansion: Planning and Implementation Steps (2026) - Shopify",
+      "publisher": "Shopify",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lNWNNSm5kSmZIVWxJbTh3ckJ3d0ZwY1RZZkpueGxCZFlXNVZlSWhyTEJHdG82V0s0VTVUemlRS1oxMFJjWjJnMHA3Ri15SXNxZ1k0M05Ea3lkRkNsRVRn?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-11-30T08:00:00.000Z",
+      "description": "Business Expansion: Planning and Implementation Steps (2026) &nbsp;&nbsp; Shopify",
       "signal_quality": "raw_unverified"
     }
   ],
