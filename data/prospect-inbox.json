@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T09:25:11.014Z",
+  "updated_at": "2026-12-25T15:17:55+05:30",
   "records": [
     {
       "company_name": "SOLARA",
@@ -98,6 +98,23 @@
       "contact_note": "Official site identifies Ikayu Foodlabs and provides a general contact/customer-support route; hello@yufoodlabs.com is published for customer queries. A founder's public post notes the D2C site has been revamped, but no verified marketing decision-maker or commercial-consent channel was found. No email sent.",
       "deduplication": "Normalized company-name check against public.selene_prospect_pipeline returned zero matches; local prospect-inbox also had no Yu Foods/Yu Foodlabs record.",
       "next_step": "Verify a marketing, growth or partnerships contact and whether the published channel accepts service enquiries before qualification or outreach."
+    },
+    {
+      "company_name": "Traya",
+      "category": "D2C haircare / consumer health",
+      "status": "researched_unqualified",
+      "signal": "Verlinvest's official company page confirms a ₹500 crore Series C announced 22 Dec 2026, structured as 30% primary capital and 70% secondary share purchases. Planned uses include offline-centre expansion, a dedicated R&D facility and international launches.",
+      "signal_date": "2026-12-22",
+      "source_urls": [
+        "https://www.verlinvest.com/brands/traya/",
+        "https://www.vccircle.com/haircarebrand-traya-raises-series-c-funding-from-verlinvest",
+        "https://www.livemint.com/companies/news/traya-raises-rs-500-crore-verlinvest-at-rs-3200-crore-valuation-11797910940298.html"
+      ],
+      "official_domain": "https://traya.health/",
+      "official_contact_route": "https://traya.health/pages/faq",
+      "contact_note": "Official contact pages expose customer-care routes only; no verified ecommerce, growth or partnerships contact found. Customer-care addresses are not a suitable cold-sales route. No outreach sent.",
+      "deduplication": "No Traya match in public.selene_prospect_pipeline (0 exact/close matches) or local fallback inbox as of 2026-12-25.",
+      "next_step": "Find an explicitly business-facing growth/ecommerce/partnerships contact before qualification or outreach."
     }
   ],
   "note": "Only named companies with direct source URLs, recent actionable signals and deduplication checks belong here. Raw RSS items belong in raw-source-signals.json."

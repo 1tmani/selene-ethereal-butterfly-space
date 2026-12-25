@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -286,23 +286,22 @@
     }
   ],
   "last_run": {
-    "checked_at": "2026-12-22T15:58:00+05:30",
-    "source_commit_before_run": "02b474a4323ff456124e100524515e5ceee15ed0",
-    "website_status": "Homepage, /vault.html and /sitemap.xml returned HTTP 200 after deployment dpl_AWbahnLkrLf73PJYTqJKJwRFCiAV (READY, commit 85ad963a6114701d4c1ae3d4078d4c185bdf3734). Verified homepage CTA 'Open free risk snapshot' and both new canonical guide URLs in the live sitemap. /robots.txt also returned HTTP 200. Runtime errors: none in the last 24h. A follow-on operations-report-only commit is building; the verified site change is already live.",
-    "customer_research": "72 prospect rows, 18 outreach records. Current D2C candidates SOLARA, Creme Castle and Basil remain unqualified due missing appropriate commercial contacts; Jewelbox official domain surfaced but no verified marketing contact or corroborated funding signal. No new lead inserted and no outreach sent.",
-    "affiliate_status": "AIFO last substantive reply 16 Dec; 17 Dec request for remaining written terms has no reply. AquaFunded confirmed India affiliate eligibility but attribution remains pending and checkout unavailable. SEQUIANT application would require acceptance of online terms; no account or terms accepted. Blueberry Funded declined 21 Dec. FundedSquad personal tracking link remains unverified. No new link promoted.",
-    "automation_status": "Four existing TinyFish monitors remain listed active; latest prop monitor report checked 22 Dec 09:34 UTC. TinyFish wallet USD 0.996, auto-reload unconfigured; no paid TinyFish or Firecrawl action used. Vercel Web Analytics is not enabled; count_pageviews returned web_analytics_not_enabled. Vercel runtime error query returned none in 24h.",
-    "site_events_or_revenue": "Supabase counts: 55 site events (not unique visitors), 0 Vault orders, 0 partner leads. No customer, payment, commission or revenue claim.",
+    "date": "2026-12-25",
+    "site_commit": "5f59ed533402fc3bc5e9db1dde3df98664a2688c",
+    "production_deployment_id": "dpl_ANY9p93sXHBRiSLF4ZVrmufzv2HT",
+    "production_status": "READY",
+    "verified_url": "https://www.seleneetherealbutterfly.space/vault.html",
+    "prospect_rows": 73,
+    "outreach_activity_rows": 18,
+    "affiliate_link_rows": 21,
+    "partner_intake_rows": 0,
+    "new_candidate": "Traya — researched_unqualified; business contact not verified",
     "blockers": [
-      "Vercel Web Analytics disabled; unique visitors and pageview totals unavailable through Vercel analytics. Supabase site_events count is not a unique-visitor metric.",
-      "AIFO commission attribution window, qualifying basis, payout method/schedule and promotion restrictions remain unconfirmed; public FAQ rate conflicts with email headline.",
-      "AquaFunded attribution window and working checkout destination remain unresolved.",
-      "SEQUIANT application requires ticking online terms; minimum payout visible only after CRM account creation. Owner approval required before acceptance/account creation.",
-      "FundedSquad personal link and India payout terms remain unverified.",
-      "Apex and www still serve different content; no DNS or domain assignment change made.",
-      "Vault paid checkout remains paused pending end-to-end payment and fulfilment test."
+      "Vercel Web Analytics not enabled; custom page_view table has 55 events, latest 2026-12-21",
+      "selene-trade-intelligence project root directory trade-intelligence does not exist",
+      "AquaFunded attribution/checkout path pending; FundedSquad personal link unverified; SEQUIANT final terms pending"
     ],
-    "latest_run_report": "data/daily-run-2026-12-22-revenue-builder.md"
+    "next_retry": "Rerun full ops sentinel; verify pending partner terms and personal links; recheck Traya business contact."
   },
   "latest_recovery": {
     "date": "2026-12-06",
