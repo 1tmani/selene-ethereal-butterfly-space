@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -141,6 +141,22 @@
       "personal_link": false,
       "application_url": "https://affiliate.ctrader.com/",
       "gaps": "Official overview: 10–20% base Store commission by tier, special promotions up to 50%, 30-day cookie, Impact.com payouts every 15 days from USD 100 in local currency. India publisher eligibility, complete promotion restrictions and broker-specific rates remain unverified. No terms accepted."
+    },
+    {
+      "brand": "Goat Funded Trader",
+      "status": "researched; not enrolled; no personal referral URL",
+      "personal_link": false,
+      "commission": "Official terms checked 2026-12-26: 15% on first purchase, 10% on repeat purchases; 5% one-level sub-affiliate commission.",
+      "attribution": "30-day referral cookie; coupon-code attribution has no time limit under the current FAQ.",
+      "payout": "Commission available 30 days after credit; USD 100 minimum; KYC required before first payout. Payout methods are those available in the affiliate dashboard.",
+      "restrictions": "Paid advertising and unsolicited bulk messages prohibited; refunds/chargebacks reverse commission; self-referrals excluded.",
+      "gaps": "India publisher eligibility and India-usable payout method have not been confirmed. Application requires an account and government-issued ID; no application or terms acceptance performed.",
+      "evidence_urls": [
+        "https://help.goatfundedtrader.com/en/articles/10742214-how-does-the-compensation-structure-work-in-the-affiliate-program",
+        "https://help.goatfundedtrader.com/en/articles/18437871-when-can-i-withdraw-my-affiliate-commission",
+        "https://www.goatfundedtrader.com/legal/terms-and-conditions"
+      ],
+      "checked_at": "2026-12-26"
     }
   ],
   "last_website_refinement": "2026-12-14: Homepage now links directly to the free-trial vs funded-account guide and displays the latest verified prop research timestamp (14 Dec 2026, 09:42 IST) with a direct report link. Commit 42df174117733c8972a295bf504216489719e41e; Vercel deployment dpl_2RpNcbSeS8yRPFF7EuZWp8K8eyvH READY with www alias; homepage, guide and Vault verified.",
@@ -1045,5 +1061,71 @@
       "AquaFunded attribution/checkout path pending; FundedSquad personal link unverified; SEQUIANT final terms pending"
     ],
     "next_retry": "Rerun full ops sentinel; verify pending partner terms and personal links; recheck Traya business contact."
+  },
+  "latest_autonomous_run_2026_12_26": {
+    "checked_at": "2026-12-26T15:16:53+05:30",
+    "source_commit_before_run": "a4094213158f0185b78c5dadb10f108106845f46",
+    "website": {
+      "project": "selene_omega_final_fixed",
+      "latest_production_deployment": "dpl_2WwaiYTZK7xsg21RyqvgDkq7YATM",
+      "status": "READY",
+      "commit": "a4094213158f0185b78c5dadb10f108106845f46",
+      "web_analytics_enabled": false,
+      "public_web_fetch": "web reader returned inaccessible errors for homepage, Vault, robots and sitemap; Vercel project and deployment metadata were readable."
+    },
+    "pipeline": {
+      "prospects": 73,
+      "outreach": 18,
+      "affiliate_records": 21,
+      "partner_applications": 0,
+      "site_events": 55,
+      "vault_orders": 0
+    },
+    "customer_research": {
+      "new_candidate": "Kharesiya Brands",
+      "status": "researched_unqualified",
+      "source_date": "2026-12-21",
+      "evidence_urls": [
+        "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%E2%82%B920-cr-from-faad-nandan-capital/",
+        "https://retail.economictimes.indiatimes.com/news/toys-kids-and-baby/kharesiya-brands-raises-rs-20-crore-in-first-institutional-funding-round-eyes-ipo-by-2030-31/136937718"
+      ],
+      "deduplicated": true,
+      "reason": "Recent funding and multi-brand ecommerce/quick-commerce expansion; no verified commercial decision-maker contact.",
+      "outreach_sent": false
+    },
+    "partner_review": {
+      "new_research": "Goat Funded Trader official affiliate terms",
+      "status": "researched_not_enrolled",
+      "commission": "15% first purchase, 10% repeat; 5% one-level sub-affiliate",
+      "attribution": "30-day link cookie; coupon code has no time limit",
+      "payout": "30-day hold, $100 minimum, KYC",
+      "blocker": "India publisher eligibility and India payout method not verified; no account/application."
+    },
+    "inbox": {
+      "recent_genuine_customer_reply": "None identified in the inspected 7-day partner/customer search; inbox had unrelated job alerts, promotions and provider notifications.",
+      "sequiant": "Provider confirmed 24 Dec that final legal-reviewed terms are pending; no action until final terms.",
+      "aquafunded": "25 Dec message was a seasonal note, not a response to unresolved attribution/checkout questions.",
+      "bounced_contacts": "Previously recorded bounces not retried."
+    },
+    "automation": {
+      "monitors_run": [
+        "862ad651-cd56-4ebf-9fcb-e3ee58336997",
+        "5035ddca-d5c0-4b66-976b-47cebf2e450a",
+        "e5c112c5-a841-47e2-9a44-d7a7d06bd04e",
+        "9157adf8-f162-4379-bcc1-a8ff734a6fd5"
+      ],
+      "status": "All four existing TinyFish monitors returned HTTP 200 with 10 results each.",
+      "new_signals": "D2C: Zouk, Mainrōse, Traya, Kharesiya; MT5 technology: FundedOps, ScaleTrade, TradeSmarter; affiliate: Goat Funded Trader terms update; free resources: updated credit directories.",
+      "budget": "No top-up, auto-reload, paid research, paid browser or metered agent actions."
+    },
+    "blockers": [
+      "Vercel Web Analytics disabled; no verified unique visitor/conversion measurement.",
+      "The public web reader could not fetch the live domain during this run; Vercel deployment metadata confirms READY but route-level HTTP checks remain pending.",
+      "selene-trade-intelligence still reports a deployment failure from its separate Root Directory configuration; it is isolated from production.",
+      "Goat Funded Trader India affiliate eligibility and payout route unverified.",
+      "Kharesiya Brands lacks an identified commercial decision-maker.",
+      "Apex/www content routing mismatch and partner programme terms remain unchanged."
+    ],
+    "next_retry": "Re-run route-level site checks through Ops Sentinel; review the next Kharesiya decision-maker source; recheck Goat India affiliate eligibility; await final SEQUIANT terms; keep pending partner links unpublished."
   }
 }
