@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T08:57:37.229Z",
+  "updated_at": "2026-12-26T15:16:53+05:30",
   "records": [
     {
       "company_name": "SOLARA",
@@ -115,6 +115,22 @@
       "contact_note": "Official contact pages expose customer-care routes only; no verified ecommerce, growth or partnerships contact found. Customer-care addresses are not a suitable cold-sales route. No outreach sent.",
       "deduplication": "No Traya match in public.selene_prospect_pipeline (0 exact/close matches) or local fallback inbox as of 2026-12-25.",
       "next_step": "Find an explicitly business-facing growth/ecommerce/partnerships contact before qualification or outreach."
+    },
+    {
+      "company_name": "Kharesiya Brands",
+      "category": "D2C house of brands / consumer goods",
+      "status": "researched_unqualified",
+      "signal": "Raised ₹20 crore in its first institutional round, reported 21–22 Dec 2026. Operates six consumer brands across baby care, sleep, personal care, pet care and family wellness; plans portfolio, leadership, technology, infrastructure and ecommerce/quick-commerce distribution expansion.",
+      "signal_date": "2026-12-21",
+      "source_urls": [
+        "https://inc42.com/buzz/house-of-brands-kharesiya-raises-%E2%82%B920-cr-from-faad-nandan-capital/",
+        "https://retail.economictimes.indiatimes.com/news/toys-kids-and-baby/kharesiya-brands-raises-rs-20-crore-in-first-institutional-funding-round-eyes-ipo-by-2030-31/136937718"
+      ],
+      "official_domain": "https://kharesiyabrands.com/",
+      "official_contact_route": "https://kharesiyabrands.com/",
+      "contact_note": "Official site describes its house-of-brands and partner proposition but no verified marketing/ecommerce decision-maker contact was identified. Public support contacts are not treated as sales consent. No outreach sent.",
+      "deduplication": "Checked Supabase selene_prospect_pipeline and local inbox on 2026-12-26; no exact-name match before this insertion.",
+      "next_step": "Find a verified commercial, ecommerce or growth decision-maker before qualification or outreach."
     }
   ],
   "note": "Only named companies with direct source URLs, recent actionable signals and deduplication checks belong here. Raw RSS items belong in raw-source-signals.json."
