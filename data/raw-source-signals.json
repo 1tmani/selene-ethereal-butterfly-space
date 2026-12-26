@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T09:25:11.012Z",
+  "updated_at": "2026-12-26T08:57:37.228Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -2097,6 +2097,18 @@
       "direct_source": false,
       "source_published_at": "2026-11-30T08:00:00.000Z",
       "description": "Business Expansion: Planning and Implementation Steps (2026) &nbsp;&nbsp; Shopify",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Flipkart #FlipTrends2026: Smaller Cities Drive E-commerce Growth as Gen Z Fuels New Consumption Trends - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaWdsbFFnQVltSXZqc0Y0LWpCcnZSWTdQWmVuU24zSWxUdG1HRmp1elcxUmt1NmJaTWJ6M3ZpM0hfcUZ1V1RXZ0RqNWZHaWJsRUd2UFZXSUxCWlZvTDUtS2FFdnQxT3YtbUdJNmJPVXRaUXU1VlJDYTdnU3lHSnZoYlhLQy1RZmU3TUZ6N0FfazhSdmJUaUE1U1h3NWtzclM1RVNyeXo5SjJtUldCOEE?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-25T09:40:54.000Z",
+      "description": "Flipkart #FlipTrends2026: Smaller Cities Drive E-commerce Growth as Gen Z Fuels New Consumption Trends &nbsp;&nbsp; Indian Retailer",
       "signal_quality": "raw_unverified"
     }
   ],
