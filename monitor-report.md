@@ -29,3 +29,11 @@ Checked: 2026-12-26T09:06+00:00 UTC
 - [After the London Prop Trading Expo, FTMPerps.com Brings Static Loss Limits and 24/7 Perps Challenges to London Traders](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f838c450347faad223a2e2301e4f6&url=https%3a%2f%2fmarkets.businessinsider.com%2fnews-release%2f2026%2f12%2f03%2f3414478%2f0%2fen%2fafter-the-london-prop-trading-expo-ftmperps-com-brings-static-loss-limits-and-24-7-perps-challenges-to-london-traders&c=469657262515198674&mkt=en-us) — Wed, 02 Dec 2026 23:17:00 GMT — UNVERIFIED
 
 No registrations, purchases, deposits, trading, or automatic changes to published offer rules are performed.
+
+
+## 2026-12-27 official-source recheck
+- Four existing monitors returned HTTP 200 with 10 results each. New items were deduplicated against the 26 Dec inbox; ZeroTrade remains a new unqualified technology-vendor candidate.
+- FundingTraders' official Try Out page is currently live for new users only; its country list does not name India. The user's eligibility is unknown, and the published two-minute weighted average holding requirement conflicts with seconds-style scalping. Official rule changes are scheduled for 3 Jan 2027 12:00 UTC; recheck then.
+- BrightFunded's official free $1K challenge is live, but requires no active accounts and a post-pass Risk Team security check. Existing account is recorded for the user's email; personal eligibility remains unverified.
+- Mast's India offer requires a $49/month subscription from funding day before 31 Dec (then $59) plus VAT; excluded from no-paid-upgrade criteria.
+- No substantive provider replies; no repeat message sent. No site copy changed because no new offer passed the full eligibility/strategy checks.
