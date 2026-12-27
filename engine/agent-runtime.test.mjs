@@ -110,7 +110,7 @@ test("approval cannot authorize a different task or action", () => {
   );
   const approval = createApproval({
     id: "approval-2", taskId: "another-task", actionClass: "payment",
-    requestedBy: "worker-1", approvedBy: "owner-1", status: "approved",
+    requestedBy: "worker-1", approvedBy: "owner-1", approvedByType: "human", status: "approved",
     expiresAt: "2026-12-27T11:00:00.000Z",
   }, now);
   assert.equal(authorizeAgentAction(task, approval, { id: "worker-1" }, now).reason, "approval_scope_mismatch");
