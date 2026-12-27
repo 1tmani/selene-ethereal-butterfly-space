@@ -85,9 +85,9 @@ export function transitionAgentTask(task, nextStatus, actor, now = new Date().to
   }
   if (nextStatus === "succeeded") {
     if (detail.verified !== true) throw new Error("task cannot succeed without verified=true");
-    if (!task.evidenceIds?.length) throw new Error("task cannot succeed without attached evidence");
     const verifierId = text(detail.verifiedBy, "verifiedBy", 120);
     if (verifierId === actorId) throw new Error("independent verification required");
+    if (!task.evidenceIds?.length) throw new Error("task cannot succeed without attached evidence");
   }
   if (nextStatus === "blocked_approval" && !APPROVAL_REQUIRED.has(task.actionClass)) {
     throw new Error("approval block is not valid for this action class");
