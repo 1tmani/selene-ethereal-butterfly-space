@@ -30,7 +30,7 @@ test('worker RPCs are restricted to service_role and pin search_path', () => {
 
 test('queue supports idempotency, bounded leases, retry and crash recovery', () => {
   assert.match(migration, /idempotency_key text not null unique/i);
-  assert.match(migration, /for update skip locked/i);
+  assert.match(migration, /returns jsonb[\\s\\S]*for update skip locked/i);
   assert.match(migration, /lease_expires_at < now\(\)/i);
   assert.match(migration, /p_lease_seconds not between 15 and 900/i);
   assert.match(migration, /attempts < v_task\.max_attempts/i);
