@@ -1,6 +1,7 @@
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { createRemoteJWKSet, jwtVerify } from "npm:jose@5.9.6";
+import { XMLParser } from "npm:fast-xml-parser@4.5.3";
 
 const JWKS = createRemoteJWKSet(new URL("https://token.actions.githubusercontent.com/.well-known/jwks"));
 const EXPECTED_REPO = "1tmani/selene-ethereal-butterfly-space";
@@ -24,16 +25,34 @@ function safeFeedUrl(raw: unknown): URL | null {
   } catch { return null; }
 }
 function extractEntries(xml: string) {
-  const doc = new DOMParser().parseFromString(xml, "text/xml");
-  if (!doc || doc.querySelector("parsererror")) throw new Error("invalid_feed_xml");
-  const nodes = [...doc.querySelectorAll("item, entry")].slice(0, 15);
-  return nodes.flatMap((node) => {
-    const title = (node.querySelector("title")?.textContent ?? "").trim().slice(0, 500);
-    const linkNode = node.querySelector("link");
-    const rawLink = linkNode?.getAttribute("href") || linkNode?.textContent || "";
-    const published = (node.querySelector("pubDate, published, updated")?.textContent ?? "").trim();
+  const parser = new XMLParser({
+    ignoreAttributes: false,
+    attributeNamePrefix: "@_",
+    textNodeName: "#text",
+    cdataPropName: "__cdata",
+    trimValues: true,
+  });
+  const parsed = parser.parse(xml);
+  const raw = parsed?.rss?.channel?.item ?? parsed?.feed?.entry ?? [];
+  const nodes = (Array.isArray(raw) ? raw : [raw]).slice(0, 15);
+  const textValue = (value: unknown): string => {
+    if (typeof value === "string" || typeof value === "number") return String(value).trim();
+    if (value && typeof value === "object") {
+      const row = value as Record<string, unknown>;
+      return String(row["#text"] ?? row["__cdata"] ?? "").trim();
+    }
+    return "";
+  };
+  return nodes.flatMap((node: Record<string, unknown>) => {
+    const title = textValue(node.title).slice(0, 500);
+    const linkValue = node.link;
+    const rawLink = Array.isArray(linkValue) ? linkValue[0] : linkValue;
+    const linkText = rawLink && typeof rawLink === "object"
+      ? String((rawLink as Record<string, unknown>)["@_href"] ?? textValue(rawLink))
+      : textValue(rawLink);
+    const published = textValue(node.pubDate ?? node.published ?? node.updated);
     try {
-      const link = new URL(rawLink);
+      const link = new URL(linkText);
       if (link.protocol !== "https:" || !title) return [];
       return [{ title, url: link.toString(), published: published || null }];
     } catch { return []; }
