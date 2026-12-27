@@ -17,11 +17,13 @@ jobs:
       - name: Checkout engine files only
         uses: actions/checkout@v4
         with:
-          sparse-checkout: engine
+          sparse-checkout: |
+            engine
+            supabase/migrations
           sparse-checkout-cone-mode: true
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Run all deterministic engine tests
+      - name: Run deterministic engine and migration contract tests
         run: node --test engine/*.test.mjs
