@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T09:19:06.901Z",
+  "updated_at": "2026-12-27T15:36:08+05:30",
   "records": [
     {
       "company_name": "SOLARA",
@@ -131,6 +131,38 @@
       "contact_note": "Official site describes its house-of-brands and partner proposition but no verified marketing/ecommerce decision-maker contact was identified. Public support contacts are not treated as sales consent. No outreach sent.",
       "deduplication": "Checked Supabase selene_prospect_pipeline and local inbox on 2026-12-26; no exact-name match before this insertion.",
       "next_step": "Find a verified commercial, ecommerce or growth decision-maker before qualification or outreach."
+    },
+    {
+      "company_name": "HOCCO",
+      "category": "D2C ice cream and food retail",
+      "status": "researched_unqualified",
+      "signal": "Reported ₹460 crore funding from Sofina for manufacturing and distribution expansion.",
+      "signal_date": "2026-12-23",
+      "source_urls": [
+        "https://retail.economictimes.indiatimes.com/news/industry/weekly-funding-recap-consumer-and-retail-brands-raise-over-rs-996-crore/137053077",
+        "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/"
+      ],
+      "official_domain": "https://www.hocco.in/",
+      "official_contact_route": "https://www.hocco.in/contact/",
+      "contact_note": "Official site publishes a general sales/contact route and lists marketing leadership, but no direct business-development email verified. Generic contact is not consent to unsolicited marketing.",
+      "deduplication": "Checked public.selene_prospect_pipeline exact-name query and local inbox normalized company name; no existing HOCCO record found.",
+      "next_step": "Verify a relevant marketing/ecommerce decision-maker and accepted vendor enquiry route before qualification; no outreach sent."
+    },
+    {
+      "company_name": "Yu Foods",
+      "category": "D2C packaged foods and ecommerce",
+      "status": "researched_unqualified",
+      "signal": "Reported USD 7 million funding during the week of 21–25 Dec 2026; expansion intent requires original-source review.",
+      "signal_date": "2026-12-21",
+      "source_urls": [
+        "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+        "https://www.yufoods.com/"
+      ],
+      "official_domain": "https://www.yufoods.com/",
+      "official_contact_route": "https://www.yufoods.com/",
+      "contact_note": "Official site lists a general hello@yufoodlabs.com contact; no marketing or partnership consent or named decision-maker verified.",
+      "deduplication": "Checked public.selene_prospect_pipeline exact-name query and local inbox normalized company name; no existing Yu Foods record found.",
+      "next_step": "Verify a suitable growth/ecommerce contact and permitted commercial enquiry route; no outreach sent."
     }
   ],
   "note": "Only named companies with direct source URLs, recent actionable signals and deduplication checks belong here. Raw RSS items belong in raw-source-signals.json."
