@@ -96,18 +96,17 @@ Deno.serve(async (req: Request) => {
 
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 12000);
-    let response: Response;
+    let xml = "";
     try {
-      response = await fetch(feedUrl, {
+      const response = await fetch(feedUrl, {
         headers: { "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml" },
         signal: controller.signal,
       });
+      if (!response.ok) throw new Error("feed_http_" + response.status);
+      const contentType = response.headers.get("content-type") || "";
+      if (!/(xml|rss|atom)/i.test(contentType)) throw new Error("unexpected_feed_content_type");
+      xml = await response.text();
     } finally { clearTimeout(timeout); }
-
-    if (!response.ok) throw new Error("feed_http_" + response.status);
-    const contentType = response.headers.get("content-type") || "";
-    if (!/(xml|rss|atom)/i.test(contentType)) throw new Error("unexpected_feed_content_type");
-    const xml = await response.text();
     if (xml.length > 1_000_000) throw new Error("feed_too_large");
 
     const entries = extractEntries(xml);
