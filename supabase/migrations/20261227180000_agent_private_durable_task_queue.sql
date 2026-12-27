@@ -88,7 +88,7 @@ revoke all on all tables in schema agent_private from public, anon, authenticate
 grant select, insert, update, delete on all tables in schema agent_private to service_role;
 grant usage, select on all sequences in schema agent_private to service_role;
 
-create or replace function agent_private.enqueue_task(
+create or replace function public.agent_enqueue_task(
   p_task_type text,
   p_objective text,
   p_payload jsonb,
@@ -118,7 +118,7 @@ begin
 end;
 $$;
 
-create or replace function agent_private.claim_task(
+create or replace function public.agent_claim_task(
   p_worker_id text,
   p_lease_seconds integer default 120
 ) returns setof agent_private.tasks
@@ -178,7 +178,7 @@ begin
 end;
 $$;
 
-create or replace function agent_private.heartbeat_task(
+create or replace function public.agent_heartbeat_task(
   p_task_id uuid,
   p_lease_token uuid,
   p_lease_seconds integer default 120
@@ -197,7 +197,7 @@ begin
 end;
 $$;
 
-create or replace function agent_private.finish_task(
+create or replace function public.agent_finish_task(
   p_task_id uuid,
   p_lease_token uuid,
   p_result jsonb
@@ -226,7 +226,7 @@ begin
 end;
 $$;
 
-create or replace function agent_private.fail_task(
+create or replace function public.agent_fail_task(
   p_task_id uuid,
   p_lease_token uuid,
   p_error jsonb,
@@ -262,15 +262,15 @@ begin
 end;
 $$;
 
-revoke all on function agent_private.enqueue_task(text,text,jsonb,text,smallint,smallint) from public, anon, authenticated;
-revoke all on function agent_private.claim_task(text,integer) from public, anon, authenticated;
-revoke all on function agent_private.heartbeat_task(uuid,uuid,integer) from public, anon, authenticated;
-revoke all on function agent_private.finish_task(uuid,uuid,jsonb) from public, anon, authenticated;
-revoke all on function agent_private.fail_task(uuid,uuid,jsonb,timestamptz) from public, anon, authenticated;
-grant execute on function agent_private.enqueue_task(text,text,jsonb,text,smallint,smallint) to service_role;
-grant execute on function agent_private.claim_task(text,integer) to service_role;
-grant execute on function agent_private.heartbeat_task(uuid,uuid,integer) to service_role;
-grant execute on function agent_private.finish_task(uuid,uuid,jsonb) to service_role;
-grant execute on function agent_private.fail_task(uuid,uuid,jsonb,timestamptz) to service_role;
+revoke all on function public.agent_enqueue_task(text,text,jsonb,text,smallint,smallint) from public, anon, authenticated;
+revoke all on function public.agent_claim_task(text,integer) from public, anon, authenticated;
+revoke all on function public.agent_heartbeat_task(uuid,uuid,integer) from public, anon, authenticated;
+revoke all on function public.agent_finish_task(uuid,uuid,jsonb) from public, anon, authenticated;
+revoke all on function public.agent_fail_task(uuid,uuid,jsonb,timestamptz) from public, anon, authenticated;
+grant execute on function public.agent_enqueue_task(text,text,jsonb,text,smallint,smallint) to service_role;
+grant execute on function public.agent_claim_task(text,integer) to service_role;
+grant execute on function public.agent_heartbeat_task(uuid,uuid,integer) to service_role;
+grant execute on function public.agent_finish_task(uuid,uuid,jsonb) to service_role;
+grant execute on function public.agent_fail_task(uuid,uuid,jsonb,timestamptz) to service_role;
 
-comment on schema agent_private is 'Private durable agent task state. Keep this schema out of the Supabase Data API exposed schemas.';
+comment on schema agent_private is 'Private durable agent task state. Keep this schema out of the Supabase Data API exposed schemas. Public agent_* RPC wrappers are service_role-only.';
