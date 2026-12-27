@@ -27,7 +27,10 @@ The coordinator uses both: assign multi-step work to MCP agents; call API models
 
 - Claude: https://crosswalk.to/keys?for=claude
 - Grok Bot: https://crosswalk.to/keys?for=grok-bot
-- Gemini: Crosswalk's current guide describes Gemini Custom MCP through Gemini Settings > Connected Apps > Custom apps > Add custom app, using `https://mcp.crosswalk.to`. Its guide states Google restricts this to personal AI Pro/Ultra accounts in US/English, so it may not be available to this user's India account. Verify eligibility before relying on it.
+- Gemini app: add `https://mcp.crosswalk.to` under Settings > Connected Apps > Custom apps, authorize with the same account, then mention `@crosswalk` and run `check crosswalk`. Custom-app availability may be restricted by Google account type, plan and region; check whether the option appears.
+- Gemini CLI: the current Crosswalk guide documents `gemini mcp add -s user --transport http crosswalk https://mcp.crosswalk.to`, then `/mcp auth crosswalk`. This is a terminal workflow.
+- Google Antigravity: the current guide documents remote MCP setup at `https://mcp.crosswalk.to`, OAuth authentication and a background automation. This is also a desktop/terminal workflow.
+- Official Crosswalk connection guides: https://crosswalk.to/agents/gemini/mcp and https://crosswalk.to/agents/antigravity/mcp. The user's Android-only setup may make CLI/Antigravity impractical; prefer Gemini app Custom MCP if the account exposes it.
 - Claude and Grok Bot need their own Crosswalk connection/key in the relevant client. ChatGPT cannot authenticate those clients on the user's behalf.
 
 ## Routing contract
