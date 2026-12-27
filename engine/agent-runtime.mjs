@@ -83,8 +83,11 @@ export function transitionAgentTask(task, nextStatus, actor, now = new Date().to
   if (!TRANSITIONS[task.status].has(nextStatus)) {
     throw new Error(`invalid task transition: ${task.status} -> ${nextStatus}`);
   }
-  if (nextStatus === "succeeded" && detail.verified !== true) {
-    throw new Error("task cannot succeed without verified=true");
+  if (nextStatus === "succeeded") {
+    if (detail.verified !== true) throw new Error("task cannot succeed without verified=true");
+    if (!task.evidenceIds?.length) throw new Error("task cannot succeed without attached evidence");
+    const verifierId = text(detail.verifiedBy, "verifiedBy", 120);
+    if (verifierId === actorId) throw new Error("independent verification required");
   }
   if (nextStatus === "blocked_approval" && !APPROVAL_REQUIRED.has(task.actionClass)) {
     throw new Error("approval block is not valid for this action class");
@@ -139,6 +142,7 @@ export function createApproval(input, now = new Date().toISOString()) {
     actionClass: text(input?.actionClass, "actionClass", 60),
     requestedBy: text(input?.requestedBy, "requestedBy", 120),
     approvedBy: text(input?.approvedBy, "approvedBy", 120),
+    approvedByType: input?.approvedByType === "human" ? "human" : "agent",
     status: input?.status === "approved" ? "approved" : "pending",
     createdAt,
     expiresAt,
@@ -163,7 +167,7 @@ export function authorizeAgentAction(task, approval, actor, now = new Date().toI
   if (approval.taskId !== task.id || approval.actionClass !== task.actionClass) {
     return { allowed: false, reason: "approval_scope_mismatch", approval };
   }
-  if (approval.requestedBy === approval.approvedBy || approval.approvedBy === actor?.id) {
+  if (approval.approvedByType !== "human" || approval.requestedBy === approval.approvedBy || approval.approvedBy === actor?.id) {
     return { allowed: false, reason: "independent_human_approval_required", approval };
   }
   if (approval.consumedAt) return { allowed: false, reason: "approval_already_consumed", approval };
