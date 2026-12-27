@@ -69,3 +69,16 @@ Sources:
 3. Prospect qualification: HOCCO and Yu Foods still need a verified business decision-maker/contact route and lawful outreach basis.
 4. Partner monetisation: YoPips personal URL/rate requires authorized Creator Hub account confirmation; SEQUIANT awaits final legal-reviewed terms.
 5. No deployment was forced. Latest verified production deployment remains the READY deployment listed above.
+
+
+## Post-commit pipeline check (15:36–15:38 IST)
+
+The two durable-ledger commits triggered the existing Git-connected deployment pipeline automatically; no manual deployment command or billing change was used. The latest observed production pipeline records were:
+- `dpl_5zA1TUX66MW5m6nYELcNYDCc9vvZ` — READY for the prospect-inbox commit.
+- `dpl_EunRZWy9oyBaY5CEhYyQ3asWkrGi` — BUILDING for the operating-state commit.
+- `dpl_91b2JAzsUHjgmmozehXLhhLp6t3r` — QUEUED for the run-report commit.
+- GitHub Pages workflow for the report commit was pending at the time of inspection; superseded intermediate Pages runs were cancelled. This is a transient in-progress state, not a successful final deployment.
+- The previous verified production deployment `dpl_5hN329x5u8ydoDW8LcW4CHZ3Cvej` remains the last independently confirmed READY deployment on the www alias until the queued run completes.
+- The separate `selene-agent-lab` project was inspected read-only; it has no deployment and no domains. No settings or project data were changed.
+
+**Retry:** allow the existing pipeline to finish, then verify the resulting READY deployment and `/vault.html` before claiming the new ledger commits are live. Do not start another deployment while the current queue is active.
