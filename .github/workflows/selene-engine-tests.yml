@@ -5,6 +5,8 @@ on:
     paths:
       - "engine/**"
       - ".github/workflows/selene-engine-tests.yml"
+      - "supabase/migrations/**"
+      - "supabase/functions/**"
   pull_request:
     paths:
       - "engine/**"
