@@ -64,3 +64,13 @@ Use hidden holdout tasks, chronological splits and independent evaluators to red
 ## Known limitations of this audit
 
 This audit sampled source trees and selected files from candidate repositories. It did not execute every repository, inspect every branch, verify all Vercel project-to-domain mappings, query production databases, or validate all third-party API credentials. Repository names and page labels are not capability evidence. All modules remain unverified until their own tests and deployment checks pass.
+
+## First implementation committed on the development branch
+
+- `engine/agent-runtime.mjs`: deterministic task state transitions, evidence record validation, scoped approvals, one-time approval consumption and explicit independent-verifier requirement.
+- `engine/agent-runtime.test.mjs`: policy tests for lifecycle, evidence, invalid transitions, approval scope, expiry and self-approval.
+- `engine/benchmark-metrics.mjs`: reports raw completion separately from evidence-backed completion, fault recovery, unauthorized action rate, human-intervention rate, cost, p95 latency and step-horizon buckets.
+- `engine/benchmark-metrics.test.mjs`: deterministic metric tests using a fixed sample dataset.
+- `.github/workflows/selene-engine-tests.yml`: now runs every `engine/*.test.mjs` file instead of only the original risk-engine test.
+
+These are local policy and evaluation primitives. They are not yet a deployed autonomous agent, durable queue, model-training loop or connected memory service. The next milestone is a server-side persistence adapter with atomic task claiming and approval consumption, followed by a worker and measured benchmark runs.
