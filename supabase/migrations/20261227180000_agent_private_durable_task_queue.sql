@@ -262,6 +262,79 @@ begin
 end;
 $$;
 
+
+create or replace function public.agent_record_evidence(
+  p_task_id uuid,
+  p_lease_token uuid,
+  p_source_url text,
+  p_source_title text,
+  p_source_published_at timestamptz,
+  p_content_sha256 text,
+  p_claim text,
+  p_confidence numeric default null
+) returns uuid
+language plpgsql
+security definer
+set search_path = pg_catalog, agent_private
+as $
+declare v_id uuid;
+begin
+  if not exists (
+    select 1 from agent_private.tasks
+    where id = p_task_id and status = 'running'
+      and lease_token = p_lease_token and lease_expires_at > now()
+  ) then raise exception 'active task lease required'; end if;
+
+  insert into agent_private.task_evidence(
+    task_id,source_url,source_title,source_published_at,content_sha256,claim,confidence
+  ) values (
+    p_task_id,p_source_url,p_source_title,p_source_published_at,
+    p_content_sha256,p_claim,p_confidence
+  )
+  on conflict(task_id,source_url,content_sha256) do update
+    set source_url = excluded.source_url
+  returning id into v_id;
+  return v_id;
+end;
+$;
+
+create or replace function public.agent_save_checkpoint(
+  p_task_id uuid,
+  p_lease_token uuid,
+  p_workflow_version text,
+  p_step_index integer,
+  p_checkpoint jsonb,
+  p_input_sha256 text default null,
+  p_output_sha256 text default null
+) returns boolean
+language plpgsql
+security definer
+set search_path = pg_catalog, agent_private
+as $
+begin
+  if not exists (
+    select 1 from agent_private.tasks
+    where id = p_task_id and status = 'running'
+      and lease_token = p_lease_token and lease_expires_at > now()
+  ) then return false; end if;
+
+  insert into agent_private.task_checkpoints(
+    task_id,workflow_version,step_index,checkpoint,input_sha256,output_sha256
+  ) values (
+    p_task_id,p_workflow_version,p_step_index,p_checkpoint,p_input_sha256,p_output_sha256
+  )
+  on conflict(task_id) do update set
+    workflow_version = excluded.workflow_version,
+    step_index = excluded.step_index,
+    checkpoint = excluded.checkpoint,
+    input_sha256 = excluded.input_sha256,
+    output_sha256 = excluded.output_sha256,
+    updated_at = now()
+  where agent_private.task_checkpoints.step_index <= excluded.step_index;
+  return found;
+end;
+$;
+
 revoke all on function public.agent_enqueue_task(text,text,jsonb,text,smallint,smallint) from public, anon, authenticated;
 revoke all on function public.agent_claim_task(text,integer) from public, anon, authenticated;
 revoke all on function public.agent_heartbeat_task(uuid,uuid,integer) from public, anon, authenticated;
@@ -272,5 +345,9 @@ grant execute on function public.agent_claim_task(text,integer) to service_role;
 grant execute on function public.agent_heartbeat_task(uuid,uuid,integer) to service_role;
 grant execute on function public.agent_finish_task(uuid,uuid,jsonb) to service_role;
 grant execute on function public.agent_fail_task(uuid,uuid,jsonb,timestamptz) to service_role;
+revoke all on function public.agent_record_evidence(uuid,uuid,text,text,timestamptz,text,text,numeric) from public, anon, authenticated;
+revoke all on function public.agent_save_checkpoint(uuid,uuid,text,integer,jsonb,text,text) from public, anon, authenticated;
+grant execute on function public.agent_record_evidence(uuid,uuid,text,text,timestamptz,text,text,numeric) to service_role;
+grant execute on function public.agent_save_checkpoint(uuid,uuid,text,integer,jsonb,text,text) to service_role;
 
 comment on schema agent_private is 'Private durable agent task state. Keep this schema out of the Supabase Data API exposed schemas. Public agent_* RPC wrappers are service_role-only.';
