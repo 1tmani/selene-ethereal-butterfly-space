@@ -14,8 +14,11 @@ jobs:
   engine-tests:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout engine files only
         uses: actions/checkout@v4
+        with:
+          sparse-checkout: engine
+          sparse-checkout-cone-mode: true
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
