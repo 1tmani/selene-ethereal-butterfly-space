@@ -75,3 +75,13 @@ Workflow: `.github/workflows/agent-worker.yml`
 ## Execution principle
 
 A commit is not a working service. A green static test is not a PostgreSQL integration test. A READY deployment is not proof of conversion. A prospect is not a customer. A customer is not revenue until payment is independently confirmed as cleared. Keep these distinctions in every future report.
+
+
+## Additional inventory and live deployment checks (2026-12-27)
+
+- GitHub account inventory returned 66 repositories owned by `1tmani`; the list is available through the connected GitHub account. This is an inventory count, not a complete source audit of all 66.
+- Vercel team inventory returned 37 projects.
+- The canonical Selene public project `selene_omega_final_fixed` has a READY production deployment `dpl_6fMzkUFZh15sHyScjLmoqKyCEWap` from main commit `de74e4578465c9156b67a9e613978cc3830fe3b2`, with `www.seleneetherealbutterfly.space` attached.
+- The separate Vercel project `selene-trade-intelligence` is not live; its latest deployment is ERROR. Build logs confirm the exact failure: configured Root Directory `trade-intelligence` does not exist in the linked repository. No Vercel settings were changed. Do not solve this by creating an arbitrary folder; inspect intended source layout and project ownership first.
+- Current Supabase application schema remains 50 public tables. Pipeline counts at the time of inspection: 73 prospects, 18 outreach activities, 21 affiliate-link rows, 59 site events and 0 Vault orders. Site events are not unique visitors, and zero Vault orders means no paid Vault customer is verified.
+- Latest known production deployment remains READY; the Vercel trade-intelligence preview failures are isolated to that separate project and do not indicate the canonical www site is down.
