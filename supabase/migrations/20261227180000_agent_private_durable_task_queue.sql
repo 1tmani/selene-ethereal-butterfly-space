@@ -126,7 +126,7 @@ language plpgsql
 security definer
 set search_path = pg_catalog, agent_private
 as $$
-declare v_task agent_private.tasks%rowtype;
+declare v_task agent_private.tasks%rowtype; v_previous_status text;
 begin
   if p_worker_id is null or length(p_worker_id) not between 1 and 160 then
     raise exception 'invalid worker id';
@@ -134,6 +134,18 @@ begin
   if p_lease_seconds not between 15 and 900 then
     raise exception 'lease must be between 15 and 900 seconds';
   end if;
+
+  with exhausted as (
+    update agent_private.tasks
+    set status = 'failed', worker_id = null, lease_token = null, lease_expires_at = null,
+        completed_at = now(), updated_at = now(),
+        last_error = jsonb_build_object('code','lease_expired_attempts_exhausted')
+    where status = 'running' and lease_expires_at < now() and attempts >= max_attempts
+    returning id
+  )
+  insert into agent_private.task_events(task_id,event_type,from_status,to_status,actor,details)
+  select id,'lease_expired_exhausted','running','failed','system','{"reason":"attempt budget exhausted"}'::jsonb
+  from exhausted;
 
   select * into v_task
   from agent_private.tasks t
@@ -147,6 +159,7 @@ begin
   limit 1;
 
   if not found then return; end if;
+  v_previous_status := v_task.status;
 
   update agent_private.tasks
   set status = 'running',
@@ -159,7 +172,7 @@ begin
   returning * into v_task;
 
   insert into agent_private.task_events(task_id,event_type,from_status,to_status,actor,details)
-  values (v_task.id,'claimed',v_task.status,'running',p_worker_id,
+  values (v_task.id,'claimed',v_previous_status,'running',p_worker_id,
           jsonb_build_object('attempt',v_task.attempts,'lease_expires_at',v_task.lease_expires_at));
   return next v_task;
 end;
@@ -195,13 +208,17 @@ set search_path = pg_catalog, agent_private
 as $$
 declare v_worker text;
 begin
+  select worker_id into v_worker from agent_private.tasks
+  where id = p_task_id and status = 'running' and lease_token = p_lease_token
+    and lease_expires_at > now() for update;
+  if not found then return false; end if;
+
   update agent_private.tasks
   set status = 'succeeded', result = coalesce(p_result, '{}'::jsonb),
       worker_id = null, lease_token = null, lease_expires_at = null,
       completed_at = now(), updated_at = now()
   where id = p_task_id and status = 'running' and lease_token = p_lease_token
     and lease_expires_at > now()
-  returning worker_id into v_worker;
   if not found then return false; end if;
   insert into agent_private.task_events(task_id,event_type,from_status,to_status,actor)
   values (p_task_id,'completed','running','succeeded',coalesce(v_worker,'worker'));
