@@ -82,3 +82,10 @@ The pure planner in `engine/model-router-policy.mjs`:
 ## What is not yet operational
 
 No external model agent is connected, no Vercel AI Gateway API key/budget is configured, no live multi-provider call has been made, and no repeated autonomous council run has been demonstrated. This document and planner are implementation foundations, not proof of autonomy.
+
+
+## Latest CI verification (2026-12-27)
+- GitHub Actions run 52102925703 passed on commit 02f8b4410da20f2498ba88cddc91f523da543b5d.
+- 49 Node tests passed, 0 failed, including six new model-router policy tests.
+- Deno type-check of the first RSS Edge worker passed in the same workflow.
+- This validates deterministic policy code and static/type checks only; it does not validate real provider credentials, a live MCP handoff, a Gateway API request, or production persistence.
