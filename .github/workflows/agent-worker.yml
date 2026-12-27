@@ -1,0 +1,46 @@
+name: Selene Agent Queue Worker
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: selene-agent-queue-worker
+  cancel-in-progress: false
+
+jobs:
+  process-one-task:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Request scoped GitHub Actions identity token
+        id: identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          RESPONSE="$(curl --fail --silent --show-error \
+            -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "${ACTIONS_ID_TOKEN_REQUEST_URL}&audience=selene-agent-worker")"
+          TOKEN="$(printf '%s' "$RESPONSE" | jq -r '.value')"
+          test -n "$TOKEN"
+          test "$TOKEN" != "null"
+          echo "::add-mask::$TOKEN"
+          echo "token=$TOKEN" >> "$GITHUB_OUTPUT"
+
+      - name: Process one bounded read-only task
+        env:
+          AGENT_TOKEN: ${{ steps.identity.outputs.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail-with-body --silent --show-error --max-time 30 \
+            -X POST \
+            -H "Authorization: Bearer $AGENT_TOKEN" \
+            -H "Content-Type: application/json" \
+            --data '{}' \
+            "https://twvizbytajcehvfeephj.supabase.co/functions/v1/agent-worker"
