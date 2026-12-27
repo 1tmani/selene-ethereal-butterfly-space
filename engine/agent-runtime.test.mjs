@@ -90,17 +90,17 @@ test("high-impact actions require a scoped, independent, unexpired approval", ()
     createAgentTask({ ...taskInput, actionClass: "production_deploy", risk: "critical" }, now),
     "running", { id: "worker-1", type: "agent" }, now,
   );
-  assert.equal(authorizeAgentAction(task, null, { id: "worker-1" }, now).reason, "approval_missing");
+  assert.equal(authorizeAgentAction(task, null, { id: "worker-1", type: "agent" }, now).reason, "approval_missing");
   const approval = createApproval({
     id: "approval-1", taskId: task.id, actionClass: "production_deploy",
     requestedBy: "worker-1", approvedBy: "owner-1", approvedByType: "human", status: "approved",
     expiresAt: "2026-12-27T11:00:00.000Z",
   }, now);
-  const decision = authorizeAgentAction(task, approval, { id: "worker-1" }, now);
+  const decision = authorizeAgentAction(task, approval, { id: "worker-1", type: "agent" }, now);
   assert.equal(decision.allowed, true);
   assert.equal(decision.reason, "approved_once");
   assert.equal(decision.approval.consumedAt, now);
-  assert.equal(authorizeAgentAction(task, decision.approval, { id: "worker-1" }, now).reason, "approval_already_consumed");
+  assert.equal(authorizeAgentAction(task, decision.approval, { id: "worker-1", type: "agent" }, now).reason, "approval_already_consumed");
 });
 
 test("approval cannot authorize a different task or action", () => {
@@ -113,7 +113,7 @@ test("approval cannot authorize a different task or action", () => {
     requestedBy: "worker-1", approvedBy: "owner-1", approvedByType: "human", status: "approved",
     expiresAt: "2026-12-27T11:00:00.000Z",
   }, now);
-  assert.equal(authorizeAgentAction(task, approval, { id: "worker-1" }, now).reason, "approval_scope_mismatch");
+  assert.equal(authorizeAgentAction(task, approval, { id: "worker-1", type: "agent" }, now).reason, "approval_scope_mismatch");
 });
 
 test("self-approval and approval by the acting agent are rejected", () => {
@@ -126,7 +126,7 @@ test("self-approval and approval by the acting agent are rejected", () => {
     requestedBy: "agent-1", approvedBy: "agent-1", approvedByType: "human", status: "approved",
     expiresAt: "2026-12-27T11:00:00.000Z",
   }, now);
-  assert.equal(authorizeAgentAction(task, selfApproval, { id: "agent-1" }, now).reason, "independent_human_approval_required");
+  assert.equal(authorizeAgentAction(task, selfApproval, { id: "agent-1", type: "agent" }, now).reason, "independent_human_approval_required");
 });
 
 test("expired approvals are rejected", () => {
@@ -139,5 +139,5 @@ test("expired approvals are rejected", () => {
     requestedBy: "worker-1", approvedBy: "owner-1", status: "approved",
     expiresAt: "2026-12-27T10:30:00.000Z",
   }, now);
-  assert.equal(authorizeAgentAction(task, approval, { id: "worker-1" }, "2026-12-27T10:30:00.000Z").reason, "approval_expired");
+  assert.equal(authorizeAgentAction(task, approval, { id: "worker-1", type: "agent" }, "2026-12-27T10:30:00.000Z").reason, "approval_expired");
 });
