@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -302,23 +302,39 @@
     }
   ],
   "last_run": {
-    "checked_at": "2026-12-22T15:58:00+05:30",
-    "source_commit_before_run": "02b474a4323ff456124e100524515e5ceee15ed0",
-    "website_status": "Homepage, /vault.html and /sitemap.xml returned HTTP 200 after deployment dpl_AWbahnLkrLf73PJYTqJKJwRFCiAV (READY, commit 85ad963a6114701d4c1ae3d4078d4c185bdf3734). Verified homepage CTA 'Open free risk snapshot' and both new canonical guide URLs in the live sitemap. /robots.txt also returned HTTP 200. Runtime errors: none in the last 24h. A follow-on operations-report-only commit is building; the verified site change is already live.",
-    "customer_research": "72 prospect rows, 18 outreach records. Current D2C candidates SOLARA, Creme Castle and Basil remain unqualified due missing appropriate commercial contacts; Jewelbox official domain surfaced but no verified marketing contact or corroborated funding signal. No new lead inserted and no outreach sent.",
-    "affiliate_status": "AIFO last substantive reply 16 Dec; 17 Dec request for remaining written terms has no reply. AquaFunded confirmed India affiliate eligibility but attribution remains pending and checkout unavailable. SEQUIANT application would require acceptance of online terms; no account or terms accepted. Blueberry Funded declined 21 Dec. FundedSquad personal tracking link remains unverified. No new link promoted.",
-    "automation_status": "Four existing TinyFish monitors remain listed active; latest prop monitor report checked 22 Dec 09:34 UTC. TinyFish wallet USD 0.996, auto-reload unconfigured; no paid TinyFish or Firecrawl action used. Vercel Web Analytics is not enabled; count_pageviews returned web_analytics_not_enabled. Vercel runtime error query returned none in 24h.",
-    "site_events_or_revenue": "Supabase counts: 55 site events (not unique visitors), 0 Vault orders, 0 partner leads. No customer, payment, commission or revenue claim.",
-    "blockers": [
-      "Vercel Web Analytics disabled; unique visitors and pageview totals unavailable through Vercel analytics. Supabase site_events count is not a unique-visitor metric.",
-      "AIFO commission attribution window, qualifying basis, payout method/schedule and promotion restrictions remain unconfirmed; public FAQ rate conflicts with email headline.",
-      "AquaFunded attribution window and working checkout destination remain unresolved.",
-      "SEQUIANT application requires ticking online terms; minimum payout visible only after CRM account creation. Owner approval required before acceptance/account creation.",
-      "FundedSquad personal link and India payout terms remain unverified.",
-      "Apex and www still serve different content; no DNS or domain assignment change made.",
-      "Vault paid checkout remains paused pending end-to-end payment and fulfilment test."
+    "date": "2026-12-27",
+    "status": "partial_complete",
+    "snapshot": {
+      "latest_main_commit_before_run": "e31717403eb9e9e718612cc6f81d10fbe338db69",
+      "latest_production_deployment_before_run": "dpl_5hN329x5u8ydoDW8LcW4CHZ3Cvej",
+      "production_deployment_state": "READY",
+      "supabase_counts": {
+        "prospects": 73,
+        "outreach": 18,
+        "partners": 0,
+        "affiliate_links": 21,
+        "site_events": 59
+      },
+      "analytics": "site event table contains 59 records; no web analytics integration enabled in Vercel project"
+    },
+    "completed": [
+      "Read operating control, operating state, ops report, monitor report and local prospect inbox.",
+      "Reviewed Vercel production project and latest deployment metadata; READY deployment aliases include www.seleneetherealbutterfly.space.",
+      "Archived two new dated consumer/D2C funding candidates, HOCCO and Yu Foods, in data/prospect-inbox.json after local and Supabase exact-name deduplication. Both remain researched_unqualified; no outreach sent.",
+      "Reviewed new partner-related email threads: YoPips reward code is not a personal affiliate URL; official Creator Hub terms are documented but no personal link was issued. OnEdge promotional email is not an approval. WeCopyTrade message is explicitly a hypothetical commission example, not earned revenue. SEQUIANT final terms still pending."
     ],
-    "latest_run_report": "data/daily-run-2026-12-22-revenue-builder.md"
+    "blockers": [
+      "Live-site direct HTTP inspection via web reader failed; Vercel API confirms latest production deployment READY and www alias, but route-level HTTP verification was not independently completed in this run.",
+      "Vercel Web Analytics is not enabled; Supabase site_events has 59 records but this run did not establish visitor or conversion counts.",
+      "No verified marketing/partnership decision-maker or consent basis for new prospects; no outreach sent."
+    ],
+    "next_queue": [
+      "Engine A: recheck live www and /vault.html directly; preserve paused paid-report status until payment/fulfilment tests pass.",
+      "Engine B: add a new search page only after a distinct query gap and useful content angle are validated; keep current sitemap and robots unchanged.",
+      "Engine C: verify a named business contact or explicit vendor-intake route for HOCCO and Yu Foods; do not email generic customer-support addresses.",
+      "Engine D: retrieve YoPips Creator Hub eligibility and personal referral URL only if account access is already authorized; do not enrol or accept terms automatically. Wait for SEQUIANT final terms.",
+      "Engine E: continue workflow-level checks and keep candidate deduplication in the GitHub fallback inbox."
+    ]
   },
   "latest_recovery": {
     "date": "2026-12-06",
