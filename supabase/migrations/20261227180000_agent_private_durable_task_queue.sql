@@ -121,7 +121,7 @@ $$;
 create or replace function public.agent_claim_task(
   p_worker_id text,
   p_lease_seconds integer default 120
-) returns setof agent_private.tasks
+) returns jsonb
 language plpgsql
 security definer
 set search_path = pg_catalog, agent_private
@@ -158,7 +158,7 @@ begin
   for update skip locked
   limit 1;
 
-  if not found then return; end if;
+  if not found then return null; end if;
   v_previous_status := v_task.status;
 
   update agent_private.tasks
@@ -174,9 +174,9 @@ begin
   insert into agent_private.task_events(task_id,event_type,from_status,to_status,actor,details)
   values (v_task.id,'claimed',v_previous_status,'running',p_worker_id,
           jsonb_build_object('attempt',v_task.attempts,'lease_expires_at',v_task.lease_expires_at));
-  return next v_task;
+  return to_jsonb(v_task);
 end;
-$$;
+$;
 
 create or replace function public.agent_heartbeat_task(
   p_task_id uuid,
