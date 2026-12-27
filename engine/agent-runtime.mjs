@@ -136,14 +136,20 @@ export function createApproval(input, now = new Date().toISOString()) {
   if (new Date(expiresAt).getTime() <= new Date(createdAt).getTime()) {
     throw new RangeError("approval expiry must be in the future");
   }
+  const status = input?.status === "approved" ? "approved" : "pending";
+  const approvedByType = text(input?.approvedByType, "approvedByType", 20);
+  if (!["human", "agent"].includes(approvedByType)) throw new TypeError("approvedByType must be human or agent");
+  if (status === "approved" && approvedByType !== "human") {
+    throw new Error("only an authenticated human approver may approve an action");
+  }
   return Object.freeze({
     id: text(input?.id, "id", 120),
     taskId: text(input?.taskId, "taskId", 100),
     actionClass: text(input?.actionClass, "actionClass", 60),
     requestedBy: text(input?.requestedBy, "requestedBy", 120),
     approvedBy: text(input?.approvedBy, "approvedBy", 120),
-    approvedByType: input?.approvedByType === "human" ? "human" : "agent",
-    status: input?.status === "approved" ? "approved" : "pending",
+    approvedByType,
+    status,
     createdAt,
     expiresAt,
     consumedAt: null,
@@ -157,6 +163,9 @@ export function createApproval(input, now = new Date().toISOString()) {
 export function authorizeAgentAction(task, approval, actor, now = new Date().toISOString()) {
   if (!task || task.status !== "running") {
     return { allowed: false, reason: "task_not_running", approval };
+  }
+  if (actor?.type !== "agent" || typeof actor?.id !== "string" || !actor.id.trim()) {
+    return { allowed: false, reason: "invalid_agent_actor", approval };
   }
   if (!APPROVAL_REQUIRED.has(task.actionClass)) {
     return { allowed: true, reason: "low_impact_action", approval };
