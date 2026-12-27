@@ -1127,5 +1127,59 @@
       "Apex/www content routing mismatch and partner programme terms remain unchanged."
     ],
     "next_retry": "Re-run route-level site checks through Ops Sentinel; review the next Kharesiya decision-maker source; recheck Goat India affiliate eligibility; await final SEQUIANT terms; keep pending partner links unpublished."
+  },
+  "latest_autonomous_run_2026_12_27": {
+    "checked_at": "2026-12-27T09:31:11+05:30",
+    "report": "data/daily-run-2026-12-27.md",
+    "source_commit_before_run": "16de19a2ad074071813106353da827347b3acd80",
+    "free_funding": {
+      "fundingtraders_tryout": "official $1K free MT5 offer verified for new users; India not on official restricted list; user eligibility unverified; disqualified for user's seconds-style holding due minimum weighted average 2 minutes / trades <=15 seconds prohibited; 2027-01-03 rules change pending",
+      "brightfunded_f1kc": "official $1K free offer; India not restricted; claim requires no active accounts; existing user account recorded, active status unknown; post-pass Risk Team security check; XAUUSD leverage unverified; not personally cleared",
+      "mast": "rejected: mandatory $49/month subscription on funding day (then $59 after Dec 31), plus VAT",
+      "ftmo_trial": "practice only; no rewards or funded account",
+      "goat_competition": "excluded: leaderboard/competition"
+    },
+    "partner_review": {
+      "goat_funded_trader": "official affiliate terms rechecked 2026-12-24; 15% first/10% repeat/5% subaffiliate; 30-day cookie; 30-day hold; $100 minimum; India payout eligibility unverified; no approval",
+      "octofunded": "official journal confirms 30%/10% discount/60-day referral/14-day hold/$50 minimum/Friday USDT requests; India and MT5 gaps remain; unapproved"
+    },
+    "inbox": "No substantive provider replies found in last 14 days; only promotional/seasonal mail. No duplicate follow-up sent.",
+    "monitors": {
+      "active_checked": 4,
+      "ids": [
+        "84ce7767-aca4-4bd7-a78f-349ba06e71aa",
+        "fe0a2ce8-d5b2-4f7c-b1f6-390ac48bc9d4",
+        "6fd2203f-14a9-4da3-9bf2-faa700c74802",
+        "6208abb7-3566-4443-ae5d-d9984430965b"
+      ],
+      "result": "All 4 HTTP 200, 10 results each",
+      "cost_usd": 0.02,
+      "wallet": "not re-read; last observed 0.856 USD on 2026-12-24",
+      "new_signal": "ZeroTrade tech vendor candidate; other MT5 technology and D2C signals deduplicated against recent findings"
+    },
+    "database": {
+      "prospects": 73,
+      "outreach": 18,
+      "partner_leads": 0,
+      "affiliate_links": 21,
+      "site_events": 59,
+      "vault_orders": 0
+    },
+    "website": {
+      "project": "selene_omega_final_fixed",
+      "production_deployment": "dpl_Cu4xx1UR2X2P6jq33n8TxXAjKpzT",
+      "status": "READY",
+      "commit": "16de19a2ad074071813106353da827347b3acd80",
+      "www_alias": true,
+      "route_level_public_fetch": "not verified; web reader inaccessible; latest Ops Sentinel 26 Dec reported HTTP 200",
+      "content_changed": false
+    },
+    "blockers": [
+      "FundingTraders new-user eligibility for this user's existing account status unknown",
+      "FundingTraders seconds-style strategy conflicts with 2-minute weighted average holding requirement",
+      "BrightFunded active-account claim condition and post-pass risk-team check",
+      "India payout method availability not verified for FundingTraders or Goat affiliate"
+    ],
+    "next_retry": "28 Dec: inspect only for substantive provider replies; 3 Jan after 12:00 UTC: recheck FundingTraders new Try Out rules; 29 Dec: recheck India affiliate payout eligibility for pending Goat/Octo candidates."
   }
 }
