@@ -18,10 +18,10 @@ test('agent queue is isolated in a private schema with RLS enabled', () => {
 
 test('worker RPCs are restricted to service_role and pin search_path', () => {
   const functions = [
-    'enqueue_task', 'claim_task', 'heartbeat_task', 'finish_task', 'fail_task',
+    'agent_enqueue_task', 'agent_claim_task', 'agent_heartbeat_task', 'agent_finish_task', 'agent_fail_task',
   ];
   for (const fn of functions) {
-    assert.match(migration, new RegExp(`function agent_private\\.${fn}\\(`, 'i'));
+    assert.match(migration, new RegExp(`function public\\.${fn}\\(`, 'i'));
   }
   assert.equal((migration.match(/set search_path = pg_catalog, agent_private/gi) ?? []).length, 5);
   assert.match(migration, /grant execute on function agent_private\.claim_task\(text,integer\) to service_role/i);
