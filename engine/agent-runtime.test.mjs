@@ -136,7 +136,7 @@ test("expired approvals are rejected", () => {
   );
   const approval = createApproval({
     id: "approval-4", taskId: task.id, actionClass: "external_publish",
-    requestedBy: "worker-1", approvedBy: "owner-1", status: "approved",
+    requestedBy: "worker-1", approvedBy: "owner-1", approvedByType: "human", status: "approved",
     expiresAt: "2026-12-27T10:30:00.000Z",
   }, now);
   assert.equal(authorizeAgentAction(task, approval, { id: "worker-1", type: "agent" }, "2026-12-27T10:30:00.000Z").reason, "approval_expired");
