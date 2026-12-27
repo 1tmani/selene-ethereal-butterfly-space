@@ -30,3 +30,9 @@ jobs:
           node-version: 22
       - name: Run deterministic engine and migration contract tests
         run: node --test engine/*.test.mjs
+      - name: Set up Deno for Edge Function type checking
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Type-check the agent Edge worker
+        run: deno check --no-lock supabase/functions/agent-worker/index.ts
