@@ -29,8 +29,19 @@ test("task lifecycle increments attempts and requires verification to succeed", 
   const running = transitionAgentTask(queued, "running", { id: "worker-1", type: "agent" }, now);
   assert.equal(running.attempt, 1);
   assert.throws(() => transitionAgentTask(running, "succeeded", { id: "worker-1", type: "agent" }, now), /verified=true/);
-  const done = transitionAgentTask(running, "succeeded", { id: "worker-1", type: "agent" }, now, {
-    verified: true, result: { summary: "Evidence reviewed" },
+  assert.throws(() => transitionAgentTask(running, "succeeded", { id: "worker-1", type: "agent" }, now, {
+    verified: true, verifiedBy: "reviewer-1",
+  }), /attached evidence/);
+  assert.throws(() => transitionAgentTask(running, "succeeded", { id: "worker-1", type: "agent" }, now, {
+    verified: true, verifiedBy: "worker-1",
+  }), /independent verification/);
+  const evidence = createEvidence({
+    id: "ev-success", taskId: "task-1", evidenceType: "test_result",
+    source: "CI run 123", claim: "All acceptance tests passed", confidence: 1,
+  }, now);
+  const evidenced = attachEvidence(running, evidence);
+  const done = transitionAgentTask(evidenced, "succeeded", { id: "worker-1", type: "agent" }, now, {
+    verified: true, verifiedBy: "independent-reviewer", result: { summary: "Evidence reviewed" },
   });
   assert.equal(done.status, "succeeded");
   assert.equal(done.result.summary, "Evidence reviewed");
@@ -82,7 +93,7 @@ test("high-impact actions require a scoped, independent, unexpired approval", ()
   assert.equal(authorizeAgentAction(task, null, { id: "worker-1" }, now).reason, "approval_missing");
   const approval = createApproval({
     id: "approval-1", taskId: task.id, actionClass: "production_deploy",
-    requestedBy: "worker-1", approvedBy: "owner-1", status: "approved",
+    requestedBy: "worker-1", approvedBy: "owner-1", approvedByType: "human", status: "approved",
     expiresAt: "2026-12-27T11:00:00.000Z",
   }, now);
   const decision = authorizeAgentAction(task, approval, { id: "worker-1" }, now);
@@ -112,7 +123,7 @@ test("self-approval and approval by the acting agent are rejected", () => {
   );
   const selfApproval = createApproval({
     id: "approval-3", taskId: task.id, actionClass: "live_trade",
-    requestedBy: "agent-1", approvedBy: "agent-1", status: "approved",
+    requestedBy: "agent-1", approvedBy: "agent-1", approvedByType: "human", status: "approved",
     expiresAt: "2026-12-27T11:00:00.000Z",
   }, now);
   assert.equal(authorizeAgentAction(task, selfApproval, { id: "agent-1" }, now).reason, "independent_human_approval_required");
