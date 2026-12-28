@@ -1205,7 +1205,7 @@
     "pull_request": 44,
     "branch": "feature/agent-reliability-benchmark-v1",
     "benchmark_commit": "40ade1a37f96abc4a16e24485893e5f8dfdcb91d",
-    "benchmark_status": "CI workflow 52215435453 in progress at last poll; not yet passed",
+    "benchmark_status": "GitHub Actions run 52215575780 completed successfully: syntax check passed; 4/4 Node tests passed. Initial run 52215435453 failed 1/4 due incorrect test expectation; failure inspected and corrected.",
     "crosswalk": {
       "room": "selenemodelops",
       "members": 1,
@@ -1260,6 +1260,12 @@
       "Connect at least two external Crosswalk agents before blind council",
       "Keep AI Gateway disabled until key and positive spend cap are owner-configured",
       "Inspect Supabase RLS policies and queue schema before any schema work"
-    ]
+    ],
+    "runtime_audit": {
+      "router": "engine/model-router-policy.mjs exists on feature/unified-autonomous-intelligence; provider-neutral planner validates connected providers, capability match, bounded assignments, known cost and independent reviewer handoff; planner does not execute calls or authorize spend",
+      "router_tests": "engine/model-router-policy.test.mjs contains 6 tests; this run inspected source, did not run that suite",
+      "durable_queue": "No public tables matching agent/task/worker/checkpoint/queue found in Supabase project",
+      "rls": "Inspected policies: selene_audit_logs admin read; selene_outreach_activity admin all; selene_prospect_pipeline admin all. Affiliate, partner, webhook and Vault policy rows were not returned by pg_policies query, so their exact policy configuration requires a separate audit; no changes made"
+    }
   }
 }
