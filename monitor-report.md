@@ -1,9 +1,9 @@
 # Selene Prop Intelligence daily monitor
 
-Checked: 2026-12-27T09:27+00:00 UTC
+Checked: 2026-12-28T10:24+00:00 UTC
 
 - Official firm homepages reachable: **11/15** (reachability only)
-- New discovery leads: **5** (unverified; review required)
+- New discovery leads: **2** (unverified; review required)
 
 ## Official source checks
 - [OK] [BrightFunded](https://brightfunded.com/) — HTTP 200
@@ -23,10 +23,7 @@ Checked: 2026-12-27T09:27+00:00 UTC
 - [OK] [Topstep](https://www.topstep.com/) — HTTP 200
 
 ## New unverified leads
-- [Trading with someone else’s money? Understanding how free funded account challenges work](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30da120fe64d87938729c1a8db4b17&url=https%3a%2f%2fwww.msn.com%2fen-ae%2fnews%2fother%2ftrading-with-someone-else-s-money-understanding-how-free-funded-account-challenges-work%2far-AA2jx1Ja&c=8912503652998783160&mkt=en-us) — Mon, 14 Dec 2026 08:51:15 GMT — UNVERIFIED
-- [FundedFast Completes First Free Trading Championship on Its Proprietary App, Opens December Round](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30da13c49a412dabd12f56ca14a93a&url=https%3a%2f%2fmarkets.businessinsider.com%2fnews-release%2f2026%2f12%2f07%2f3416761%2f0%2fen%2ffundedfast-completes-first-free-trading-championship-on-its-proprietary-app-opens-december-round-iyk2ye&c=16179519948717804216&mkt=en-us) — Mon, 07 Dec 2026 09:34:00 GMT — UNVERIFIED
-- [FundedTrading named Best Prop Firm Comparison Platform at London Prop Trading Expo Awards 2026](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30da13c49a412dabd12f56ca14a93a&url=https%3a%2f%2fwww.wboc.com%2fonline_features%2fpress_releases%2ffundedtrading-named-best-prop-firm-comparison-platform-at-london-prop-trading-expo-awards-2026%2farticle_68d4d4f9-75b4-5417-9903-812ae0d1ddf2.html&c=14528062533018351422&mkt=en-us) — Wed, 11 Nov 2026 18:25:00 GMT — UNVERIFIED
-- [Best Prop Trading Firms](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30da13c49a412dabd12f56ca14a93a&url=https%3a%2f%2fwww.benzinga.com%2fmoney%2fbest-prop-trading-firms&c=1456979259240874948&mkt=en-us) — Sun, 01 Nov 2026 09:04:00 GMT — UNVERIFIED
-- [After the London Prop Trading Expo, FTMPerps.com Brings Static Loss Limits and 24/7 Perps Challenges to London Traders](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30da13c49a412dabd12f56ca14a93a&url=https%3a%2f%2fmarkets.businessinsider.com%2fnews-release%2f2026%2f12%2f03%2f3414478%2f0%2fen%2fafter-the-london-prop-trading-expo-ftmperps-com-brings-static-loss-limits-and-24-7-perps-challenges-to-london-traders&c=469657262515198674&mkt=en-us) — Wed, 02 Dec 2026 23:17:00 GMT — UNVERIFIED
+- [Trading with someone else’s money? Understanding how free funded account challenges work](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3238ed86454f669855093b8bdd9d13&url=https%3a%2f%2fwww.msn.com%2fen-ae%2fnews%2fother%2ftrading-with-someone-else-s-money-understanding-how-free-funded-account-challenges-work%2far-AA2jx1Ja&c=8912503652998783160&mkt=en-us) — Mon, 14 Dec 2026 08:51:15 GMT — UNVERIFIED
+- [FundedFast Completes First Free Trading Championship on Its Proprietary App, Opens December Round](http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3238ede98f4e2caa309a4e5aa155b0&url=https%3a%2f%2fmarkets.businessinsider.com%2fnews-release%2f2026%2f12%2f07%2f3416761%2f0%2fen%2ffundedfast-completes-first-free-trading-championship-on-its-proprietary-app-opens-december-round-iyk2ye&c=16179519948717804216&mkt=en-us) — Mon, 07 Dec 2026 09:34:00 GMT — UNVERIFIED
 
 No registrations, purchases, deposits, trading, or automatic changes to published offer rules are performed.
