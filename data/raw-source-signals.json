@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T09:19:06.899Z",
+  "updated_at": "2026-12-28T10:15:17.405Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -2194,6 +2194,66 @@
       "source_published_at": "2026-12-25T12:54:35.000Z",
       "description": "Shoppers Stop Launches Annual End of Season Sale Across 500+ Premium Brands &nbsp;&nbsp; Indian Retailer",
       "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": "Trade Tech Solutions",
+      "title": "Trade Tech Solutions Expands Into Prediction Markets With 15-Day Prop Firm Launch Infrastructure - Benzinga",
+      "publisher": "Benzinga",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQXpldUp6emZrWFVSUGpWM000TUtkZGczOHFHR0UwZE5UMW9oOWxVYjVwc1UtLVYtRTZELVZLZnIycE5WNmJ4UVI2LVI3LUZkczVJN1ROZnd4RVQzSjdzQ01mLXZabWdMSnVIcEZ1djNPRWFhUmNoWFU1TFZXdU0zWkUwRVpxcl9GRlBFT3V4c0hMT0pQX2g1bGRWbDkxR1V1R0dmNF92YnZQc2ZBcjAtanljc3h2NTY4d2p5UHNpMDU3QVlHcE8xNUN0VW1RT3RndEEwTg?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-05-18T07:00:00.000Z",
+      "description": "Trade Tech Solutions Expands Into Prediction Markets With 15-Day Prop Firm Launch Infrastructure &nbsp;&nbsp; Benzinga",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": "Crypto Firm Nexo",
+      "title": "Crypto Firm Nexo Launches Forex and Commodities CFDs Through MT5 - Finance Magnates",
+      "publisher": "Finance Magnates",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUGN2WW95MFFVTWZDOTZnZ2U4RVZIbFllWFVTSkpCWmgwY2JwWnphU1JETUdFUXlTRFhGUDBxWGNSVGlkR2hRS25aVlNkdnBXTGZmR1laOEN3ZGxTOEpQYk5UOTZLbVR1QkhrTnRpZXhtV09oTkFjb0FLTDBMcWs4cloxcHdmTFNTLXYxTHhybjhCU1R4ejRMUzRNbGpuU0wtUEx5VVdn?oc=5",
+      "direct_source": false,
+      "source_published_at": "2025-10-14T07:00:00.000Z",
+      "description": "Crypto Firm Nexo Launches Forex and Commodities CFDs Through MT5 &nbsp;&nbsp; Finance Magnates",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_firm",
+      "company_candidate": "Funderblu",
+      "title": "Funderblu Launches Comprehensive Evaluation Suite Featuring Industry-First Gen Z Plan - TradingView",
+      "publisher": "TradingView",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPemFWTlJGZUpjMHZ6LU1hMC1EbTkyU0dBYm9xLWItWTAtdmI5aEtzeUJ4bDJTVnlyNTFHdFRLeGFndUZlTklGMExpOXlJZEVsZHU5QWE0LUpfZG9mZzZqdmNKWWg4RE5kbXJVbkp0bXAzV2hxeHpOM04wYUdNekhIWXcxdVdsaUVwSWJlUFNkbWZVNGtDRUgyNFpIYjZQTmdYdGMtanNRR1ZIbDFNRDg5U2tCVWtCNUI3WDJ2UklMb3Z4YUR5Z08xY3pWeFVUNWV2WklsU2RBci1TZFhnS0hlWg?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-01-13T08:00:00.000Z",
+      "description": "Funderblu Launches Comprehensive Evaluation Suite Featuring Industry-First Gen Z Plan &nbsp;&nbsp; TradingView",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "4 Homegrown Brands Winning India",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.practicalecommerce.com/4-homegrown-brands-winning-india",
+      "direct_source": true,
+      "source_published_at": "2026-07-08T06:06:00.000Z",
+      "description": "I addressed last month the opportunity for foreign brands to sell in India. The country’s population is now the world’s largest, yet its ecommerce sales remain tiny compared to China, the U.S., and ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "E-Commerce Packaging",
+      "title": "E-Commerce Packaging Expands as Online Retailers Adopt Sustainable Solutions",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://whattheythink.com/news/132439-e-commerce-packaging-expands-online-retailers-adopt-sustainable-solutions/",
+      "direct_source": true,
+      "source_published_at": "2026-11-12T16:00:00.000Z",
+      "description": "Developments in corrugated packaging, digital printing, and automated box production are transforming the e-commerce packaging industry as retailers seek to improve fulfillment efficiency, reduce ...",
+      "signal_quality": "candidate"
     }
   ],
   "note": "Historical RSS output retained for audit. These records are raw signals, not qualified prospects."
