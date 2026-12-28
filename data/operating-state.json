@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -157,6 +157,20 @@
         "https://www.goatfundedtrader.com/legal/terms-and-conditions"
       ],
       "checked_at": "2026-12-26"
+    },
+    {
+      "brand": "MarketMates",
+      "status": "new official partner prospect researched 2026-12-28; not applied or approved",
+      "personal_link": false,
+      "commission": "Official PartnerMate page describes up to 60% brokerage revenue share or fixed per-lot/custom structures; exact rate depends on agreement and client pricing. Prop product referrals can be included by agreement.",
+      "attribution": "Unverified; not stated on reviewed official page.",
+      "payout": "On-demand withdrawal from available PartnerMate wallet; payout rail, minimum and India availability unverified.",
+      "platform": "Official page lists MT5 and Match-Trader for FX/CFDs; PropMate broker-backed prop product.",
+      "gaps": "Written India publisher eligibility, prop-referral commission, gold/XAUUSD rate, attribution window, payout minimum/method, refund/chargeback terms and approval required.",
+      "evidence_urls": [
+        "https://marketmates.com/partners/"
+      ],
+      "checked_at": "2026-12-28"
     }
   ],
   "last_website_refinement": "2026-12-14: Homepage now links directly to the free-trial vs funded-account guide and displays the latest verified prop research timestamp (14 Dec 2026, 09:42 IST) with a direct report link. Commit 42df174117733c8972a295bf504216489719e41e; Vercel deployment dpl_2RpNcbSeS8yRPFF7EuZWp8K8eyvH READY with www alias; homepage, guide and Vault verified.",
@@ -302,38 +316,34 @@
     }
   ],
   "last_run": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "status": "partial_complete",
     "snapshot": {
-      "latest_main_commit_before_run": "e31717403eb9e9e718612cc6f81d10fbe338db69",
-      "latest_production_deployment_before_run": "dpl_5hN329x5u8ydoDW8LcW4CHZ3Cvej",
-      "production_deployment_state": "READY",
-      "supabase_counts": {
-        "prospects": 73,
-        "outreach": 18,
-        "partners": 0,
-        "affiliate_links": 21,
-        "site_events": 59
-      },
-      "analytics": "site event table contains 59 records; no web analytics integration enabled in Vercel project"
+      "latest_main_commit_before_run": "de74e4578465c9156b67a9e613978cc3830fe3b2",
+      "supabase_counts": "Not re-queried in this run",
+      "production_route_check": "www and /vault.html web-reader access failed; no new live claim"
     },
     "completed": [
-      "Read operating control, operating state, ops report, monitor report and local prospect inbox.",
-      "Reviewed Vercel production project and latest deployment metadata; READY deployment aliases include www.seleneetherealbutterfly.space.",
-      "Archived two new dated consumer/D2C funding candidates, HOCCO and Yu Foods, in data/prospect-inbox.json after local and Supabase exact-name deduplication. Both remain researched_unqualified; no outreach sent.",
-      "Reviewed new partner-related email threads: YoPips reward code is not a personal affiliate URL; official Creator Hub terms are documented but no personal link was issued. OnEdge promotional email is not an approval. WeCopyTrade message is explicitly a hypothetical commission example, not earned revenue. SEQUIANT final terms still pending."
+      "Read operating control, operating state, latest 27 Dec report, ops report and monitor report.",
+      "Ran all four existing TinyFish monitors; all four returned HTTP 200 results. No duplicate monitors created.",
+      "Verified the current FundingTraders official Try Out page and full rule set: free $1,000 MT5 challenge, no activation fee, 10% target, 3% daily loss, 10% trailing maximum loss, 2% max risk per trade idea, 1:10 metals leverage, 2 minimum trading days, unlimited duration, 50% payout consistency, 80% split and $500 lifetime payout cap. Payout request conditions and method thresholds recorded in report.",
+      "Identified MarketMates as a new official partner prospect: MT5 and Match-Trader products, negotiable commission structures, optional gold-specific pricing, no minimum referrals or volume targets, on-demand withdrawal from available PartnerMate balance. Rates and India payout eligibility remain agreement-dependent.",
+      "Reviewed Axi Select official offer and rejected it from the strict no-deposit/no-fee shortlist because it requires a live Axi account funded with at least $500 and real trading capital.",
+      "Reviewed current FTMO partner terms as corroboration of existing approved status; no duplicate partner record or application created."
     ],
     "blockers": [
-      "Live-site direct HTTP inspection via web reader failed; Vercel API confirms latest production deployment READY and www alias, but route-level HTTP verification was not independently completed in this run.",
-      "Vercel Web Analytics is not enabled; Supabase site_events has 59 records but this run did not establish visitor or conversion counts.",
-      "No verified marketing/partnership decision-maker or consent basis for new prospects; no outreach sent."
+      "FundingTraders Try Out country availability is limited by country and India-specific eligibility was not stated on the official page; do not call it India-eligible until confirmed.",
+      "FundingTraders funded payout is simulated-account performance paid in real cash; $500 lifetime cap, 50% consistency, news-profit cap and payout-method minimums materially limit the offer.",
+      "MarketMates commission rates are negotiated and India publisher eligibility/payout rail remain unverified; not approved and not promoted.",
+      "Direct public web-reader access to homepage and /vault.html failed; no website edit or production deployment was made.",
+      "TinyFish current wallet was not rechecked; no paid enrichment, paid research or top-up used."
     ],
     "next_queue": [
-      "Engine A: recheck live www and /vault.html directly; preserve paused paid-report status until payment/fulfilment tests pass.",
-      "Engine B: add a new search page only after a distinct query gap and useful content angle are validated; keep current sitemap and robots unchanged.",
-      "Engine C: verify a named business contact or explicit vendor-intake route for HOCCO and Yu Foods; do not email generic customer-support addresses.",
-      "Engine D: retrieve YoPips Creator Hub eligibility and personal referral URL only if account access is already authorized; do not enrol or accept terms automatically. Wait for SEQUIANT final terms.",
-      "Engine E: continue workflow-level checks and keep candidate deduplication in the GitHub fallback inbox."
+      "Check FundingTraders India eligibility and available Try Out seats using official written provider confirmation; do not create a second profile or duplicate account.",
+      "Ask MarketMates for written India partner eligibility, commission schedule for prop referrals and XAUUSD brokerage referrals, attribution window, payout threshold/method and refund/chargeback terms before applying.",
+      "Continue follow-up schedule for pending SEQUIANT and other existing partner threads; do not resend unanswered messages before due dates.",
+      "Retry www and /vault.html route verification through a successful direct HTTP/production deployment route; preserve paused paid report until end-to-end payment/fulfilment is verified.",
+      "Continue separate website, organic acquisition, customer lead and partner research engines; deduplicate all new candidates."
     ]
   },
   "latest_recovery": {
@@ -1197,5 +1207,16 @@
       "India payout method availability not verified for FundingTraders or Goat affiliate"
     ],
     "next_retry": "28 Dec: inspect only for substantive provider replies; 3 Jan after 12:00 UTC: recheck FundingTraders new Try Out rules; 29 Dec: recheck India affiliate payout eligibility for pending Goat/Octo candidates."
-  }
+  },
+  "free_prop_candidates": [
+    {
+      "brand": "FundingTraders Try Out",
+      "status": "official offer currently published; India eligibility unverified; limited seats by country",
+      "checked_at": "2026-12-28",
+      "offer": "Free $1,000 1-Step Pro evaluation, MT5 only; no fee, card, deposit, phase fee or activation fee. New users only via dedicated Try Out page; one profile/account per person.",
+      "rules": "10% balance profit target; 3% daily loss; 10% trailing maximum loss; max 2% risk per trade idea; unlimited time; minimum 2 challenge trading days; metals leverage 1:10; $3/lot round-trip funded commission.",
+      "payout": "80% split; 50% largest-day consistency; news-influenced profit capped at 30%; 2 funded trading days; minimum $25 profit; first default request 21 days after first funded trade; lifetime payout cap $500. Rise minimum $200; crypto minimum $50 only if Rise unavailable; stated processing 24-48 hours.",
+      "gaps": "India-specific seat availability not stated. KYC and general guidelines apply. Confirm current seat availability and India eligibility before treating as qualified."
+    }
+  ]
 }
