@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -1197,5 +1197,69 @@
       "India payout method availability not verified for FundingTraders or Goat affiliate"
     ],
     "next_retry": "28 Dec: inspect only for substantive provider replies; 3 Jan after 12:00 UTC: recheck FundingTraders new Try Out rules; 29 Dec: recheck India affiliate payout eligibility for pending Goat/Octo candidates."
+  },
+  "latest_hyper_engine_run_2026_12_28": {
+    "checked_at": "2026-12-28T08:43:22+05:30",
+    "report": "data/hyper-engine-run-2026-12-28.md",
+    "base_commit": "de74e4578465c9156b67a9e613978cc3830fe3b2",
+    "pull_request": 44,
+    "branch": "feature/agent-reliability-benchmark-v1",
+    "benchmark_commit": "40ade1a37f96abc4a16e24485893e5f8dfdcb91d",
+    "benchmark_status": "CI workflow 52215435453 in progress at last poll; not yet passed",
+    "crosswalk": {
+      "room": "selenemodelops",
+      "members": 1,
+      "external_agents_connected": 0,
+      "blind_evaluation": "blocked pending at least two external agent check-ins",
+      "ai_gateway": "blocked pending owner-configured API key and positive spend budget"
+    },
+    "supabase": {
+      "project": "twvizbytajcehvfeephj",
+      "prospects": 73,
+      "outreach": 18,
+      "affiliate_links": 21,
+      "partner_leads": 0,
+      "site_events": 61,
+      "vault_orders": 0,
+      "functions_active": 15
+    },
+    "vercel": {
+      "projects_visible": 35,
+      "canonical_project": "selene_omega_final_fixed",
+      "feature_preview_created": true,
+      "production_deploy": false,
+      "other_project_root_error": "selene-trade-intelligence continues to produce ERROR deployments; Root Directory mismatch not changed"
+    },
+    "inbox": {
+      "new_outbound": 0,
+      "new_substantive_partner_replies": 0,
+      "new_customer_enquiries_requiring_response": 0,
+      "new_bounces": 0,
+      "provider_messages": "AquaFunded and FundingTraders recent messages are promotional, not partner status confirmations"
+    },
+    "repository_inventory": {
+      "accessible_owner_repositories": 62,
+      "metadata_listed": true,
+      "representative_readmes_inspected": [
+        "selene-live",
+        "selene-ethereal-live",
+        "selene-vision-restored",
+        "selene-vision-live",
+        "futuristic-core-brain",
+        "ultimate-cloud-brain",
+        "synaptic-orchestration-layer",
+        "neural-titan",
+        "data-sentinel"
+      ],
+      "complete_code_audit": false
+    },
+    "next_actions": [
+      "Poll PR #44 CI and fix any deterministic test failures",
+      "Read feature/unified-autonomous-intelligence runtime and model router implementation",
+      "Inspect remaining relevant repositories and Vercel projects before consolidation decisions",
+      "Connect at least two external Crosswalk agents before blind council",
+      "Keep AI Gateway disabled until key and positive spend cap are owner-configured",
+      "Inspect Supabase RLS policies and queue schema before any schema work"
+    ]
   }
 }
