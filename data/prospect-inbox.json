@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T10:15:17.407Z",
+  "updated_at": "2026-12-28T10:47:00.000Z",
   "records": [
     {
       "company_name": "SOLARA",
@@ -163,6 +163,22 @@
       "contact_note": "Official site lists a general hello@yufoodlabs.com contact; no marketing or partnership consent or named decision-maker verified.",
       "deduplication": "Checked public.selene_prospect_pipeline exact-name query and local inbox normalized company name; no existing Yu Foods record found.",
       "next_step": "Verify a suitable growth/ecommerce contact and permitted commercial enquiry route; no outreach sent."
+    },
+    {
+      "company_name": "Pilgrim",
+      "category": "D2C beauty and personal care",
+      "status": "researched_unqualified",
+      "signal": "FY26 revenue reported at ₹691 crore, up 69.36% year over year, with losses also rising; expansion and channel complexity may create ecommerce and conversion-operations needs.",
+      "signal_date": "2026-12-25",
+      "source_urls": [
+        "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017",
+        "https://salon.economictimes.indiatimes.com/news/leadership-strategy/pilgrim-scales-revenue-69-per-cent-in-fy26-but-losses-deepen/137038036"
+      ],
+      "official_domain": "https://discoverpilgrim.com/",
+      "official_contact_route": "https://discoverpilgrim.com/pages/contact",
+      "contact_note": "Official contact page lists social@discoverpilgrim.com for marketing and collaboration enquiries. This verifies a relevant public channel, not consent to unsolicited marketing or a named buying decision-maker. No outreach sent.",
+      "deduplication": "Checked public.selene_prospect_pipeline for Pilgrim, Uppercase and KleeNest; no matching rows. Checked local fallback inbox normalized company name; no Pilgrim record.",
+      "next_step": "Research a named ecommerce/growth decision-maker and confirm a suitable commercial enquiry route before qualification or outreach."
     }
   ],
   "note": "Only named companies with direct source URLs, recent actionable signals and deduplication checks belong here. Raw RSS items belong in raw-source-signals.json."
