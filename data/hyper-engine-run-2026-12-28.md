@@ -52,3 +52,9 @@
 3. Inspect Supabase RLS policies and function source, read-only.
 4. Continue repository/Vercel mapping; do not consolidate on names alone.
 5. Await external agent connections and only then run sealed blind council.
+
+## CI failure inspection and correction
+- Initial PR CI run 52215435453 completed with 3/4 tests passing. The failing test expected an incomplete run score of 65, while the evaluator correctly returned 35 under its documented weighted formula (0.25 recovery + 0.10 idempotency; zero completion/evidence).
+- Retrieved job logs and corrected the deterministic expectation to 35 in commit `fe6831682434bc30824f9f1ed646940c946a849b`.
+- A new CI run for the corrected head had not yet appeared in the GitHub Actions run listing at the time of this report update. The PR remains draft; no pass is claimed.
+- Vercel created preview deployments for the branch in both `selene_omega_final_fixed` and the separate `selene-trade-intelligence` project. These are non-production previews; the latter project's prior root-directory configuration problem remains. No production deployment or settings change.
