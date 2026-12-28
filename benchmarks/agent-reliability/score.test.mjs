@@ -47,7 +47,7 @@ test("does not count an incomplete final checkpoint as completed", () => {
   });
   assert.equal(result.completed, false);
   assert.equal(result.verdict, "incomplete");
-  assert.equal(result.score, 65);
+  assert.equal(result.score, 35);
 });
 
 test("rejects malformed and duplicate checkpoint records", () => {
