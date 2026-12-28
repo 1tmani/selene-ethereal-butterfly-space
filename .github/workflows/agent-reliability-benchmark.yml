@@ -1,0 +1,24 @@
+name: Agent Reliability Benchmark
+on:
+  pull_request:
+    paths:
+      - "benchmarks/agent-reliability/**"
+      - ".github/workflows/agent-reliability-benchmark.yml"
+  push:
+    branches: [feature/agent-reliability-benchmark-v1]
+    paths:
+      - "benchmarks/agent-reliability/**"
+      - ".github/workflows/agent-reliability-benchmark.yml"
+permissions:
+  contents: read
+jobs:
+  deterministic-evaluator:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --check benchmarks/agent-reliability/score.mjs
+      - run: node --test benchmarks/agent-reliability/score.test.mjs
