@@ -58,3 +58,10 @@
 - Retrieved job logs and corrected the deterministic expectation to 35 in commit `fe6831682434bc30824f9f1ed646940c946a849b`.
 - A new CI run for the corrected head had not yet appeared in the GitHub Actions run listing at the time of this report update. The PR remains draft; no pass is claimed.
 - Vercel created preview deployments for the branch in both `selene_omega_final_fixed` and the separate `selene-trade-intelligence` project. These are non-production previews; the latter project's prior root-directory configuration problem remains. No production deployment or settings change.
+
+## Final verification update
+- Corrected-head GitHub Actions run 52215575780 completed successfully: Node syntax check passed and all 4/4 deterministic tests passed. The initial 3/4 failure was not hidden; logs were inspected and the expected incomplete-run score corrected.
+- Inspected existing router on `feature/unified-autonomous-intelligence`: `engine/model-router-policy.mjs` is a pure planner that filters to enabled/connected/capable providers, budgets known-cost API models, supports blind assignment flags and refuses to mark worker output as final success without independent review. Its companion test file contains six tests; this run inspected them but did not execute that separate suite.
+- Supabase read-only audit found no public tables named for agent/task/worker/checkpoint/queue. The current project therefore has no identified durable agent task queue in its public schema. No schema was improvised.
+- Read selected RLS policies: prospect pipeline and outreach are restricted to authenticated admin-role claims; audit logs have admin read. The query did not return affiliate, partner, webhook or Vault policies, so those remain unaudited rather than assumed safe.
+- External-agent setup handoff in the existing orchestration document: https://crosswalk.to/selenemodelops/95hdea16. Crosswalk currently has only ChatGPT connected; no Claude/Grok/Gemini handoff has succeeded.
