@@ -1332,7 +1332,7 @@
       },
       "pr47": {
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/47",
-        "head": "ad189e7fd267843f90b56d060e529d02627d8b90",
+        "head": "dcbe5ab579bb90ffbdac17b16c4d036588f8838f",
         "draft": true,
         "mergeable": true,
         "changed_files": 3,
@@ -1343,10 +1343,11 @@
         },
         "production_unchanged": true,
         "preview_status": {
-          "canonical": "pending",
+          "canonical": "failure_build_rate_limit",
           "trade_intelligence": "failure_build_rate_limit",
           "vercel_final": "failure_build_rate_limit"
-        }
+        },
+        "mergeable_state": "unstable"
       }
     },
     "supabase": {
