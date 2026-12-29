@@ -86,6 +86,10 @@ alter table agent_private.task_checkpoints enable row level security;
 
 revoke all on all tables in schema agent_private from public, anon, authenticated, service_role;
 revoke all on all sequences in schema agent_private from public, anon, authenticated, service_role;
+alter default privileges in schema agent_private
+  revoke all on tables from public, anon, authenticated, service_role;
+alter default privileges in schema agent_private
+  revoke all on sequences from public, anon, authenticated, service_role;
 -- Workers call SECURITY DEFINER RPCs only. Direct table grants would let the
 -- service role rewrite task_events and weaken the append-only audit trail.
 
