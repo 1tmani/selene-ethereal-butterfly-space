@@ -1247,9 +1247,9 @@
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/43",
         "state": "open",
         "draft": true,
-        "head": "1db42965282c6f5796f414d0c05d15488374c748",
+        "head": "a8d67fc038bb4195909c171462441b312adc0a5d",
         "base": "de74e4578465c9156b67a9e613978cc3830fe3b2",
-        "latest_ci_run": 52440360995,
+        "latest_ci_run": 52441172605,
         "conclusion": "success",
         "note": "49-test result cited in PR body was on an earlier commit; current head run success confirmed but its exact test total not separately retrieved.",
         "corrective_commit": "3cd85d4bbc74db62c0fcdd2fc2eb71de659f293b",
@@ -1291,14 +1291,15 @@
         "security_improvement": "Worker now follows at most three redirects manually and revalidates each redirect against HTTPS Google/Bing RSS hosts, paths and default port only; deterministic URL-policy tests added. Not deployed.",
         "latest_ci_status": "no completed run observed yet for latest SHA; prior runs failed in Deno typecheck",
         "test_totals": {
-          "node": 49,
+          "node": 50,
           "deno_url_policy": 2,
           "deno_typecheck": "pass",
           "postgres17_migration_integration": "pass"
         },
         "current_blocker": "agent_finish_task can mark succeeded without an independent verifier identity/evidence gate; keep draft and do not deploy.",
         "mergeable": true,
-        "review_status": "draft; no merge because database independent-verifier gate remains missing"
+        "review_status": "draft; independent verifier identity/evidence gate missing",
+        "privilege_hardening": "service_role has schema usage and RPC execute only; no direct table DML; default privileges revoke direct access for future private tables; integration test executes as service_role."
       },
       "pr44": {
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/44",
@@ -1326,11 +1327,12 @@
           "tests added for self-verification, retry reuse and duplicate writes"
         ],
         "mergeable": false,
-        "review_status": "draft; no merge due mergeable=false and further independent review"
+        "review_status": "draft; resolve merge conflicts and complete independent review",
+        "mergeable_state": "dirty"
       },
       "pr47": {
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/47",
-        "head": "74fafb24c59298e9566a150e220b25d155845ef9",
+        "head": "ad189e7fd267843f90b56d060e529d02627d8b90",
         "draft": true,
         "mergeable": true,
         "changed_files": 3,
@@ -1339,7 +1341,12 @@
           "trade_intelligence": "failure_build_rate_limit",
           "vercel_final": "failure_build_rate_limit"
         },
-        "production_unchanged": true
+        "production_unchanged": true,
+        "preview_status": {
+          "canonical": "pending",
+          "trade_intelligence": "failure_build_rate_limit",
+          "vercel_final": "failure_build_rate_limit"
+        }
       }
     },
     "supabase": {
@@ -1411,7 +1418,24 @@
         "https://crosswalk.to/keys?for=grok-bot",
         "https://crosswalk.to/me#for=codex"
       ],
-      "router": "engine/model-router-policy.mjs and tests present on PR branch; routing planner only, no live multi-provider execution."
+      "router": "engine/model-router-policy.mjs and tests present on PR branch; routing planner only, no live multi-provider execution.",
+      "files": [
+        {
+          "path": "run-reports/2026-12-29-hyper-engine-run-06.md",
+          "version": 3,
+          "sha256": "7173f437790aae66a57285fdf2f103235805416fcc090f5797b801aed6802dee"
+        },
+        {
+          "path": "opportunities/solara-corporate-gifting-2026-12-29.md",
+          "version": 1,
+          "sha256": "5a9bd2c030eb257ffa228227aa82ab4f258267a70e32481f3029ec6e4535b8ce"
+        },
+        {
+          "path": "state/operating-state-2026-12-29.json",
+          "version": 3,
+          "sha256": "2f2bfcdb58d6453c9564cc4c1b53b17db10bea5b3a423969ac453af043455740"
+        }
+      ]
     },
     "research": {
       "candidate": "Evidence-linked progress/failure ledger plus recovery benchmark",
