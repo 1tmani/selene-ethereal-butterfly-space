@@ -134,10 +134,10 @@ The corporate gifting page publishes MOQ 30 units, 50+ recommended for custom br
 
 - PR #43 latest head `a8d67fc038bb4195909c171462441b312adc0a5d`; CI [52441172605](https://github.com/1tmani/selene-ethereal-butterfly-space/actions/runs/52441172605) **passed**: 50/50 Node tests, 2/2 Deno URL-policy tests, Deno worker type-check and PostgreSQL 17 migration/queue integration. The database integration now executes RPCs as restricted `service_role`, verifies no direct table DML on the private queue, and checks default-deny privileges for future tables. PR remains draft; database completion still lacks independent verifier enforcement.
 - PR #44 latest head `177051f17edda43d01fa4dde978dc5acf9821a87`; CI [52440605281](https://github.com/1tmani/selene-ethereal-butterfly-space/actions/runs/52440605281) **passed**: syntax check and 6/6 evaluator tests. GitHub currently reports `mergeable_state=dirty`; conflict resolution and independent review remain required.
-- PR #47 latest head `ad189e7fd267843f90b56d060e529d02627d8b90`; draft, 3 documentation/state files, mergeable true but Vercel previews are blocked by build-rate limits. No production deployment.
+- PR #47 remains a draft with three documentation/state files and is mergeable, but its Vercel previews are blocked by build-rate limits. No production deployment.
 - Main branch CI at `e2607c852d8fef04139f9c88bbd7d70ad5304bce`: Pages build and Selene Autonomous Ops Sentinel succeeded on 28 Dec. The main production deployment remains READY.
 
-The durable run report, operating-state snapshot and SOLARA brief are also stored in private Crosswalk files: run report, operating-state snapshot and SOLARA brief are stored as versioned private Crosswalk files. No room post was sent because the room's sharing mode is ask and no external agent is connected.
+The durable run report, operating-state snapshot and SOLARA brief are also stored in private Crosswalk files: run report, operating-state snapshot and SOLARA brief are stored in the private Crosswalk file store. No room post was sent because the room's sharing mode is ask and no external agent is connected.
 
 ## Scoreboard
 
