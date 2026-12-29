@@ -75,19 +75,17 @@ export function planModelAssignments(input) {
     reason: !p.enabled ? "provider_disabled" : "provider_not_connected",
   }));
 
-  const costEstimate = provider => provider.costPer1kTokensUsd === null
-    ? null : (estimatedTokens / 1000) * provider.costPer1kTokensUsd;
-
-  const eligible = candidates.map(provider => ({
-    provider,
-    estimatedCostUsd: costEstimate(provider),
-  })).filter(row => row.estimatedCostUsd === null || row.estimatedCostUsd <= budgetRemainingUsd)
-    .sort((a, b) => {
-      if (a.estimatedCostUsd === null && b.estimatedCostUsd !== null) return 1;
-      if (b.estimatedCostUsd === null && a.estimatedCostUsd !== null) return -1;
-      return (a.estimatedCostUsd ?? 0) - (b.estimatedCostUsd ?? 0) ||
-        a.provider.id.localeCompare(b.provider.id);
-    });
+  const eligible = candidates
+    .filter(provider => provider.costPer1kTokensUsd !== null)
+    .map(provider => ({
+      provider,
+      estimatedCostUsd: (estimatedTokens / 1000) * provider.costPer1kTokensUsd,
+    }))
+    .filter(row => row.estimatedCostUsd <= budgetRemainingUsd)
+    .sort((a, b) =>
+      a.estimatedCostUsd - b.estimatedCostUsd ||
+      a.provider.id.localeCompare(b.provider.id)
+    );
 
   const selected = eligible.slice(0, maxAssignments);
   const assignments = selected.map((row, index) => Object.freeze({
@@ -114,8 +112,9 @@ export function planModelAssignments(input) {
     assignments,
     blockedProviders: blocked,
     skippedForBudget: candidates.filter(p =>
-      !eligible.some(row => row.provider.id === p.id)
+      p.costPer1kTokensUsd !== null && !eligible.some(row => row.provider.id === p.id)
     ).map(p => p.id),
+    skippedForUnknownCost: candidates.filter(p => p.costPer1kTokensUsd === null).map(p => p.id),
     status: assignments.length ? "planned" : "blocked",
     reason: assignments.length ? null :
       candidates.length ? "budget_or_cost_metadata_blocked" : "no_connected_provider_matches_capabilities",
