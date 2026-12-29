@@ -135,7 +135,7 @@ The corporate gifting page publishes MOQ 30 units, 50+ recommended for custom br
 - PR #47 latest head `ad189e7fd267843f90b56d060e529d02627d8b90`; draft, 3 documentation/state files, mergeable true but Vercel previews are blocked by build-rate limits. No production deployment.
 - Main branch CI at `e2607c852d8fef04139f9c88bbd7d70ad5304bce`: Pages build and Selene Autonomous Ops Sentinel succeeded on 28 Dec. The main production deployment remains READY.
 
-The durable run report, operating-state snapshot and SOLARA brief are also stored in private Crosswalk files: run report v3, state snapshot v3, SOLARA brief v1. No room post was sent because the room's sharing mode is ask and no external agent is connected.
+The durable run report, operating-state snapshot and SOLARA brief are also stored in private Crosswalk files: run report, operating-state snapshot and SOLARA brief are stored as versioned private Crosswalk files. No room post was sent because the room's sharing mode is ask and no external agent is connected.
 
 ## Scoreboard
 
