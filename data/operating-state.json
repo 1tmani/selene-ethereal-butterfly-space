@@ -1408,6 +1408,30 @@
       "new_outbound_since_2026_12_28": 0,
       "customer_or_partner_replies_verified": 0,
       "scope": "read-only inbox triage; no outreach or lead mutations"
+    },
+    "opportunity_intelligence": {
+      "prospect": "SOLARA / Win The Buy Box Private Limited",
+      "pipeline_status": "researched",
+      "fit_score": 88,
+      "buyer_intent": "not verified",
+      "public_signal": "Faering Capital official release dated 2026-12-15 reports ₹250 crore institutional round, ₹110.5 crore FY26 revenue, 170% YoY growth, company-stated ARR above ₹350 crore, 35-40% sales via website/app and nationwide expansion plans.",
+      "public_problem_hypothesis": "Corporate gifting form lacks quantity, budget, delivery date, location, product and customization qualifiers despite published MOQ/branding/turnaround requirements; hypothesis only, not proven lead leakage.",
+      "official_route": "https://www.solara.in/pages/corporate-orders (form and +91 90595 33385); general support email not treated as B2B contact.",
+      "outreach_draft_exists": false,
+      "outreach_sent": false,
+      "deliverable": "reports/prospect-brief-solara-corporate-gifting-2026-12-29.md",
+      "proposed_pilot_price_inr": 49000,
+      "price_validation": "suggested only; not market-validated",
+      "evidence_urls": [
+        "https://www.faeringcapital.com/solara-raises-27-million-funding-from-faering-capital",
+        "https://www.solara.in/",
+        "https://www.solara.in/pages/corporate-gifting",
+        "https://www.solara.in/pages/corporate-orders",
+        "https://www.solara.in/pages/contact-us",
+        "https://www.solara.in/products/cast-iron-ultimate-savings-combo-copy-1",
+        "https://www.solara.in/products/solara-air-fryer-oven-23l-extra-large"
+      ],
+      "safety": "No prospect record changed and no outreach sent."
     }
   }
 }
