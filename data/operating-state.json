@@ -1247,7 +1247,7 @@
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/43",
         "state": "open",
         "draft": true,
-        "head": "dbce246104e409de5630fd3d8b73d4a409b10154",
+        "head": "08e1358f4fb1fe114840136e3990caeecdb5293a",
         "base": "de74e4578465c9156b67a9e613978cc3830fe3b2",
         "latest_ci_run": 52103278040,
         "conclusion": "success",
@@ -1282,9 +1282,14 @@
           {
             "id": 52439672680,
             "reason": "Existing worker contract test expected the old inline host Set after URL policy was extracted; updated test to read url-policy.ts and assert manual redirect checks in commit dbce246104e409de5630fd3d8b73d4a409b10154."
+          },
+          {
+            "id": 52439955787,
+            "reason": "Deno typecheck exposed missing sha256 helper after URL-policy extraction; restored helper in latest commit 08e1358f4fb1fe114840136e3990caeecdb5293a."
           }
         ],
-        "security_improvement": "Worker now follows at most three redirects manually and revalidates each redirect against HTTPS Google/Bing RSS hosts, paths and default port only; deterministic URL-policy tests added. Not deployed."
+        "security_improvement": "Worker now follows at most three redirects manually and revalidates each redirect against HTTPS Google/Bing RSS hosts, paths and default port only; deterministic URL-policy tests added. Not deployed.",
+        "latest_ci_status": "no completed run observed yet for latest SHA; prior runs failed in Deno typecheck"
       },
       "pr44": {
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/44",
