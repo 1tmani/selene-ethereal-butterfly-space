@@ -155,8 +155,8 @@ begin
   )
   and t.attempts < t.max_attempts
   order by t.priority asc, t.available_at asc, t.created_at asc
-  for update skip locked
-  limit 1;
+  limit 1
+  for update skip locked;
 
   if not found then return null; end if;
   v_previous_status := v_task.status;
@@ -176,7 +176,7 @@ begin
           jsonb_build_object('attempt',v_task.attempts,'lease_expires_at',v_task.lease_expires_at));
   return to_jsonb(v_task);
 end;
-$;
+$$;
 
 create or replace function public.agent_heartbeat_task(
   p_task_id uuid,
@@ -218,7 +218,7 @@ begin
       worker_id = null, lease_token = null, lease_expires_at = null,
       completed_at = now(), updated_at = now()
   where id = p_task_id and status = 'running' and lease_token = p_lease_token
-    and lease_expires_at > now()
+    and lease_expires_at > now();
   if not found then return false; end if;
   insert into agent_private.task_events(task_id,event_type,from_status,to_status,actor)
   values (p_task_id,'completed','running','succeeded',coalesce(v_worker,'worker'));
@@ -276,7 +276,7 @@ create or replace function public.agent_record_evidence(
 language plpgsql
 security definer
 set search_path = pg_catalog, agent_private
-as $
+as $$
 declare v_id uuid;
 begin
   if not exists (
@@ -296,7 +296,7 @@ begin
   returning id into v_id;
   return v_id;
 end;
-$;
+$$;
 
 create or replace function public.agent_save_checkpoint(
   p_task_id uuid,
@@ -310,7 +310,7 @@ create or replace function public.agent_save_checkpoint(
 language plpgsql
 security definer
 set search_path = pg_catalog, agent_private
-as $
+as $$
 begin
   if not exists (
     select 1 from agent_private.tasks
@@ -333,7 +333,7 @@ begin
   where agent_private.task_checkpoints.step_index <= excluded.step_index;
   return found;
 end;
-$;
+$$;
 
 revoke all on function public.agent_enqueue_task(text,text,jsonb,text,smallint,smallint) from public, anon, authenticated;
 revoke all on function public.agent_claim_task(text,integer) from public, anon, authenticated;
