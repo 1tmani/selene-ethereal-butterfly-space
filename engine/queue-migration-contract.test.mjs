@@ -12,8 +12,9 @@ test('agent queue is isolated in a private schema with RLS enabled', () => {
   for (const table of ['tasks', 'task_events', 'task_evidence', 'task_checkpoints']) {
     assert.match(migration, new RegExp(`alter table agent_private\\.${table} enable row level security`, 'i'));
   }
-  assert.match(migration, /revoke all on all tables in schema agent_private from public, anon, authenticated/i);
-  assert.match(migration, /grant select, insert, update, delete on all tables in schema agent_private to service_role/i);
+  assert.match(migration, /revoke all on all tables in schema agent_private from public, anon, authenticated, service_role/i);
+  assert.match(migration, /alter default privileges in schema agent_private[\s\S]*revoke all on tables from public, anon, authenticated, service_role/i);
+  assert.doesNotMatch(migration, /grant select, insert, update, delete on all tables in schema agent_private to service_role/i);
 });
 
 test('worker RPCs are restricted to service_role and pin search_path', () => {
