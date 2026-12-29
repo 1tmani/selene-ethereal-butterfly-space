@@ -6,6 +6,10 @@ const worker = await readFile(
   new URL('../supabase/functions/agent-worker/index.ts', import.meta.url),
   'utf8',
 );
+const urlPolicy = await readFile(
+  new URL('../supabase/functions/agent-worker/url-policy.ts', import.meta.url),
+  'utf8',
+);
 
 test('agent worker requires the exact repository workflow identity', () => {
   assert.match(worker, /createRemoteJWKSet/);
@@ -16,11 +20,16 @@ test('agent worker requires the exact repository workflow identity', () => {
 });
 
 test('first worker only fetches allowlisted public RSS feeds', () => {
-  assert.match(worker, /new Set\(\["news\.google\.com", "www\.bing\.com"\]\)/);
   assert.match(worker, /task\.task_type !== "research\.rss_fetch"/);
-  assert.match(worker, /url\.protocol !== "https:"/);
+  assert.match(worker, /safeFeedUrl/);
+  assert.match(worker, /safeRedirectUrl/);
+  assert.match(worker, /redirect: "manual"/);
   assert.match(worker, /xml\.length > 1_000_000/);
   assert.match(worker, /slice\(0, 15\)/);
+  assert.match(urlPolicy, /url\.hostname === "news\.google\.com"/);
+  assert.match(urlPolicy, /url\.hostname === "www\.bing\.com"/);
+  assert.match(urlPolicy, /url\.protocol !== "https:"/);
+  assert.match(urlPolicy, /url\.port/);
 });
 
 test('worker uses leased task RPCs and records evidence/checkpoints before completion', () => {
