@@ -103,12 +103,18 @@ A source review of PR #43 found SQL defects that the previous static contract te
 
 The separate Revenue Builder's latest recorded run was 28 Dec 2026 10:20 UTC; its next scheduled run is later on 29 Dec. A read-only Gmail search for partner keywords found two results, both promotional; no substantive partner reply was verified. A sent-mail search after 28 Dec returned no new outbound threads. No outreach, customer update or prospect mutation was performed. The general inbox search estimated 201 threads, so this was not an exhaustive review of every new inbox item.
 
+## Qualified research opportunity: SOLARA
+
+A complementary buyer-research deliverable was prepared without touching the pipeline or sending outreach: [SOLARA corporate-gifting conversion pilot brief](prospect-brief-solara-corporate-gifting-2026-12-29.md). The connected record is still `researched`, fit score 88, with no outreach draft. The official Faering Capital release dated 15 Dec 2026 reports a ₹250 crore institutional round, ₹110.5 crore FY26 revenue and 170% YoY growth; it also says 35–40% of sales came through SOLARA's own website/app and describes nationwide expansion. These are public growth signals, not buyer intent.
+
+The corporate gifting page publishes MOQ 30 units, 50+ recommended for custom branding, multi-address delivery, and 7–10 / 12–15 business-day turnaround. The linked form captures only name, company, email, phone and free text. The pilot brief proposes a five-day quote-readiness and merchandising QA, with a suggested ₹49,000 fixed fee (not market-validated). It includes a field map, SKU/variant consistency audit, event plan and measurable success criteria. No revenue is counted and no contact was made. The pipeline's named B2B email route was not independently confirmed on the live site; the official corporate-orders form and phone are the only currently verified route.
+
 ## Scoreboard
 
 | Measure | Verified state |
 |---|---:|
-| Research evidence sources reviewed this run | 4 |
-| New code feature shipped | 0 |
+| Research evidence sources reviewed this run | 11 (4 frontier + 7 prospect/site) |
+| New code feature shipped | 0 (feature-branch security/runtime work only) |
 | New PRs created | 1 documentation/state PR (#47) |
 | Existing relevant draft PRs with green CI | 1 (PR #44); PR #43 pending |
 | Canonical production deployment | READY; PR previews not production |
