@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T10:15:17.405Z",
+  "updated_at": "2026-12-29T09:55:56.861Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -2254,6 +2254,66 @@
       "source_published_at": "2026-11-12T16:00:00.000Z",
       "description": "Developments in corrugated packaging, digital printing, and automated box production are transforming the e-commerce packaging industry as retailers seek to improve fulfillment efficiency, reduce ...",
       "signal_quality": "candidate"
+    },
+    {
+      "category": "prop_software_buyer",
+      "company_candidate": null,
+      "title": "Freedom in 2026: building a brokerage for the AI era",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.financemagnates.com/thought-leadership/freedom-in-2026-building-a-brokerage-for-the-ai-era/",
+      "direct_source": true,
+      "source_published_at": "2026-12-28T04:27:00.000Z",
+      "description": "Across these initiatives, Freedom is developing a connected technology stack spanning the customer experience, brokerage infrastructure, and the operational systems supporting its European business.",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "D2C Brands Increasingly Migrate to Shopify Over WooCommerce, Reports Lucent Innovation",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.pr.com/press-release/972513",
+      "direct_source": true,
+      "source_published_at": "2026-08-17T00:17:00.000Z",
+      "description": "Wilmington, DE, August 17, 2026 --(PR.com)-- New ecommerce platform data shows a widening gap between Shopify and WooCommerce, with direct-to-consumer (D2C) brands moving to Shopify at more than three ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Flipkart Minutes",
+      "title": "Flipkart Minutes Crosses 1,300 Dark Stores as Orders Grow 4X in 2026 - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON1B1b2pET1BWZENPbW5vR0pDNXNDWkdHZjV2c080YXRSeEtvcVk4RzA4QUt6Q29TeXpYTVdHNnp0cXFRMWlIWkgyX2F4NjN4eUs1NUVEZjk1dHhKM2FySV9ZVnQ0M0QwbE1mVm81NGI5WHNfa3hEc1M3Rm9fc3ItbVdLYUMxNHpySF9GNndpZ2JkVDJEWU14bWhLa2E5dw?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-28T12:10:00.000Z",
+      "description": "Flipkart Minutes Crosses 1,300 Dark Stores as Orders Grow 4X in 2026 &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "British Beauty Brand LUSH",
+      "title": "British Beauty Brand LUSH Enters Jaipur with Pacific Mall Launch - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ2tnWkY1cXRpdDA2cUFacXpqMlVuLXdwUG9MdVRTeW5vX01xdHZTTUlubmdXR2t5bkF1WE5yLUFVSy1Vcm04UU5UdkhiczN1d3Y2NzdHR2FxZ3Zvc0Q1MFJmS3lOVzYteVZSczhQM1ZTWk1EUVlSdUgzcjNKbDBUSkpVZ2pXWXJNY2FJSmN1LTRtbl9ULTN3MWNvNA?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-28T07:49:45.000Z",
+      "description": "British Beauty Brand LUSH Enters Jaipur with Pacific Mall Launch &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Godrej Consumer Products",
+      "title": "Godrej Consumer Products expands Park Avenue fragrance range, launch 'For Her’ Eau De Parfum - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX21TS2V0WjZDa2h6aTB1V3Ryb2F0TlctYU1KOEo5TUZld18xLTVoeTV5OHNhV2VtTjVLeW9LZkFiVENXUkZfc2VXbnJZMnBUSkx4UU1vRFpsREwzU2xXZVB5SEd5S1dmOTZ4U2p2ZTBHMC1WOTdsNlhBX2JIclNuSXQ2UDRIc1I0TDBmNko5R18wQjQ3Y2xZNmR2SWZYTU1yNXVHUlRjeUlzUWNMM0Q2ZXJrbmpVRnB5bTdHZGh3ZXlTd0wx?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-07-11T07:00:00.000Z",
+      "description": "Godrej Consumer Products expands Park Avenue fragrance range, launch 'For Her’ Eau De Parfum &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
     }
   ],
   "note": "Historical RSS output retained for audit. These records are raw signals, not qualified prospects."
