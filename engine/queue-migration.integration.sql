@@ -1,4 +1,5 @@
 \set ON_ERROR_STOP on
+
 DO $$
 DECLARE
   v_task_id uuid;
@@ -8,7 +9,6 @@ DECLARE
   v_evidence_id uuid;
   v_checkpoint_saved boolean;
   v_retry_status text;
-  v_finished boolean;
 BEGIN
   v_task_id := public.agent_enqueue_task(
     'research.rss_fetch', 'CI durable queue fixture',
@@ -32,7 +32,7 @@ BEGIN
 
   v_evidence_id := public.agent_record_evidence(
     v_task_id, v_lease, 'https://news.google.com/rss', 'CI evidence',
-    now(), repeat('a', 64), 'CI evidence claim', 0.9
+    clock_timestamp(), repeat('a', 64), 'CI evidence claim', 0.9
   );
   IF v_evidence_id IS NULL THEN
     RAISE EXCEPTION 'evidence write failed';
@@ -47,13 +47,29 @@ BEGIN
   END IF;
 
   v_retry_status := public.agent_fail_task(
-    v_task_id, v_lease, '{"code":"ci_transient"}'::jsonb, now() + interval '1 second'
+    v_task_id, v_lease, '{"code":"ci_transient"}'::jsonb, clock_timestamp() + interval '1 second'
   );
   IF v_retry_status <> 'retry_wait' THEN
     RAISE EXCEPTION 'transient failure did not schedule retry';
   END IF;
+END;
+$$;
 
-  PERFORM pg_sleep(1.1);
+-- End the failure transaction before sleeping: PostgreSQL now() is fixed at
+-- transaction start, so sleeping inside the same DO block cannot advance it.
+SELECT pg_sleep(1.1);
+
+DO $$
+DECLARE
+  v_task_id uuid;
+  v_claim jsonb;
+  v_lease uuid;
+  v_finished boolean;
+BEGIN
+  SELECT id INTO v_task_id
+  FROM agent_private.tasks
+  WHERE idempotency_key = 'ci-durable-queue-idempotency-fixture';
+
   v_claim := public.agent_claim_task('ci-worker-restarted', 60);
   IF v_claim IS NULL OR v_claim->>'id' <> v_task_id::text THEN
     RAISE EXCEPTION 'task was not recoverable after retry delay';
