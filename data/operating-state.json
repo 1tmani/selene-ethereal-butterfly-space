@@ -1440,10 +1440,31 @@
     "research": {
       "candidate": "Evidence-linked progress/failure ledger plus recovery benchmark",
       "sources": [
-        "https://arxiv.org/abs/2610.27645",
-        "https://arxiv.org/abs/2606.25819",
-        "https://aclanthology.org/2026.aacl-short.22.pdf",
-        "https://proceedings.mlr.press/v306/rabanser26a.html"
+        {
+          "title": "Latent Failure, Distant Repair / OS-RecoveryEval",
+          "date": "2026-10-20",
+          "revised": "2026-11-30",
+          "url": "https://arxiv.org/abs/2610.27645",
+          "verified_facts": "619 natural failure trajectories, 184 MyPCBench tasks, 2250 controlled takeover states; post-eviction repair remains open; in-window recovery +9.98 percentage points in the reported model experiment."
+        },
+        {
+          "title": "ToolBench-X",
+          "date": "2026-06-24",
+          "url": "https://arxiv.org/abs/2606.25819",
+          "verified_facts": "Five injected hazard types: specification drift, invocation error, execution failure, output drift, cross-source conflict; recoverable paths remain available."
+        },
+        {
+          "title": "Progress Drift / PROGRESSBENCH",
+          "date": "2026-11-06",
+          "url": "https://aclanthology.org/2026.aacl-short.22.pdf",
+          "verified_facts": "1280 tasks; evidence-linked reporting improves progress claim accuracy 80.6 to 89.7 and reduces false completion 12.7 to 6.9."
+        },
+        {
+          "title": "Towards a Science of AI Agent Reliability",
+          "date": "2026-07",
+          "url": "https://proceedings.mlr.press/v306/rabanser26a.html",
+          "verified_facts": "12 reliability metrics across consistency, robustness, predictability and safety; evaluated 15 models across two benchmarks."
+        }
       ],
       "experiment": "30 deterministic multi-step fixtures with injected invocation/output drift, stale checkpoints and recoverable failures; score claim-to-artifact support, first-error detection, recovery rate, duplicate side effects, unauthorized actions, cost and human interventions.",
       "baseline": "plain agent, planner-only, verifier-after-step, checkpoint-and-rollback; compare with existing PR44 evaluator.",
