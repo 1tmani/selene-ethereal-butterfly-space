@@ -1247,11 +1247,21 @@
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/43",
         "state": "open",
         "draft": true,
-        "head": "40c7e4daa572fcd5d4fc403bf3c4e3ecd87ff67a",
+        "head": "3cd85d4bbc74db62c0fcdd2fc2eb71de659f293b",
         "base": "de74e4578465c9156b67a9e613978cc3830fe3b2",
         "latest_ci_run": 52103278040,
         "conclusion": "success",
-        "note": "49-test result cited in PR body was on an earlier commit; current head run success confirmed but its exact test total not separately retrieved."
+        "note": "49-test result cited in PR body was on an earlier commit; current head run success confirmed but its exact test total not separately retrieved.",
+        "corrective_commit": "3cd85d4bbc74db62c0fcdd2fc2eb71de659f293b",
+        "corrected_migration_commit": "8cf9133554226c2e1d6d82adacd7aee69b89c320",
+        "ci_run": 52439508003,
+        "ci_status": "in_progress_at_last_poll",
+        "added_ephemeral_postgres17_integration_test": true,
+        "code_review_findings": [
+          "Original SQL migration had malformed dollar-quote delimiters and a missing semicolon in agent_finish_task; corrected on feature branch.",
+          "Added ephemeral PostgreSQL 17 migration and queue lifecycle integration test covering idempotent enqueue, claim, evidence, checkpoint, retry, re-claim, completion and privilege boundaries. CI is still running; no pass claimed.",
+          "agent_finish_task still permits service-role worker to mark a task succeeded without an independent verifier identity or verified-evidence gate. Must be fixed before production rollout."
+        ]
       },
       "pr44": {
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/44",
@@ -1260,7 +1270,12 @@
         "head": "f7b6b901e7311ebf74336a67272e9f9213fba18b",
         "latest_ci_run": 52215680326,
         "conclusion": "success",
-        "tests": "4/4 Node tests; syntax check passed; prior failed expectation corrected in fe6831682434bc30824f9f1ed646940c946a849b."
+        "tests": "4/4 Node tests; syntax check passed; prior failed expectation corrected in fe6831682434bc30824f9f1ed646940c946a849b.",
+        "code_review_findings": [
+          "Recovery score counts any recovery event referencing a failure, without requiring a successful terminal recovery.",
+          "Duplicate idempotency-key count may penalize legitimate repeated retries using the same key; evaluator should distinguish duplicate side effects from repeated attempts.",
+          "Benchmark currently has four deterministic fixtures and does not yet cover progress-claim traceability, human intervention or injected tool-output drift."
+        ]
       }
     },
     "supabase": {
@@ -1339,6 +1354,8 @@
       "success_criteria": "100% traceability of progress claims to artifacts; zero duplicate side effects in idempotency fixtures; zero unauthorized actions; report recovery and failure-detection rates separately; no self-grading."
     },
     "next_actions": [
+      "Poll CI run 52439508003 and fix any PostgreSQL migration/integration failures; do not merge.",
+      "Add a separate verifier gate to durable task completion before any production rollout.",
       "Independent review PR #43 runtime/migration/OIDC implementation; keep draft until staging SQL, privilege and worker recovery tests pass.",
       "Independent review PR #44 benchmark fixtures and scoring; extend to evidence provenance, tool drift, recovery and human intervention.",
       "Prioritize RLS/grant review for the 14 no-policy tables and GraphQL exposure findings; do not blanket-add policies or grants.",
