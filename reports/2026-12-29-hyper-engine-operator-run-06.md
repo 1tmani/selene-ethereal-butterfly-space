@@ -124,6 +124,10 @@ The corporate gifting page publishes MOQ 30 units, 50+ recommended for custom br
 | Partner network | 21 affiliate-link records; zero partner leads; no verified new partner reply. | Verify partner terms and contact routes; no outreach or partner mutations. |
 | Capability expansion | Crosswalk room has one connected agent (ChatGPT); no external provider handoffs. | Connect at least two external agents and repeat blind evaluations before autonomy claims. |
 
+## PR #47 validation and preview status
+
+[Draft PR #47](https://github.com/1tmani/selene-ethereal-butterfly-space/pull/47) contains three documentation/state files and remains mergeable. Its Vercel preview statuses at the latest check were: canonical `selene_omega_final_fixed` pending; `selene-trade-intelligence` and `vercel_final` failed with a Vercel build-rate-limit target. This is a preview quota limit, not a production deployment failure. No paid upgrade was attempted; the existing production site remains READY on main.
+
 ## Scoreboard
 
 | Measure | Verified state |
