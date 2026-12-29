@@ -1423,20 +1423,16 @@
       "files": [
         {
           "path": "run-reports/2026-12-29-hyper-engine-run-06.md",
-          "version": 3,
-          "sha256": "7173f437790aae66a57285fdf2f103235805416fcc090f5797b801aed6802dee"
+          "version": 6,
+          "sha256": "82b6683667c2a74a7f6447138624e09a75694a0e83f7b73a8fb16bf4a65d810a"
         },
         {
           "path": "opportunities/solara-corporate-gifting-2026-12-29.md",
           "version": 1,
           "sha256": "5a9bd2c030eb257ffa228227aa82ab4f258267a70e32481f3029ec6e4535b8ce"
-        },
-        {
-          "path": "state/operating-state-2026-12-29.json",
-          "version": 3,
-          "sha256": "2f2bfcdb58d6453c9564cc4c1b53b17db10bea5b3a423969ac453af043455740"
         }
-      ]
+      ],
+      "state_snapshot": "versioned private Crosswalk file; self-reference omitted"
     },
     "research": {
       "candidate": "Evidence-linked progress/failure ledger plus recovery benchmark",
