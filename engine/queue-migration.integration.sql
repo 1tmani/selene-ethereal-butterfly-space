@@ -93,5 +93,16 @@ BEGIN
   IF NOT has_function_privilege('service_role', 'public.agent_claim_task(text,integer)', 'EXECUTE') THEN
     RAISE EXCEPTION 'service_role cannot execute claim RPC';
   END IF;
+  IF has_table_privilege('service_role', 'agent_private.task_events', 'INSERT')
+     OR has_table_privilege('service_role', 'agent_private.task_events', 'UPDATE')
+     OR has_table_privilege('service_role', 'agent_private.task_events', 'DELETE') THEN
+    RAISE EXCEPTION 'service_role has direct write access to append-only task_events';
+  END IF;
+  IF has_table_privilege('service_role', 'agent_private.tasks', 'UPDATE') THEN
+    RAISE EXCEPTION 'service_role has direct task-table write access';
+  END IF;
+  IF NOT has_schema_privilege('service_role', 'agent_private', 'USAGE') THEN
+    RAISE EXCEPTION 'service_role lacks private schema usage for SECURITY DEFINER RPCs';
+  END IF;
 END;
 $$;
