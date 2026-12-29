@@ -13,12 +13,12 @@ BEGIN
   v_task_id := public.agent_enqueue_task(
     'research.rss_fetch', 'CI durable queue fixture',
     jsonb_build_object('feed_url', 'https://news.google.com/rss'),
-    'ci-durable-queue-idempotency-fixture', 10, 2
+    'ci-durable-queue-idempotency-fixture', 10::smallint, 2::smallint
   );
   v_duplicate_id := public.agent_enqueue_task(
     'research.rss_fetch', 'CI duplicate fixture',
     jsonb_build_object('feed_url', 'https://news.google.com/rss'),
-    'ci-durable-queue-idempotency-fixture', 10, 2
+    'ci-durable-queue-idempotency-fixture', 10::smallint, 2::smallint
   );
   IF v_task_id <> v_duplicate_id THEN
     RAISE EXCEPTION 'idempotent enqueue returned different task IDs';
