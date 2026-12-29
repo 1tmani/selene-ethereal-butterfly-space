@@ -84,6 +84,14 @@ Recent research continues to identify failure detection and recovery as weak poi
 8. **Multi-model:** connect at least two external agents and prove repeated task receipt/return before blind council or autonomy claims.
 9. **Business divisions:** retain separate validation paths for opportunity intelligence, digital products, AI delivery services, research economy, software infrastructure, market intelligence, partner network and capability expansion; no division currently has a verified paid customer in this snapshot.
 
+## Code review and corrective implementation
+
+A source review of PR #43 found SQL defects that the previous static contract tests did not catch: malformed function dollar-quote delimiters and a missing statement terminator in `agent_finish_task`. These were corrected on the existing feature branch in commit `8cf9133554226c2e1d6d82adacd7aee69b89c320` (migration). The branch now adds an ephemeral PostgreSQL 17 CI service and an integration fixture exercising idempotent enqueue, claim, evidence write, checkpoint write, transient retry, re-claim, completion persistence and role boundaries. The integration fixture is commit `3cd85d4bbc74db62c0fcdd2fc2eb71de659f293b`. CI run [52439508003](https://github.com/1tmani/selene-ethereal-butterfly-space/actions/runs/52439508003) was **in progress at the last poll**; no pass is claimed.
+
+**Remaining PR #43 blocker:** `agent_finish_task` still allows the service-role worker to mark a task succeeded without an independent verifier identity or verified-evidence gate. The in-memory runtime has an independent-verification rule, but the database completion RPC does not enforce it. Do not merge or deploy until the DB transition enforces the same policy and has a negative integration test.
+
+**PR #44 review:** the recovery metric counts any recovery event referencing a failure, even if the workflow never reaches a successful terminal state. The idempotency metric treats every repeated key as a duplicate, potentially penalizing legitimate retries that reuse the same idempotency key. Four fixtures are too small to validate progress-claim traceability, human intervention and injected tool-output drift. These are review gaps, not test failures.
+
 ## Scoreboard
 
 | Measure | Verified state |
