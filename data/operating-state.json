@@ -1330,10 +1330,16 @@
       },
       "pr47": {
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/47",
+        "head": "74fafb24c59298e9566a150e220b25d155845ef9",
         "draft": true,
         "mergeable": true,
-        "files": 3,
-        "scope": "run report, operating-state snapshot and SOLARA pilot brief; documentation only"
+        "changed_files": 3,
+        "vercel_preview": {
+          "canonical": "pending",
+          "trade_intelligence": "failure_build_rate_limit",
+          "vercel_final": "failure_build_rate_limit"
+        },
+        "production_unchanged": true
       }
     },
     "supabase": {
