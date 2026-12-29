@@ -2,28 +2,11 @@ import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { createRemoteJWKSet, jwtVerify } from "npm:jose@5.9.6";
 import { XMLParser } from "npm:fast-xml-parser@4.5.3";
+import { safeFeedUrl, safeRedirectUrl } from "./url-policy.ts";
 
 const JWKS = createRemoteJWKSet(new URL("https://token.actions.githubusercontent.com/.well-known/jwks"));
 const EXPECTED_REPO = "1tmani/selene-ethereal-butterfly-space";
 const EXPECTED_WORKFLOW = "1tmani/selene-ethereal-butterfly-space/.github/workflows/agent-worker.yml@refs/heads/main";
-const ALLOWED_HOSTS = new Set(["news.google.com", "www.bing.com"]);
-const json = (body: Record<string, unknown>, status = 200) =>
-  new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } });
-
-async function sha256(value: string): Promise<string> {
-  const bytes = new TextEncoder().encode(value);
-  const digest = await crypto.subtle.digest("SHA-256", bytes);
-  return [...new Uint8Array(digest)].map((v) => v.toString(16).padStart(2, "0")).join("");
-}
-function safeFeedUrl(raw: unknown): URL | null {
-  try {
-    const url = new URL(String(raw ?? ""));
-    if (url.protocol !== "https:" || url.username || url.password || !ALLOWED_HOSTS.has(url.hostname)) return null;
-    if (url.hostname === "news.google.com" && !url.pathname.startsWith("/rss/")) return null;
-    if (url.hostname === "www.bing.com" && !url.pathname.startsWith("/news/search")) return null;
-    return url;
-  } catch { return null; }
-}
 function extractEntries(xml: string) {
   const parser = new XMLParser({
     ignoreAttributes: false,
@@ -116,14 +99,32 @@ Deno.serve(async (req: Request) => {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 12000);
     let xml = "";
+    let resolvedUrl = feedUrl;
     try {
-      const response = await fetch(feedUrl, {
-        headers: { "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml" },
-        signal: controller.signal,
-      });
+      let response: Response | null = null;
+      for (let redirects = 0; redirects <= 3; redirects++) {
+        response = await fetch(resolvedUrl, {
+          headers: { "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml" },
+          signal: controller.signal,
+          redirect: "manual",
+        });
+        if (response.status >= 300 && response.status < 400) {
+          const location = response.headers.get("location");
+          const nextUrl = location ? safeRedirectUrl(location, resolvedUrl) : null;
+          if (!nextUrl) throw new Error("feed_redirect_not_allowlisted");
+          resolvedUrl = nextUrl;
+          continue;
+        }
+        break;
+      }
+      if (!response || (response.status >= 300 && response.status < 400)) {
+        throw new Error("feed_redirect_limit");
+      }
       if (!response.ok) throw new Error("feed_http_" + response.status);
       const contentType = response.headers.get("content-type") || "";
       if (!/(xml|rss|atom)/i.test(contentType)) throw new Error("unexpected_feed_content_type");
+      const contentLength = Number(response.headers.get("content-length") || 0);
+      if (contentLength > 1_000_000) throw new Error("feed_too_large");
       xml = await response.text();
     } finally { clearTimeout(timeout); }
     if (xml.length > 1_000_000) throw new Error("feed_too_large");
@@ -148,7 +149,7 @@ Deno.serve(async (req: Request) => {
     }
 
     const checkpoint = {
-      feed_url: feedUrl.toString(), feed_sha256: feedHash,
+      feed_url: feedUrl.toString(), resolved_url: resolvedUrl.toString(), feed_sha256: feedHash,
       entries_seen: entries.length, evidence_ids: saved, fetched_at: new Date().toISOString(),
     };
     const { error: checkpointError } = await db.rpc("agent_save_checkpoint", {
@@ -160,7 +161,7 @@ Deno.serve(async (req: Request) => {
 
     const { data: completed, error: finishError } = await db.rpc("agent_finish_task", {
       p_task_id: taskId, p_lease_token: leaseToken,
-      p_result: { status: "source_fetched", feed_url: feedUrl.toString(), feed_sha256: feedHash, entries_seen: entries.length, evidence_ids: saved },
+      p_result: { status: "source_fetched", feed_url: feedUrl.toString(), resolved_url: resolvedUrl.toString(), feed_sha256: feedHash, entries_seen: entries.length, evidence_ids: saved },
     });
     if (finishError || completed !== true) throw new Error("task_completion_failed");
     return json({ status: "completed", task_id: taskId, entries_seen: entries.length, evidence_saved: saved.length });
