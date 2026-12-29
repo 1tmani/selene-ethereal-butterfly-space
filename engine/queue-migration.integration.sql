@@ -1,6 +1,8 @@
 \set ON_ERROR_STOP on
 
-DO $$
+SET ROLE service_role;
+
+DO $
 DECLARE
   v_task_id uuid;
   v_duplicate_id uuid;
@@ -53,13 +55,17 @@ BEGIN
     RAISE EXCEPTION 'transient failure did not schedule retry';
   END IF;
 END;
-$$;
+$;
+
+RESET ROLE;
 
 -- End the failure transaction before sleeping: PostgreSQL now() is fixed at
 -- transaction start, so sleeping inside the same DO block cannot advance it.
 SELECT pg_sleep(1.1);
 
-DO $$
+SET ROLE service_role;
+
+DO $
 DECLARE
   v_task_id uuid;
   v_claim jsonb;
@@ -80,10 +86,6 @@ BEGIN
   IF NOT v_finished THEN
     RAISE EXCEPTION 'task completion failed';
   END IF;
-  IF NOT EXISTS (SELECT 1 FROM agent_private.tasks WHERE id = v_task_id AND status = 'succeeded') THEN
-    RAISE EXCEPTION 'completed task state was not persisted';
-  END IF;
-
   IF has_function_privilege('anon', 'public.agent_claim_task(text,integer)', 'EXECUTE') THEN
     RAISE EXCEPTION 'anon can execute privileged claim RPC';
   END IF;
@@ -105,4 +107,18 @@ BEGIN
     RAISE EXCEPTION 'service_role lacks private schema usage for SECURITY DEFINER RPCs';
   END IF;
 END;
-$$;
+$;
+
+RESET ROLE;
+
+DO $
+BEGIN
+  IF NOT EXISTS (
+    SELECT 1 FROM agent_private.tasks
+    WHERE idempotency_key = 'ci-durable-queue-idempotency-fixture'
+      AND status = 'succeeded'
+  ) THEN
+    RAISE EXCEPTION 'completed task state was not persisted';
+  END IF;
+END;
+$;
