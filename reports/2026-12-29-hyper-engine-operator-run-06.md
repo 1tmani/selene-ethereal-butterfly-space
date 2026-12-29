@@ -109,6 +109,19 @@ A complementary buyer-research deliverable was prepared without touching the pip
 
 The corporate gifting page publishes MOQ 30 units, 50+ recommended for custom branding, multi-address delivery, and 7–10 / 12–15 business-day turnaround. The linked form captures only name, company, email, phone and free text. The pilot brief proposes a five-day quote-readiness and merchandising QA, with a suggested ₹49,000 fixed fee (not market-validated). It includes a field map, SKU/variant consistency audit, event plan and measurable success criteria. No revenue is counted and no contact was made. The pipeline's named B2B email route was not independently confirmed on the live site; the official corporate-orders form and phone are the only currently verified route.
 
+## Eight-division work queue
+
+| Division | Current evidence / deliverable | Status and next validation |
+|---|---|---|
+| Opportunity intelligence | 74 prospect rows; one duplicate company row, 31 missing source dates, six missing websites, two sources older than a year. | Reconcile source provenance and dedupe rules without changing records. |
+| Digital products | Selene Utility Vault checkout function is intentionally HTTP 410; zero Vault orders. | Keep paid checkout paused until payment verification and fulfilment are tested end-to-end. |
+| AI delivery services | SOLARA five-day corporate-gifting / merchandising pilot brief prepared. | Buyer intent is unverified; no outreach sent. Validate problem and scope before proposal. |
+| Research economy | Four current reliability research sources and a 30-fixture experiment design. | Build deterministic benchmark; no model self-grading or paid API calls. |
+| Software infrastructure | PR #43 runtime foundation; migration syntax corrected, PostgreSQL 17 CI smoke test added, RSS redirect allowlist hardened. | CI still pending; independent verifier gate remains a production blocker. |
+| Market intelligence | SOLARA public funding, D2C channel and corporate-gifting funnel brief. | Public signals are not proof of conversion loss; analytics baseline required. |
+| Partner network | 21 affiliate-link records; zero partner leads; no verified new partner reply. | Verify partner terms and contact routes; no outreach or partner mutations. |
+| Capability expansion | Crosswalk room has one connected agent (ChatGPT); no external provider handoffs. | Connect at least two external agents and repeat blind evaluations before autonomy claims. |
+
 ## Scoreboard
 
 | Measure | Verified state |
