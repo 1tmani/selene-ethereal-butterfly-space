@@ -1240,7 +1240,12 @@
       "www_site": "https://www.seleneetherealbutterfly.space/",
       "separate_trade_project": "selene-trade-intelligence",
       "latest_deployment_state": "ERROR",
-      "root_directory_error": "Configured Root Directory trade-intelligence does not exist in linked repository; repeated across 5 latest deployments; no project settings changed."
+      "root_directory_error": "Configured Root Directory trade-intelligence does not exist in linked repository; repeated across 5 latest deployments; no project settings changed.",
+      "main_status": {
+        "canonical": "success",
+        "vercel_final": "failure_deployment_blocked",
+        "selene_trade_intelligence": "failure_root_directory_missing"
+      }
     },
     "github": {
       "pr43": {
@@ -1332,7 +1337,7 @@
       },
       "pr47": {
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/47",
-        "head": "dcbe5ab579bb90ffbdac17b16c4d036588f8838f",
+        "head": "fc7aee73e4c71ef8b64f224b18f98e3a4a2883cd",
         "draft": true,
         "mergeable": true,
         "changed_files": 3,
