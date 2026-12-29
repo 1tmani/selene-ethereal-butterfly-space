@@ -1296,16 +1296,18 @@
           "deno_typecheck": "pass",
           "postgres17_migration_integration": "pass"
         },
-        "current_blocker": "agent_finish_task can mark succeeded without an independent verifier identity/evidence gate; keep draft and do not deploy."
+        "current_blocker": "agent_finish_task can mark succeeded without an independent verifier identity/evidence gate; keep draft and do not deploy.",
+        "mergeable": true,
+        "review_status": "draft; no merge because database independent-verifier gate remains missing"
       },
       "pr44": {
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/44",
         "state": "open",
         "draft": true,
-        "head": "9e9d61552940950d1965bffc7f9580ae0accead0",
-        "latest_ci_run": 52215680326,
+        "head": "177051f17edda43d01fa4dde978dc5acf9821a87",
+        "latest_ci_run": 52440605281,
         "conclusion": "success",
-        "tests": "4/4 Node tests; syntax check passed; prior failed expectation corrected in fe6831682434bc30824f9f1ed646940c946a849b.",
+        "tests": 6,
         "code_review_findings": [
           "Recovery score counts any recovery event referencing a failure, without requiring a successful terminal recovery.",
           "Duplicate idempotency-key count may penalize legitimate repeated retries using the same key; evaluator should distinguish duplicate side effects from repeated attempts.",
@@ -1316,13 +1318,22 @@
           52440466033,
           52440470140
         ],
-        "ci_status": "in_progress_at_last_poll",
+        "ci_status": "success",
         "evaluator_changes": [
           "recovery requires independent verifier and final passed checkpoint",
           "idempotency metric counts duplicate applied side effects, not repeated attempts",
           "unique event IDs enforced",
           "tests added for self-verification, retry reuse and duplicate writes"
-        ]
+        ],
+        "mergeable": false,
+        "review_status": "draft; no merge due mergeable=false and further independent review"
+      },
+      "pr47": {
+        "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/47",
+        "draft": true,
+        "mergeable": true,
+        "files": 3,
+        "scope": "run report, operating-state snapshot and SOLARA pilot brief; documentation only"
       }
     },
     "supabase": {
