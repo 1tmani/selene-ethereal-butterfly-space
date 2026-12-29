@@ -7,6 +7,11 @@ import { safeFeedUrl, safeRedirectUrl } from "./url-policy.ts";
 const JWKS = createRemoteJWKSet(new URL("https://token.actions.githubusercontent.com/.well-known/jwks"));
 const EXPECTED_REPO = "1tmani/selene-ethereal-butterfly-space";
 const EXPECTED_WORKFLOW = "1tmani/selene-ethereal-butterfly-space/.github/workflows/agent-worker.yml@refs/heads/main";
+const json = (body: Record<string, unknown>, status = 200) =>
+  new Response(JSON.stringify(body), {
+    status,
+    headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+  });
 function extractEntries(xml: string) {
   const parser = new XMLParser({
     ignoreAttributes: false,
