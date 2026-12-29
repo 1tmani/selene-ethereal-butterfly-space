@@ -84,9 +84,10 @@ alter table agent_private.task_events enable row level security;
 alter table agent_private.task_evidence enable row level security;
 alter table agent_private.task_checkpoints enable row level security;
 
-revoke all on all tables in schema agent_private from public, anon, authenticated;
-grant select, insert, update, delete on all tables in schema agent_private to service_role;
-grant usage, select on all sequences in schema agent_private to service_role;
+revoke all on all tables in schema agent_private from public, anon, authenticated, service_role;
+revoke all on all sequences in schema agent_private from public, anon, authenticated, service_role;
+-- Workers call SECURITY DEFINER RPCs only. Direct table grants would let the
+-- service role rewrite task_events and weaken the append-only audit trail.
 
 create or replace function public.agent_enqueue_task(
   p_task_type text,
