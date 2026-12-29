@@ -2,7 +2,7 @@
 
 SET ROLE service_role;
 
-DO $
+DO $$
 DECLARE
   v_task_id uuid;
   v_duplicate_id uuid;
@@ -55,7 +55,7 @@ BEGIN
     RAISE EXCEPTION 'transient failure did not schedule retry';
   END IF;
 END;
-$;
+$$;
 
 RESET ROLE;
 
@@ -65,27 +65,28 @@ SELECT pg_sleep(1.1);
 
 SET ROLE service_role;
 
-DO $
+DO $$
 DECLARE
   v_task_id uuid;
   v_claim jsonb;
   v_lease uuid;
   v_finished boolean;
 BEGIN
-  SELECT id INTO v_task_id
-  FROM agent_private.tasks
-  WHERE idempotency_key = 'ci-durable-queue-idempotency-fixture';
-
   v_claim := public.agent_claim_task('ci-worker-restarted', 60);
-  IF v_claim IS NULL OR v_claim->>'id' <> v_task_id::text THEN
+  IF v_claim IS NULL THEN
     RAISE EXCEPTION 'task was not recoverable after retry delay';
   END IF;
+  v_task_id := (v_claim->>'id')::uuid;
   v_lease := (v_claim->>'lease_token')::uuid;
 
   v_finished := public.agent_finish_task(v_task_id, v_lease, '{"status":"verified_fixture"}'::jsonb);
   IF NOT v_finished THEN
     RAISE EXCEPTION 'task completion failed';
   END IF;
+  IF public.agent_claim_task('ci-worker-after-completion', 60) IS NOT NULL THEN
+    RAISE EXCEPTION 'completed task was claimed again';
+  END IF;
+
   IF has_function_privilege('anon', 'public.agent_claim_task(text,integer)', 'EXECUTE') THEN
     RAISE EXCEPTION 'anon can execute privileged claim RPC';
   END IF;
@@ -95,10 +96,11 @@ BEGIN
   IF NOT has_function_privilege('service_role', 'public.agent_claim_task(text,integer)', 'EXECUTE') THEN
     RAISE EXCEPTION 'service_role cannot execute claim RPC';
   END IF;
-  IF has_table_privilege('service_role', 'agent_private.task_events', 'INSERT')
+  IF has_table_privilege('service_role', 'agent_private.task_events', 'SELECT')
+     OR has_table_privilege('service_role', 'agent_private.task_events', 'INSERT')
      OR has_table_privilege('service_role', 'agent_private.task_events', 'UPDATE')
      OR has_table_privilege('service_role', 'agent_private.task_events', 'DELETE') THEN
-    RAISE EXCEPTION 'service_role has direct write access to append-only task_events';
+    RAISE EXCEPTION 'service_role has direct access to append-only task_events';
   END IF;
   IF has_table_privilege('service_role', 'agent_private.tasks', 'UPDATE') THEN
     RAISE EXCEPTION 'service_role has direct task-table write access';
@@ -107,12 +109,19 @@ BEGIN
     RAISE EXCEPTION 'service_role lacks private schema usage for SECURITY DEFINER RPCs';
   END IF;
 END;
-$;
+$$;
 
 RESET ROLE;
 
-DO $
+CREATE TABLE agent_private.future_privilege_fixture(id integer);
+DO $$
 BEGIN
+  IF has_table_privilege('service_role', 'agent_private.future_privilege_fixture', 'SELECT')
+     OR has_table_privilege('service_role', 'agent_private.future_privilege_fixture', 'INSERT')
+     OR has_table_privilege('service_role', 'agent_private.future_privilege_fixture', 'UPDATE')
+     OR has_table_privilege('service_role', 'agent_private.future_privilege_fixture', 'DELETE') THEN
+    RAISE EXCEPTION 'future private tables inherited service_role privileges';
+  END IF;
   IF NOT EXISTS (
     SELECT 1 FROM agent_private.tasks
     WHERE idempotency_key = 'ci-durable-queue-idempotency-fixture'
@@ -121,4 +130,5 @@ BEGIN
     RAISE EXCEPTION 'completed task state was not persisted';
   END IF;
 END;
-$;
+$$;
+DROP TABLE agent_private.future_privilege_fixture;
