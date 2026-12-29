@@ -1437,6 +1437,41 @@
         "https://www.solara.in/products/solara-air-fryer-oven-23l-extra-large"
       ],
       "safety": "No prospect record changed and no outreach sent."
+    },
+    "divisions": {
+      "opportunity_intelligence": {
+        "status": "pipeline_quality_audit_complete",
+        "next": "source_date_and_duplicate_reconciliation"
+      },
+      "digital_products": {
+        "status": "vault_checkout_paused_http_410",
+        "orders": 0,
+        "next": "end_to_end_payment_and_fulfilment_validation"
+      },
+      "ai_delivery_services": {
+        "status": "solara_pilot_brief_prepared_no_outreach",
+        "next": "buyer_intent_validation"
+      },
+      "research_economy": {
+        "status": "four_sources_reviewed_experiment_designed",
+        "next": "deterministic_30_fixture_benchmark"
+      },
+      "software_infrastructure": {
+        "status": "pr43_feature_branch_fixes_and_ci_smoke_test_pending",
+        "next": "green_ci_and_independent_verifier_gate"
+      },
+      "market_intelligence": {
+        "status": "solara_public_signal_and_funnel_brief_prepared",
+        "next": "analytics_baseline_and_buyer_problem_validation"
+      },
+      "partner_network": {
+        "status": "21_affiliate_links_zero_partner_leads",
+        "next": "verify_partner_terms_and_contact_routes"
+      },
+      "capability_expansion": {
+        "status": "one_connected_agent_zero_external_handoffs",
+        "next": "connect_two_external_agents_and_repeat_blind_tests"
+      }
     }
   }
 }
