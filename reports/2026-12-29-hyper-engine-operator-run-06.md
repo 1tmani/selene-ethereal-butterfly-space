@@ -99,7 +99,7 @@ A source review of PR #43 found SQL defects that the previous static contract te
 - A subsequent run failed an older worker contract test that expected the previous inline host allowlist. The contract test now reads the extracted policy module and checks manual redirect validation (commit `dbce246104e409de5630fd3d8b73d4a409b10154`). Latest run [52440360995](https://github.com/1tmani/selene-ethereal-butterfly-space/actions/runs/52440360995) passed. PR #43 remains draft because independent verification is not enforced by the database completion RPC.
 - Supabase migration history contains 29 applied migrations, latest `20261210213141`; `pgmq` is not installed. Security advisor findings remain 14 RLS-enabled/no-policy tables, 6 anon-visible GraphQL tables and 35 authenticated-visible GraphQL tables. Performance advisor reports 20 unindexed foreign keys; health advisor returned no findings. No production changes made.
 
-**PR #44 current validation:** evaluator semantics were tightened so recovery requires a different verifier identity and a passed final checkpoint; duplicate idempotency metrics now count repeated confirmed side effects rather than repeated attempts. Added tests for unverified/self-verified recovery, retry-key reuse, duplicate applied writes and event ID uniqueness. Latest benchmark head is `9e9d61552940950d1965bffc7f9580ae0accead0`; CI runs [52440462023](https://github.com/1tmani/selene-ethereal-butterfly-space/actions/runs/52440462023), [52440466033](https://github.com/1tmani/selene-ethereal-butterfly-space/actions/runs/52440466033) and [52440470140](https://github.com/1tmani/selene-ethereal-butterfly-space/actions/runs/52440470140) were still running at the last poll. No green result is claimed for the revised evaluator yet.
+**PR #44 current validation:** evaluator semantics were tightened so recovery requires a different verifier identity and a passed final checkpoint; duplicate idempotency metrics now count repeated confirmed side effects rather than repeated attempts. Added tests for unverified/self-verified recovery, retry-key reuse, duplicate applied writes and event ID uniqueness. Latest benchmark head is `177051f17edda43d01fa4dde978dc5acf9821a87`; CI [52440605281](https://github.com/1tmani/selene-ethereal-butterfly-space/actions/runs/52440605281) passed: syntax check and 6/6 deterministic tests. PR #44 remains draft and GitHub reported `mergeable=false` at the last fetch, so no merge is attempted.
 
 ## Revenue Builder coordination
 
@@ -131,7 +131,7 @@ The corporate gifting page publishes MOQ 30 units, 50+ recommended for custom br
 | Research evidence sources reviewed this run | 11 (4 frontier + 7 prospect/site) |
 | New code feature shipped | 0 (feature-branch security/runtime work only) |
 | New PRs created | 1 documentation/state PR (#47) |
-| Existing relevant draft PRs with green CI | 1 (PR #44); PR #43 pending |
+| Existing relevant draft PRs with green CI | 2 (PR #43 and #44) |
 | Canonical production deployment | READY; PR previews not production |
 | Separate trade-intelligence deployments (latest five) | ERROR |
 | External agents connected | 0 |
