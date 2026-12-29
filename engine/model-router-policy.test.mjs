@@ -49,8 +49,8 @@ test('unknown cost is not represented as free and is not selected ahead of price
     ],
     budgetRemainingUsd: 0,
   });
-  assert.equal(plan.assignments[0].providerId, 'known-free');
-  assert.equal(plan.assignments[1].providerId, 'unknown-cost');
+  assert.deepEqual(plan.assignments.map(x => x.providerId), ['known-free']);
+  assert.deepEqual(plan.skippedForUnknownCost, ['unknown-cost']);
   assert.equal(plan.estimatedKnownCostUsd, 0);
 });
 
@@ -85,4 +85,21 @@ test('rejects malformed budgets and concurrency bounds', () => {
   assert.throws(() => planModelAssignments({ task, providers: [], budgetRemainingUsd: -1 }), /budgetRemainingUsd/);
   assert.throws(() => planModelAssignments({ task, providers: [], maxAssignments: 9 }), /maxAssignments/);
   assert.throws(() => planModelAssignments({ task, providers: [provider('bad', ['web_research', 'long_context'], { maxParallel: 0 })] }), /maxParallel/);
+});
+
+
+test('blocks unknown-cost API models even when a positive budget is configured', () => {
+  const plan = planModelAssignments({
+    task,
+    providers: [
+      provider('unknown-api-cost', ['web_research', 'long_context'], {
+        kind: 'api_model', costPer1kTokensUsd: null,
+      }),
+    ],
+    estimatedTokens: 10000,
+    budgetRemainingUsd: 5,
+  });
+  assert.equal(plan.status, 'blocked');
+  assert.deepEqual(plan.skippedForUnknownCost, ['unknown-api-cost']);
+  assert.equal(plan.estimatedKnownCostUsd, 0);
 });
