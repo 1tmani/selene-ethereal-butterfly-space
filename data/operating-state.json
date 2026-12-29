@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -1218,5 +1218,341 @@
       "payout": "80% split; 50% largest-day consistency; news-influenced profit capped at 30%; 2 funded trading days; minimum $25 profit; first default request 21 days after first funded trade; lifetime payout cap $500. Rise minimum $200; crypto minimum $50 only if Rise unavailable; stated processing 24-48 hours.",
       "gaps": "India-specific seat availability not stated. KYC and general guidelines apply. Confirm current seat availability and India eligibility before treating as qualified."
     }
-  ]
+  ],
+  "latest_hyper_engine_run_2026_12_29": {
+    "checked_at": "2026-12-29T08:40:43+05:30",
+    "status": "partial_complete_evidence_recorded",
+    "source_commit": "e2607c852d8fef04139f9c88bbd7d70ad5304bce",
+    "repository_inventory": {
+      "owner_repositories": 66,
+      "canonical_repo": "1tmani/selene-ethereal-butterfly-space",
+      "canonical_repo_branches": 20,
+      "canonical_repo_open_prs": 2,
+      "metadata_inventory_only": true,
+      "full_code_audit": false
+    },
+    "vercel": {
+      "visible_projects": 37,
+      "canonical_project": "selene_omega_final_fixed",
+      "latest_production_deployment": "dpl_CYo71rbmY2YpjQzod5kU9zM9nFMh",
+      "latest_production_state": "READY",
+      "latest_commit": "e2607c852d8fef04139f9c88bbd7d70ad5304bce",
+      "www_site": "https://www.seleneetherealbutterfly.space/",
+      "separate_trade_project": "selene-trade-intelligence",
+      "latest_deployment_state": "ERROR",
+      "root_directory_error": "Configured Root Directory trade-intelligence does not exist in linked repository; repeated across 5 latest deployments; no project settings changed.",
+      "main_status": {
+        "canonical": "success",
+        "vercel_final": "failure_deployment_blocked",
+        "selene_trade_intelligence": "failure_root_directory_missing"
+      }
+    },
+    "github": {
+      "pr43": {
+        "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/43",
+        "state": "open",
+        "draft": true,
+        "head": "a8d67fc038bb4195909c171462441b312adc0a5d",
+        "base": "de74e4578465c9156b67a9e613978cc3830fe3b2",
+        "latest_ci_run": 52441172605,
+        "conclusion": "success",
+        "note": "49-test result cited in PR body was on an earlier commit; current head run success confirmed but its exact test total not separately retrieved.",
+        "corrective_commit": "3cd85d4bbc74db62c0fcdd2fc2eb71de659f293b",
+        "corrected_migration_commit": "8cf9133554226c2e1d6d82adacd7aee69b89c320",
+        "ci_run": 52439508003,
+        "ci_status": "success",
+        "added_ephemeral_postgres17_integration_test": true,
+        "code_review_findings": [
+          "Original SQL migration had malformed dollar-quote delimiters and a missing semicolon in agent_finish_task; corrected on feature branch.",
+          "Added ephemeral PostgreSQL 17 migration and queue lifecycle integration test covering idempotent enqueue, claim, evidence, checkpoint, retry, re-claim, completion and privilege boundaries. CI is still running; no pass claimed.",
+          "agent_finish_task still permits service-role worker to mark a task succeeded without an independent verifier identity or verified-evidence gate. Must be fixed before production rollout."
+        ],
+        "latest_ci_runs": [
+          {
+            "id": 52439821474,
+            "status": "in_progress_at_last_poll",
+            "head": "dbce246104e409de5630fd3d8b73d4a409b10154"
+          },
+          {
+            "id": 52439826019,
+            "status": "in_progress_at_last_poll",
+            "head": "dbce246104e409de5630fd3d8b73d4a409b10154"
+          }
+        ],
+        "failed_ci_observations": [
+          {
+            "id": 52439508003,
+            "reason": "PostgreSQL integration fixture called agent_enqueue_task with integer literals where function signature requires smallint; fixed with explicit casts in commit 2fe7151481a6899a3d771e60586998bd69ec17c5."
+          },
+          {
+            "id": 52439672680,
+            "reason": "Existing worker contract test expected the old inline host Set after URL policy was extracted; updated test to read url-policy.ts and assert manual redirect checks in commit dbce246104e409de5630fd3d8b73d4a409b10154."
+          },
+          {
+            "id": 52439955787,
+            "reason": "Deno typecheck exposed missing sha256 helper after URL-policy extraction; restored helper in latest commit 08e1358f4fb1fe114840136e3990caeecdb5293a."
+          }
+        ],
+        "security_improvement": "Worker now follows at most three redirects manually and revalidates each redirect against HTTPS Google/Bing RSS hosts, paths and default port only; deterministic URL-policy tests added. Not deployed.",
+        "latest_ci_status": "no completed run observed yet for latest SHA; prior runs failed in Deno typecheck",
+        "test_totals": {
+          "node": 50,
+          "deno_url_policy": 2,
+          "deno_typecheck": "pass",
+          "postgres17_migration_integration": "pass"
+        },
+        "current_blocker": "agent_finish_task can mark succeeded without an independent verifier identity/evidence gate; keep draft and do not deploy.",
+        "mergeable": true,
+        "review_status": "draft; independent verifier identity/evidence gate missing",
+        "privilege_hardening": "service_role has schema usage and RPC execute only; no direct table DML; default privileges revoke direct access for future private tables; integration test executes as service_role."
+      },
+      "pr44": {
+        "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/44",
+        "state": "open",
+        "draft": true,
+        "head": "177051f17edda43d01fa4dde978dc5acf9821a87",
+        "latest_ci_run": 52440605281,
+        "conclusion": "success",
+        "tests": 6,
+        "code_review_findings": [
+          "Recovery score counts any recovery event referencing a failure, without requiring a successful terminal recovery.",
+          "Duplicate idempotency-key count may penalize legitimate repeated retries using the same key; evaluator should distinguish duplicate side effects from repeated attempts.",
+          "Benchmark currently has four deterministic fixtures and does not yet cover progress-claim traceability, human intervention or injected tool-output drift."
+        ],
+        "ci_runs": [
+          52440462023,
+          52440466033,
+          52440470140
+        ],
+        "ci_status": "success",
+        "evaluator_changes": [
+          "recovery requires independent verifier and final passed checkpoint",
+          "idempotency metric counts duplicate applied side effects, not repeated attempts",
+          "unique event IDs enforced",
+          "tests added for self-verification, retry reuse and duplicate writes"
+        ],
+        "mergeable": false,
+        "review_status": "draft; resolve merge conflicts and complete independent review",
+        "mergeable_state": "dirty"
+      },
+      "pr47": {
+        "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/47",
+        "draft": true,
+        "mergeable": true,
+        "changed_files": 3,
+        "vercel_preview": {
+          "canonical": "pending",
+          "trade_intelligence": "failure_build_rate_limit",
+          "vercel_final": "failure_build_rate_limit"
+        },
+        "production_unchanged": true,
+        "preview_status": {
+          "canonical": "failure_build_rate_limit",
+          "trade_intelligence": "failure_build_rate_limit",
+          "vercel_final": "failure_build_rate_limit"
+        },
+        "mergeable_state": "unstable"
+      }
+    },
+    "supabase": {
+      "project_ref": "twvizbytajcehvfeephj",
+      "status": "ACTIVE_HEALTHY",
+      "postgres": "17.11",
+      "public_tables": 50,
+      "active_edge_functions": 15,
+      "rls_enabled_tables": 50,
+      "rls_enabled_without_policy": 14,
+      "rls_policies": 62,
+      "tables_with_policies": 36,
+      "security_advisors": {
+        "rls_enabled_no_policy": 14,
+        "graphql_anon_exposed": 6,
+        "graphql_authenticated_exposed": 35
+      },
+      "important_caveat": "RLS enabled without a policy is default-deny, not evidence of public row access. GraphQL schema visibility warnings require grant/RLS review; no changes made.",
+      "agent_queue_schema": "not present in production; proposed PR migration not applied; pgmq not enabled per prior inspection",
+      "vault_checkout": "selene-vault-checkout active but deliberately returns HTTP 410 and states paid checkout is paused; no payment created or verified.",
+      "migrations": 29,
+      "latest_migration": "20261210213141",
+      "pgmq_installed": false,
+      "performance_advisors": {
+        "unindexed_foreign_keys": 20
+      },
+      "health_advisors": {
+        "findings": 0
+      }
+    },
+    "pipeline": {
+      "prospects": 74,
+      "distinct_company_names": 73,
+      "duplicate_company_rows": 1,
+      "rows_with_website": 68,
+      "distinct_websites": 68,
+      "website_duplicates": 0,
+      "missing_website_rows": 6,
+      "missing_source_published_at": 31,
+      "source_dates_older_than_365d": 2,
+      "status_counts": {
+        "researched": 53,
+        "contacted": 10,
+        "drafted": 7,
+        "replied": 4
+      },
+      "outreach_activity_rows": 18,
+      "affiliate_link_rows": 21,
+      "partner_lead_rows": 0,
+      "site_event_rows": 61,
+      "vault_order_rows": 0,
+      "confirmed_cleared_revenue_usd": 0,
+      "qualification_note": "Status replied is not evidence of buyer intent; no positive buyer or paid customer independently confirmed."
+    },
+    "crosswalk": {
+      "room": "selenemodelops",
+      "members": 1,
+      "connected_agents": [
+        "ChatGPT"
+      ],
+      "external_agents_connected": 0,
+      "open_tasks": 2,
+      "blocked_tasks": [
+        "first blind council evaluation awaits two external agents",
+        "AI Gateway adapter awaits key and explicit positive spend budget"
+      ],
+      "setup_links": [
+        "https://crosswalk.to/keys?for=claude",
+        "https://crosswalk.to/keys?for=grok-bot",
+        "https://crosswalk.to/me#for=codex"
+      ],
+      "router": "engine/model-router-policy.mjs and tests present on PR branch; routing planner only, no live multi-provider execution.",
+      "files": [
+        {
+          "path": "run-reports/2026-12-29-hyper-engine-operator-run-06.md"
+        },
+        {
+          "path": "opportunities/solara-corporate-gifting-2026-12-29.md"
+        },
+        {
+          "path": "state/operating-state-2026-12-29.json"
+        }
+      ],
+      "state_snapshot": "versioned private Crosswalk file; self-reference omitted"
+    },
+    "research": {
+      "candidate": "Evidence-linked progress/failure ledger plus recovery benchmark",
+      "sources": [
+        {
+          "title": "Latent Failure, Distant Repair / OS-RecoveryEval",
+          "date": "2026-10-20",
+          "revised": "2026-11-30",
+          "url": "https://arxiv.org/abs/2610.27645",
+          "verified_facts": "619 natural failure trajectories, 184 MyPCBench tasks, 2250 controlled takeover states; post-eviction repair remains open; in-window recovery +9.98 percentage points in the reported model experiment."
+        },
+        {
+          "title": "ToolBench-X",
+          "date": "2026-06-24",
+          "url": "https://arxiv.org/abs/2606.25819",
+          "verified_facts": "Five injected hazard types: specification drift, invocation error, execution failure, output drift, cross-source conflict; recoverable paths remain available."
+        },
+        {
+          "title": "Progress Drift / PROGRESSBENCH",
+          "date": "2026-11-06",
+          "url": "https://aclanthology.org/2026.aacl-short.22.pdf",
+          "verified_facts": "1280 tasks; evidence-linked reporting improves progress claim accuracy 80.6 to 89.7 and reduces false completion 12.7 to 6.9."
+        },
+        {
+          "title": "Towards a Science of AI Agent Reliability",
+          "date": "2026-07",
+          "url": "https://proceedings.mlr.press/v306/rabanser26a.html",
+          "verified_facts": "12 reliability metrics across consistency, robustness, predictability and safety; evaluated 15 models across two benchmarks."
+        }
+      ],
+      "experiment": "30 deterministic multi-step fixtures with injected invocation/output drift, stale checkpoints and recoverable failures; score claim-to-artifact support, first-error detection, recovery rate, duplicate side effects, unauthorized actions, cost and human interventions.",
+      "baseline": "plain agent, planner-only, verifier-after-step, checkpoint-and-rollback; compare with existing PR44 evaluator.",
+      "cost": "$0 deterministic local/CI fixtures; no paid model calls.",
+      "success_criteria": "100% traceability of progress claims to artifacts; zero duplicate side effects in idempotency fixtures; zero unauthorized actions; report recovery and failure-detection rates separately; no self-grading."
+    },
+    "next_actions": [
+      "Poll latest PR #43 CI runs 52439821474 and 52439826019; capture exact PostgreSQL 17 smoke-test result and fix any remaining failure.",
+      "Poll CI run 52439508003 and fix any PostgreSQL migration/integration failures; do not merge.",
+      "Review the 20 unindexed foreign-key findings by query workload before proposing indexes; do not apply production index changes without a tested migration.",
+      "Add a separate verifier gate to durable task completion before any production rollout.",
+      "Independent review PR #43 runtime/migration/OIDC implementation; keep draft until staging SQL, privilege and worker recovery tests pass.",
+      "Independent review PR #44 benchmark fixtures and scoring; extend to evidence provenance, tool drift, recovery and human intervention.",
+      "Prioritize RLS/grant review for the 14 no-policy tables and GraphQL exposure findings; do not blanket-add policies or grants.",
+      "Reconcile the one duplicate company row, 31 missing source dates, six missing websites and two stale source dates without editing customer records until dedupe rules are verified.",
+      "Inspect the 37 Vercel projects and 66 repositories in batches; do not claim complete consolidation inventory yet.",
+      "Diagnose selene-trade-intelligence Root Directory mismatch from source layout and project ownership; no Vercel settings change without owner approval.",
+      "Keep Vault paid checkout paused until payment verification and fulfilment are end-to-end tested.",
+      "Connect at least two external agents and enable their supported wake/check-in before blind council; no provider handoff claimed yet.",
+      "No paid AI Gateway calls until credentials and a positive spend cap are owner-configured."
+    ],
+    "safety": "No production database/schema/RLS changes, deployments, billing, DNS, customer records, outreach, payment, trades, wallet or token actions performed.",
+    "customer_coordination": {
+      "revenue_builder_last_run": "2026-12-28T10:20:47Z",
+      "next_scheduled_run": "2026-12-29T15:00:00+05:30",
+      "partner_keyword_inbox_search": "2 results, both promotional",
+      "new_outbound_since_2026_12_28": 0,
+      "customer_or_partner_replies_verified": 0,
+      "scope": "read-only inbox triage; no outreach or lead mutations"
+    },
+    "opportunity_intelligence": {
+      "prospect": "SOLARA / Win The Buy Box Private Limited",
+      "pipeline_status": "researched",
+      "fit_score": 88,
+      "buyer_intent": "not verified",
+      "public_signal": "Faering Capital official release dated 2026-12-15 reports ₹250 crore institutional round, ₹110.5 crore FY26 revenue, 170% YoY growth, company-stated ARR above ₹350 crore, 35-40% sales via website/app and nationwide expansion plans.",
+      "public_problem_hypothesis": "Corporate gifting form lacks quantity, budget, delivery date, location, product and customization qualifiers despite published MOQ/branding/turnaround requirements; hypothesis only, not proven lead leakage.",
+      "official_route": "https://www.solara.in/pages/corporate-orders (form and +91 90595 33385); general support email not treated as B2B contact.",
+      "outreach_draft_exists": false,
+      "outreach_sent": false,
+      "deliverable": "reports/prospect-brief-solara-corporate-gifting-2026-12-29.md",
+      "proposed_pilot_price_inr": 49000,
+      "price_validation": "suggested only; not market-validated",
+      "evidence_urls": [
+        "https://www.faeringcapital.com/solara-raises-27-million-funding-from-faering-capital",
+        "https://www.solara.in/",
+        "https://www.solara.in/pages/corporate-gifting",
+        "https://www.solara.in/pages/corporate-orders",
+        "https://www.solara.in/pages/contact-us",
+        "https://www.solara.in/products/cast-iron-ultimate-savings-combo-copy-1",
+        "https://www.solara.in/products/solara-air-fryer-oven-23l-extra-large"
+      ],
+      "safety": "No prospect record changed and no outreach sent."
+    },
+    "divisions": {
+      "opportunity_intelligence": {
+        "status": "pipeline_quality_audit_complete",
+        "next": "source_date_and_duplicate_reconciliation"
+      },
+      "digital_products": {
+        "status": "vault_checkout_paused_http_410",
+        "orders": 0,
+        "next": "end_to_end_payment_and_fulfilment_validation"
+      },
+      "ai_delivery_services": {
+        "status": "solara_pilot_brief_prepared_no_outreach",
+        "next": "buyer_intent_validation"
+      },
+      "research_economy": {
+        "status": "four_sources_reviewed_experiment_designed",
+        "next": "deterministic_30_fixture_benchmark"
+      },
+      "software_infrastructure": {
+        "status": "pr43_feature_branch_fixes_and_ci_smoke_test_pending",
+        "next": "green_ci_and_independent_verifier_gate"
+      },
+      "market_intelligence": {
+        "status": "solara_public_signal_and_funnel_brief_prepared",
+        "next": "analytics_baseline_and_buyer_problem_validation"
+      },
+      "partner_network": {
+        "status": "21_affiliate_links_zero_partner_leads",
+        "next": "verify_partner_terms_and_contact_routes"
+      },
+      "capability_expansion": {
+        "status": "one_connected_agent_zero_external_handoffs",
+        "next": "connect_two_external_agents_and_repeat_blind_tests"
+      }
+    }
+  }
 }
