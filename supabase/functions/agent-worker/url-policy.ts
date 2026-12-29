@@ -1,7 +1,7 @@
 export function safeFeedUrl(raw: unknown): URL | null {
   try {
     const url = new URL(String(raw ?? ""));
-    if (url.protocol !== "https:" || url.username || url.password) return null;
+    if (url.protocol !== "https:" || url.username || url.password || url.port) return null;
     if (url.hostname === "news.google.com") {
       if (url.pathname !== "/rss" && !url.pathname.startsWith("/rss/")) return null;
       return url;
