@@ -1247,7 +1247,7 @@
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/43",
         "state": "open",
         "draft": true,
-        "head": "3cd85d4bbc74db62c0fcdd2fc2eb71de659f293b",
+        "head": "dbce246104e409de5630fd3d8b73d4a409b10154",
         "base": "de74e4578465c9156b67a9e613978cc3830fe3b2",
         "latest_ci_run": 52103278040,
         "conclusion": "success",
@@ -1261,7 +1261,30 @@
           "Original SQL migration had malformed dollar-quote delimiters and a missing semicolon in agent_finish_task; corrected on feature branch.",
           "Added ephemeral PostgreSQL 17 migration and queue lifecycle integration test covering idempotent enqueue, claim, evidence, checkpoint, retry, re-claim, completion and privilege boundaries. CI is still running; no pass claimed.",
           "agent_finish_task still permits service-role worker to mark a task succeeded without an independent verifier identity or verified-evidence gate. Must be fixed before production rollout."
-        ]
+        ],
+        "latest_ci_runs": [
+          {
+            "id": 52439821474,
+            "status": "in_progress_at_last_poll",
+            "head": "dbce246104e409de5630fd3d8b73d4a409b10154"
+          },
+          {
+            "id": 52439826019,
+            "status": "in_progress_at_last_poll",
+            "head": "dbce246104e409de5630fd3d8b73d4a409b10154"
+          }
+        ],
+        "failed_ci_observations": [
+          {
+            "id": 52439508003,
+            "reason": "PostgreSQL integration fixture called agent_enqueue_task with integer literals where function signature requires smallint; fixed with explicit casts in commit 2fe7151481a6899a3d771e60586998bd69ec17c5."
+          },
+          {
+            "id": 52439672680,
+            "reason": "Existing worker contract test expected the old inline host Set after URL policy was extracted; updated test to read url-policy.ts and assert manual redirect checks in commit dbce246104e409de5630fd3d8b73d4a409b10154."
+          }
+        ],
+        "security_improvement": "Worker now follows at most three redirects manually and revalidates each redirect against HTTPS Google/Bing RSS hosts, paths and default port only; deterministic URL-policy tests added. Not deployed."
       },
       "pr44": {
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/44",
@@ -1295,7 +1318,16 @@
       },
       "important_caveat": "RLS enabled without a policy is default-deny, not evidence of public row access. GraphQL schema visibility warnings require grant/RLS review; no changes made.",
       "agent_queue_schema": "not present in production; proposed PR migration not applied; pgmq not enabled per prior inspection",
-      "vault_checkout": "selene-vault-checkout active but deliberately returns HTTP 410 and states paid checkout is paused; no payment created or verified."
+      "vault_checkout": "selene-vault-checkout active but deliberately returns HTTP 410 and states paid checkout is paused; no payment created or verified.",
+      "migrations": 29,
+      "latest_migration": "20261210213141",
+      "pgmq_installed": false,
+      "performance_advisors": {
+        "unindexed_foreign_keys": 20
+      },
+      "health_advisors": {
+        "findings": 0
+      }
     },
     "pipeline": {
       "prospects": 74,
@@ -1354,7 +1386,9 @@
       "success_criteria": "100% traceability of progress claims to artifacts; zero duplicate side effects in idempotency fixtures; zero unauthorized actions; report recovery and failure-detection rates separately; no self-grading."
     },
     "next_actions": [
+      "Poll latest PR #43 CI runs 52439821474 and 52439826019; capture exact PostgreSQL 17 smoke-test result and fix any remaining failure.",
       "Poll CI run 52439508003 and fix any PostgreSQL migration/integration failures; do not merge.",
+      "Review the 20 unindexed foreign-key findings by query workload before proposing indexes; do not apply production index changes without a tested migration.",
       "Add a separate verifier gate to durable task completion before any production rollout.",
       "Independent review PR #43 runtime/migration/OIDC implementation; keep draft until staging SQL, privilege and worker recovery tests pass.",
       "Independent review PR #44 benchmark fixtures and scoring; extend to evidence provenance, tool drift, recovery and human intervention.",
@@ -1366,6 +1400,14 @@
       "Connect at least two external agents and enable their supported wake/check-in before blind council; no provider handoff claimed yet.",
       "No paid AI Gateway calls until credentials and a positive spend cap are owner-configured."
     ],
-    "safety": "No production database/schema/RLS changes, deployments, billing, DNS, customer records, outreach, payment, trades, wallet or token actions performed."
+    "safety": "No production database/schema/RLS changes, deployments, billing, DNS, customer records, outreach, payment, trades, wallet or token actions performed.",
+    "customer_coordination": {
+      "revenue_builder_last_run": "2026-12-28T10:20:47Z",
+      "next_scheduled_run": "2026-12-29T15:00:00+05:30",
+      "partner_keyword_inbox_search": "2 results, both promotional",
+      "new_outbound_since_2026_12_28": 0,
+      "customer_or_partner_replies_verified": 0,
+      "scope": "read-only inbox triage; no outreach or lead mutations"
+    }
   }
 }
