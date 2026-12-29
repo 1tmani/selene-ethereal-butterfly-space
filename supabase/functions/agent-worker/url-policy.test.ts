@@ -13,6 +13,7 @@ Deno.test("allows only HTTPS Google and Bing RSS endpoints", () => {
   assert(safeFeedUrl("https://example.com/rss") === null, "unlisted host should be rejected");
   assert(safeFeedUrl("https://news.google.com/maps") === null, "non-RSS path should be rejected");
   assert(safeFeedUrl("https://user:pass@news.google.com/rss") === null, "credential-bearing URL should be rejected");
+  assert(safeFeedUrl("https://news.google.com:8443/rss") === null, "non-standard port should be rejected");
 });
 
 Deno.test("redirect targets must remain on an allowlisted RSS host and path", () => {
