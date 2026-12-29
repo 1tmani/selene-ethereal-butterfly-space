@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -171,6 +171,18 @@
         "https://marketmates.com/partners/"
       ],
       "checked_at": "2026-12-28"
+    },
+    {
+      "brand": "MixFunded",
+      "status": "researched pending; not applied or approved; no personal referral link",
+      "personal_link": false,
+      "commission": "Official partner page advertises tracked referrals and USDT commission paid on Mondays; exact commission tiers were not confirmed from the accessible official terms.",
+      "gaps": "India publisher eligibility, exact commission rate/tier, attribution window, payout minimum, KYC, refund/chargeback treatment and promotion restrictions remain unverified. No account created, terms accepted or application submitted.",
+      "evidence_urls": [
+        "https://mixfunded.com/partners",
+        "https://mixfunded.com/"
+      ],
+      "checked_at": "2026-12-29"
     }
   ],
   "last_website_refinement": "2026-12-14: Homepage now links directly to the free-trial vs funded-account guide and displays the latest verified prop research timestamp (14 Dec 2026, 09:42 IST) with a direct report link. Commit 42df174117733c8972a295bf504216489719e41e; Vercel deployment dpl_2RpNcbSeS8yRPFF7EuZWp8K8eyvH READY with www alias; homepage, guide and Vault verified.",
@@ -316,34 +328,60 @@
     }
   ],
   "last_run": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "status": "partial_complete",
     "snapshot": {
-      "latest_main_commit_before_run": "de74e4578465c9156b67a9e613978cc3830fe3b2",
-      "supabase_counts": "Not re-queried in this run",
-      "production_route_check": "www and /vault.html web-reader access failed; no new live claim"
+      "latest_main_commit_before_run": "1877067166bc6ea5189b5f59011d46dd37fc5c4d",
+      "production_deployment": "dpl_EQmrySEmmLjMQxYAzWHGicStQmye",
+      "production_deployment_state": "READY",
+      "production_alias": "https://www.seleneetherealbutterfly.space",
+      "supabase_counts": {
+        "prospects": 74,
+        "outreach": 18,
+        "partner_leads": 0,
+        "affiliate_links": 21,
+        "site_events": 61
+      },
+      "prospect_status": {
+        "researched": 53,
+        "contacted": 10,
+        "replied": 4,
+        "drafted": 7
+      },
+      "affiliate_status": {
+        "approved": 3,
+        "pending": 15,
+        "rejected": 2,
+        "paused": 1
+      },
+      "analytics": "61 page_view rows; last recorded 2026-12-27T23:43:40Z; no cta_click rows surfaced",
+      "tinyfish_wallet_usd": "0.576",
+      "auto_reload": "unconfigured"
     },
     "completed": [
-      "Read operating control, operating state, latest 27 Dec report, ops report and monitor report.",
-      "Ran all four existing TinyFish monitors; all four returned HTTP 200 results. No duplicate monitors created.",
-      "Verified the current FundingTraders official Try Out page and full rule set: free $1,000 MT5 challenge, no activation fee, 10% target, 3% daily loss, 10% trailing maximum loss, 2% max risk per trade idea, 1:10 metals leverage, 2 minimum trading days, unlimited duration, 50% payout consistency, 80% split and $500 lifetime payout cap. Payout request conditions and method thresholds recorded in report.",
-      "Identified MarketMates as a new official partner prospect: MT5 and Match-Trader products, negotiable commission structures, optional gold-specific pricing, no minimum referrals or volume targets, on-demand withdrawal from available PartnerMate balance. Rates and India payout eligibility remain agreement-dependent.",
-      "Reviewed Axi Select official offer and rejected it from the strict no-deposit/no-fee shortlist because it requires a live Axi account funded with at least $500 and real trading capital.",
-      "Reviewed current FTMO partner terms as corroboration of existing approved status; no duplicate partner record or application created."
+      "Verified www homepage and /vault.html return HTTP 200 on production deployment dpl_78Y8zLLNfnfQv2XyTfUcBpoawTNt; the next main commit 1877067166bc6ea5189b5f59011d46dd37fc5c4d also has a READY production deployment.",
+      "Confirmed the Vault's browser-side calculator and free printable snapshot remain available; paid report storage is explicitly paused. No payment or fulfilment changes made.",
+      "Verified sitemap and robots.txt. The sitemap is valid; robots allows public pages and disallows /admin and /dashboard.",
+      "Read current Supabase aggregate counts and event types. No visitor or conversion totals inferred from event rows.",
+      "Reviewed recent Gmail partner threads. Blueberry Funded explicitly declined the affiliate application on 21 Dec 2026; FundedSquad remains pending with no personal URL and the 5 Dec follow-up has no reply; SEQUIANT asked to wait for final terms on 24 Dec.",
+      "Ran all four existing TinyFish monitors at confirmed USD 0.005 per run; each returned HTTP 200 with 10 results. No duplicate monitors created.",
+      "Added Uppercase as researched_unqualified to the local prospect inbox after verifying the 28 Dec funding report and official site. No marketing decision-maker found; no outreach sent.",
+      "Added MixFunded as a pending partner research candidate only. Official partner page was reviewed; exact commission tiers and India eligibility remain unverified.",
+      "Confirmed latest Selene Engine Tests run succeeded and latest GitHub Pages build/deployment run succeeded."
     ],
     "blockers": [
-      "FundingTraders Try Out country availability is limited by country and India-specific eligibility was not stated on the official page; do not call it India-eligible until confirmed.",
-      "FundingTraders funded payout is simulated-account performance paid in real cash; $500 lifetime cap, 50% consistency, news-profit cap and payout-method minimums materially limit the offer.",
-      "MarketMates commission rates are negotiated and India publisher eligibility/payout rail remain unverified; not approved and not promoted.",
-      "Direct public web-reader access to homepage and /vault.html failed; no website edit or production deployment was made.",
-      "TinyFish current wallet was not rechecked; no paid enrichment, paid research or top-up used."
+      "Paid Utility Vault report saving remains paused by the existing product state; do not re-enable checkout without the separate payment, privacy and fulfilment checks.",
+      "The separate Vercel project selene-trade-intelligence has a production ERROR: NOW_SANDBOX_WORKER_ROOTDIR_NOT_EXIST because Root Directory trade-intelligence does not exist. No project settings changed.",
+      "No current analytics dashboard or conversion-event reporting was verified. The client script and Edge Function allow cta_click, but the database currently contains only page_view rows. Backend changes are outside this run's permissions.",
+      "No new consented customer enquiry was found in the recent primary inbox review. Existing Blur India and Match-Prop drafts remain unsent.",
+      "Blueberry Funded declined the affiliate application pending an established channel; FundedSquad has not supplied a personal tracking URL or confirmed India payout details; MixFunded remains unapproved."
     ],
-    "next_queue": [
-      "Check FundingTraders India eligibility and available Try Out seats using official written provider confirmation; do not create a second profile or duplicate account.",
-      "Ask MarketMates for written India partner eligibility, commission schedule for prop referrals and XAUUSD brokerage referrals, attribution window, payout threshold/method and refund/chargeback terms before applying.",
-      "Continue follow-up schedule for pending SEQUIANT and other existing partner threads; do not resend unanswered messages before due dates.",
-      "Retry www and /vault.html route verification through a successful direct HTTP/production deployment route; preserve paused paid report until end-to-end payment/fulfilment is verified.",
-      "Continue separate website, organic acquisition, customer lead and partner research engines; deduplicate all new candidates."
+    "next_retry": [
+      "Read-only inspect analytics function logs to determine why CTA clicks have not appeared; do not alter the production Edge Function or database.",
+      "Find a verified commercial contact for Uppercase before qualification or outreach.",
+      "Recheck MixFunded official terms for India eligibility and complete payout/commission conditions before any application or promotion.",
+      "Wait for SEQUIANT's final written terms and any FundedSquad response; do not repeat already-sent follow-ups.",
+      "Keep paid Vault report saving disabled until the separate payment, privacy and fulfilment gates are complete."
     ]
   },
   "latest_recovery": {
@@ -517,6 +555,13 @@
       "date": "2026-11-10",
       "source": "Gmail from affiliates@zohocorp.com",
       "next_action": "No appeal; no verified reach or audience evidence to substantiate one."
+    },
+    {
+      "brand": "Blueberry Funded",
+      "status": "rejected for now",
+      "date": "2026-12-21",
+      "source": "Gmail thread: You're in – welcome to Blueberry Funded Affiliates!",
+      "next_action": "Do not promote or reapply until the provider confirms that an established channel with measurable reach meets its review criteria. No personal tracking link issued."
     }
   ],
   "latest_affiliate_inbox_run": {
@@ -787,7 +832,7 @@
       "fundedsquad": "personal URL unverified"
     }
   },
-  "last_run_report": "data/affiliate-inbox-run-2026-12-17.md",
+  "last_run_report": "reports/autonomous-run-2026-12-29.md",
   "latest_verified_production_deployment": {
     "id": "dpl_5Ub7q1qiZREtMzwP2nP9BXsZLh1y",
     "state": "READY",
@@ -1218,5 +1263,62 @@
       "payout": "80% split; 50% largest-day consistency; news-influenced profit capped at 30%; 2 funded trading days; minimum $25 profit; first default request 21 days after first funded trade; lifetime payout cap $500. Rise minimum $200; crypto minimum $50 only if Rise unavailable; stated processing 24-48 hours.",
       "gaps": "India-specific seat availability not stated. KYC and general guidelines apply. Confirm current seat availability and India eligibility before treating as qualified."
     }
-  ]
+  ],
+  "latest_autonomous_run_2026_12_29": {
+    "date": "2026-12-29",
+    "status": "partial_complete",
+    "snapshot": {
+      "latest_main_commit_before_run": "1877067166bc6ea5189b5f59011d46dd37fc5c4d",
+      "production_deployment": "dpl_EQmrySEmmLjMQxYAzWHGicStQmye",
+      "production_deployment_state": "READY",
+      "production_alias": "https://www.seleneetherealbutterfly.space",
+      "supabase_counts": {
+        "prospects": 74,
+        "outreach": 18,
+        "partner_leads": 0,
+        "affiliate_links": 21,
+        "site_events": 61
+      },
+      "prospect_status": {
+        "researched": 53,
+        "contacted": 10,
+        "replied": 4,
+        "drafted": 7
+      },
+      "affiliate_status": {
+        "approved": 3,
+        "pending": 15,
+        "rejected": 2,
+        "paused": 1
+      },
+      "analytics": "61 page_view rows; last recorded 2026-12-27T23:43:40Z; no cta_click rows surfaced",
+      "tinyfish_wallet_usd": "0.576",
+      "auto_reload": "unconfigured"
+    },
+    "completed": [
+      "Verified www homepage and /vault.html return HTTP 200 on production deployment dpl_78Y8zLLNfnfQv2XyTfUcBpoawTNt; the next main commit 1877067166bc6ea5189b5f59011d46dd37fc5c4d also has a READY production deployment.",
+      "Confirmed the Vault's browser-side calculator and free printable snapshot remain available; paid report storage is explicitly paused. No payment or fulfilment changes made.",
+      "Verified sitemap and robots.txt. The sitemap is valid; robots allows public pages and disallows /admin and /dashboard.",
+      "Read current Supabase aggregate counts and event types. No visitor or conversion totals inferred from event rows.",
+      "Reviewed recent Gmail partner threads. Blueberry Funded explicitly declined the affiliate application on 21 Dec 2026; FundedSquad remains pending with no personal URL and the 5 Dec follow-up has no reply; SEQUIANT asked to wait for final terms on 24 Dec.",
+      "Ran all four existing TinyFish monitors at confirmed USD 0.005 per run; each returned HTTP 200 with 10 results. No duplicate monitors created.",
+      "Added Uppercase as researched_unqualified to the local prospect inbox after verifying the 28 Dec funding report and official site. No marketing decision-maker found; no outreach sent.",
+      "Added MixFunded as a pending partner research candidate only. Official partner page was reviewed; exact commission tiers and India eligibility remain unverified.",
+      "Confirmed latest Selene Engine Tests run succeeded and latest GitHub Pages build/deployment run succeeded."
+    ],
+    "blockers": [
+      "Paid Utility Vault report saving remains paused by the existing product state; do not re-enable checkout without the separate payment, privacy and fulfilment checks.",
+      "The separate Vercel project selene-trade-intelligence has a production ERROR: NOW_SANDBOX_WORKER_ROOTDIR_NOT_EXIST because Root Directory trade-intelligence does not exist. No project settings changed.",
+      "No current analytics dashboard or conversion-event reporting was verified. The client script and Edge Function allow cta_click, but the database currently contains only page_view rows. Backend changes are outside this run's permissions.",
+      "No new consented customer enquiry was found in the recent primary inbox review. Existing Blur India and Match-Prop drafts remain unsent.",
+      "Blueberry Funded declined the affiliate application pending an established channel; FundedSquad has not supplied a personal tracking URL or confirmed India payout details; MixFunded remains unapproved."
+    ],
+    "next_retry": [
+      "Read-only inspect analytics function logs to determine why CTA clicks have not appeared; do not alter the production Edge Function or database.",
+      "Find a verified commercial contact for Uppercase before qualification or outreach.",
+      "Recheck MixFunded official terms for India eligibility and complete payout/commission conditions before any application or promotion.",
+      "Wait for SEQUIANT's final written terms and any FundedSquad response; do not repeat already-sent follow-ups.",
+      "Keep paid Vault report saving disabled until the separate payment, privacy and fulfilment gates are complete."
+    ]
+  }
 }

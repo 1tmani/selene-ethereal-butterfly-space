@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T09:55:56.862Z",
+  "updated_at": "2026-12-29T15:26:00+05:30",
   "records": [
     {
       "company_name": "SOLARA",
@@ -179,6 +179,23 @@
       "contact_note": "Official contact page lists social@discoverpilgrim.com for marketing and collaboration enquiries. This verifies a relevant public channel, not consent to unsolicited marketing or a named buying decision-maker. No outreach sent.",
       "deduplication": "Checked public.selene_prospect_pipeline for Pilgrim, Uppercase and KleeNest; no matching rows. Checked local fallback inbox normalized company name; no Pilgrim record.",
       "next_step": "Research a named ecommerce/growth decision-maker and confirm a suitable commercial enquiry route before qualification or outreach."
+    },
+    {
+      "company_name": "Uppercase",
+      "category": "D2C travel gear and luggage",
+      "status": "researched_unqualified",
+      "signal": "The Economic Times reported on 28 Dec 2026 that D2C luggage brand Uppercase is raising ₹29.06 crore in a round led by Equentis, with participation from India Accelerator, Accel India, Finvolve, Lead Angels and others. The reported use of funds includes business expansion, product portfolio growth and distribution-network expansion.",
+      "signal_date": "2026-12-28",
+      "source_urls": [
+        "https://economictimes.indiatimes.com/tech/funding/uppercase-to-raise-rs-29-crore-in-ongoing-funding-round-led-by-equentis/articleshow/137111446.cms",
+        "https://uppercase.co.in/pages/about-us",
+        "https://uppercase.co.in/policies/contact-information"
+      ],
+      "official_domain": "https://uppercase.co.in/",
+      "official_contact_route": "https://uppercase.co.in/policies/contact-information",
+      "contact_note": "The official site identifies the brand and publishes a customer-care contact route. No verified marketing, ecommerce-growth or partnership decision-maker was found. No outreach sent.",
+      "deduplication": "Checked public.selene_prospect_pipeline for Uppercase on 2026-12-29: no match. Checked data/prospect-inbox.json: no existing Uppercase record.",
+      "next_step": "Find a verified commercial growth, ecommerce or partnerships contact before qualification or outreach."
     }
   ],
   "note": "Only named companies with direct source URLs, recent actionable signals and deduplication checks belong here. Raw RSS items belong in raw-source-signals.json."
