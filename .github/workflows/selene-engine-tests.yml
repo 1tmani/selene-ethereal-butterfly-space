@@ -51,6 +51,8 @@ jobs:
         uses: denoland/setup-deno@v2
         with:
           deno-version: v2.x
+      - name: Test allowlisted feed URL and redirect policy
+        run: deno test --no-check supabase/functions/agent-worker/url-policy.test.ts
       - name: Type-check the agent Edge worker
         run: deno check --no-lock supabase/functions/agent-worker/index.ts
       - name: Apply migration to ephemeral PostgreSQL 17 and exercise durable queue RPCs
