@@ -1247,15 +1247,15 @@
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/43",
         "state": "open",
         "draft": true,
-        "head": "08e1358f4fb1fe114840136e3990caeecdb5293a",
+        "head": "1db42965282c6f5796f414d0c05d15488374c748",
         "base": "de74e4578465c9156b67a9e613978cc3830fe3b2",
-        "latest_ci_run": 52103278040,
+        "latest_ci_run": 52440360995,
         "conclusion": "success",
         "note": "49-test result cited in PR body was on an earlier commit; current head run success confirmed but its exact test total not separately retrieved.",
         "corrective_commit": "3cd85d4bbc74db62c0fcdd2fc2eb71de659f293b",
         "corrected_migration_commit": "8cf9133554226c2e1d6d82adacd7aee69b89c320",
         "ci_run": 52439508003,
-        "ci_status": "in_progress_at_last_poll",
+        "ci_status": "success",
         "added_ephemeral_postgres17_integration_test": true,
         "code_review_findings": [
           "Original SQL migration had malformed dollar-quote delimiters and a missing semicolon in agent_finish_task; corrected on feature branch.",
@@ -1289,13 +1289,20 @@
           }
         ],
         "security_improvement": "Worker now follows at most three redirects manually and revalidates each redirect against HTTPS Google/Bing RSS hosts, paths and default port only; deterministic URL-policy tests added. Not deployed.",
-        "latest_ci_status": "no completed run observed yet for latest SHA; prior runs failed in Deno typecheck"
+        "latest_ci_status": "no completed run observed yet for latest SHA; prior runs failed in Deno typecheck",
+        "test_totals": {
+          "node": 49,
+          "deno_url_policy": 2,
+          "deno_typecheck": "pass",
+          "postgres17_migration_integration": "pass"
+        },
+        "current_blocker": "agent_finish_task can mark succeeded without an independent verifier identity/evidence gate; keep draft and do not deploy."
       },
       "pr44": {
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/44",
         "state": "open",
         "draft": true,
-        "head": "f7b6b901e7311ebf74336a67272e9f9213fba18b",
+        "head": "9e9d61552940950d1965bffc7f9580ae0accead0",
         "latest_ci_run": 52215680326,
         "conclusion": "success",
         "tests": "4/4 Node tests; syntax check passed; prior failed expectation corrected in fe6831682434bc30824f9f1ed646940c946a849b.",
@@ -1303,6 +1310,18 @@
           "Recovery score counts any recovery event referencing a failure, without requiring a successful terminal recovery.",
           "Duplicate idempotency-key count may penalize legitimate repeated retries using the same key; evaluator should distinguish duplicate side effects from repeated attempts.",
           "Benchmark currently has four deterministic fixtures and does not yet cover progress-claim traceability, human intervention or injected tool-output drift."
+        ],
+        "ci_runs": [
+          52440462023,
+          52440466033,
+          52440470140
+        ],
+        "ci_status": "in_progress_at_last_poll",
+        "evaluator_changes": [
+          "recovery requires independent verifier and final passed checkpoint",
+          "idempotency metric counts duplicate applied side effects, not repeated attempts",
+          "unique event IDs enforced",
+          "tests added for self-verification, retry reuse and duplicate writes"
         ]
       }
     },
