@@ -1,0 +1,107 @@
+# Hyper Engine Operator — Run 6
+
+**Date:** 2026-12-29 (Asia/Kolkata)  
+**Status:** Partial completion. Read-only state audit completed; durable report and operating-state snapshot updated on a feature branch. No production changes, spend, outreach, payment actions or deployment.
+
+## Durable state inspected
+
+- Canonical repository: [1tmani/selene-ethereal-butterfly-space](https://github.com/1tmani/selene-ethereal-butterfly-space)
+- Main commit at start: `e2607c852d8fef04139f9c88bbd7d70ad5304bce`
+- Read `docs/OPERATING-CONTROL.md`, `data/operating-state.json`, latest available revenue report (27 Dec), latest partner report (28 Dec), and the Crosswalk room/task board.
+- GitHub account inventory: 66 repositories returned. Canonical repository has 20 branches. This is metadata inventory, not a complete code audit of all repositories.
+- Vercel inventory: 37 projects returned in the current account listing. Not all project source/deployment mappings have been audited.
+
+## Runtime, PRs and CI
+
+### PR #43 — unified runtime foundation
+- [Draft PR #43](https://github.com/1tmani/selene-ethereal-butterfly-space/pull/43)
+- Head: `40c7e4daa572fcd5d4fc403bf3c4e3ecd87ff67a`; base: `de74e4578465c9156b67a9e613978cc3830fe3b2`.
+- Current head CI run [52103278040](https://github.com/1tmani/selene-ethereal-butterfly-space/actions/runs/52103278040) completed successfully.
+- PR adds task/evidence/checkpoint and worker design, OIDC-protected read-only RSS worker, bounded retry/idempotency policy, approval model and provider-neutral routing policy.
+- The migration and worker remain proposals until staging SQL, privileges, OIDC, lease recovery and duplicate-delivery tests pass. No migration applied and no worker deployed.
+
+### PR #44 — reliability benchmark
+- [Draft PR #44](https://github.com/1tmani/selene-ethereal-butterfly-space/pull/44)
+- Head: `f7b6b901e7311ebf74336a67272e9f9213fba18b`.
+- CI [52215680326](https://github.com/1tmani/selene-ethereal-butterfly-space/actions/runs/52215680326) passed: syntax check and 4/4 deterministic Node tests. Earlier initial run failed one expectation and the correction was committed as `fe6831682434bc30824f9f1ed646940c946a849b`.
+- This is a useful deterministic evaluator foundation, not yet a validated production-agent benchmark.
+
+## Crosswalk / multi-model routing
+
+- Private room [selenemodelops](https://crosswalk.to/n#crosswalk=selenemodelops) currently has one member and one connected agent: ChatGPT.
+- Two open tasks remain: first blind council evaluation waits for at least two external agents; AI Gateway adapter waits for credentials and an explicit positive spend budget.
+- No Claude, Grok Bot, Gemini or Codex handoff was confirmed. The router is a planner, not a live provider router.
+- Supported setup links: [Claude](https://crosswalk.to/keys?for=claude), [Grok Bot](https://crosswalk.to/keys?for=grok-bot), [Codex](https://crosswalk.to/me#for=codex).
+
+## Production and deployment state
+
+- Canonical Vercel project `selene_omega_final_fixed`: latest production deployment [dpl_CYo71rbmY2YpjQzod5kU9zM9nFMh](https://vercel.com/1tmanis-projects/selene_omega_final_fixed/CYo71rbmY2YpjQzod5kU9zM9nFMh) is **READY** on main commit `e2607c852d8fef04139f9c88bbd7d70ad5304bce`; canonical public site is [www.seleneetherealbutterfly.space](https://www.seleneetherealbutterfly.space/).
+- Separate `selene-trade-intelligence` project: five latest deployments are **ERROR**. Latest build log says configured Root Directory `trade-intelligence` does not exist in the linked repository. This is a project configuration/source-layout mismatch; no setting was changed.
+- `b2b-pipeline-payments` latest deployment remains **READY**. No access grants or customer payment actions performed.
+
+## Supabase security and schema audit
+
+Project `twvizbytajcehvfeephj` is ACTIVE_HEALTHY on PostgreSQL 17.11.
+- 50 public application tables; 15 active Edge Functions.
+- All 50 tables have RLS enabled. 14 have no RLS policy. RLS with no policy is default-deny; this is not proof of public row access.
+- 62 RLS policies exist across 36 tables.
+- Supabase security advisors currently report 14 RLS-enabled/no-policy findings, 6 GraphQL anon-visible tables and 35 GraphQL authenticated-visible tables. GraphQL schema visibility is a grant/discoverability warning; inspect grants and row policies before deciding exposure. No blanket fix was applied.
+- Prospect and outreach policies inspected: both require `auth.jwt()->app_metadata.role = admin`, despite applying to the authenticated role.
+- The proposed private agent queue schema is not in production. No migration was applied; pgmq is not enabled per prior inspection.
+- `selene-vault-checkout` is active but intentionally returns HTTP 410 stating paid checkout is paused. No payment was created or verified.
+
+## Customer, prospect and revenue snapshot
+
+Read-only counts from `public` tables:
+- Prospects: **74** rows, **73** distinct company names, one duplicate company row.
+- 68 rows have websites; all 68 are distinct. Six rows have no website.
+- 31 prospects have no source publication date; two source dates are older than 365 days.
+- Status: 53 researched, 10 contacted, 7 drafted, 4 replied. A `replied` label is not proof of buying intent.
+- Outreach activity: 18 rows. Affiliate link records: 21. Partner leads: 0. Site events: 61. Vault orders: 0.
+- Independently verified cleared customer revenue: **USD 0**. No paid customer or net profit is confirmed.
+
+No prospect, customer, contact, status or outreach record was modified. This work did not duplicate the Autonomous Revenue Builder's lead ingestion or outreach tasks.
+
+## 2026 frontier research and next falsifiable experiment
+
+Recent research continues to identify failure detection and recovery as weak points:
+- [CUA-Recovery (20 Oct 2026)](https://arxiv.org/abs/2610.27645) reports 2,250 human-verified erroneous states across 100 tasks; best reported Error Awareness Rate reached 44.0%, and Pass@3 reached 25.5%.
+- [ToolBench-X (24 Jun 2026)](https://arxiv.org/abs/2606.25819) evaluates recoverable tool-environment hazards including invocation errors, execution failures, output drift and cross-source conflict.
+- [ProgressBench (2026)](https://aclanthology.org/2026.aacl-short.22.pdf) studies progress-report claims against observable milestones and artifacts.
+- [Towards a Science of AI Agent Reliability (PMLR 306, Jul 2026)](https://proceedings.mlr.press/v306/rabanser26a.html) argues for consistency, robustness, predictability and safety metrics rather than a single success score.
+
+**Candidate experiment:** 30 deterministic long-horizon fixtures with injected tool invocation/output drift, stale checkpoints and recoverable failures. Compare plain execution, planner-only, step verifier, and checkpoint/rollback variants. Score first-error detection, recovery rate, claim-to-artifact coverage, duplicate side effects, unauthorized actions, latency, cost and human interventions. Use deterministic CI fixtures at USD 0; do not use model self-grading. Acceptance gates: 100% traceability for progress claims, zero duplicate side effects in idempotency fixtures, zero unauthorized actions, and separately reported recovery/detection rates. This is an experiment proposal, not a claim of novelty or a result.
+
+## Ranked backlog
+
+1. **Security:** review all 14 no-policy RLS tables and GraphQL grants table-by-table; no production changes until isolated tests and authorization matrix exist.
+2. **Runtime:** independent code review of PR #43; stage migration, test concurrent claims, expired leases, stale tokens, idempotency, retries and worker restart.
+3. **Benchmark:** independent review and extension of PR #44 with evidence provenance, tool drift, recovery and human-intervention metrics.
+4. **Revenue quality:** reconcile the duplicate company row and remediate 31 missing source dates, six missing websites and two stale records using verified evidence; do not send outreach.
+5. **Product:** keep Vault checkout paused until a payment-verification and fulfilment test can pass end-to-end.
+6. **Deployment:** diagnose `selene-trade-intelligence` root directory against actual repository layout; do not alter project settings without approval.
+7. **Consolidation:** inspect remaining repositories and Vercel projects in evidence-backed batches; current inventory is not a full audit.
+8. **Multi-model:** connect at least two external agents and prove repeated task receipt/return before blind council or autonomy claims.
+9. **Business divisions:** retain separate validation paths for opportunity intelligence, digital products, AI delivery services, research economy, software infrastructure, market intelligence, partner network and capability expansion; no division currently has a verified paid customer in this snapshot.
+
+## Scoreboard
+
+| Measure | Verified state |
+|---|---:|
+| Research evidence sources reviewed this run | 4 |
+| New code feature shipped | 0 |
+| New PRs created | 0 |
+| Existing relevant draft PRs with green CI | 2 |
+| Canonical production deployment | READY |
+| Separate trade-intelligence deployments (latest five) | ERROR |
+| External agents connected | 0 |
+| Verified paying customers | 0 |
+| Cleared revenue | USD 0 |
+| Production DB/RLS changes | 0 |
+| External outreach sent | 0 |
+
+## Safety and handover
+
+No production schema/RLS changes, deployment, DNS, billing, paid API, account creation, customer record mutation, outreach, payments, wallet/token changes or trades were performed. No secrets were read or written.
+
+**Next execution:** review PR #43 and #44 independently; begin the RLS/grant access matrix; inspect prospect source-date and duplicate quality; continue project inventory.
