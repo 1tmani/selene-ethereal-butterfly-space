@@ -92,15 +92,26 @@ A source review of PR #43 found SQL defects that the previous static contract te
 
 **PR #44 review:** the recovery metric counts any recovery event referencing a failure, even if the workflow never reaches a successful terminal state. The idempotency metric treats every repeated key as a duplicate, potentially penalizing legitimate retries that reuse the same idempotency key. Four fixtures are too small to validate progress-claim traceability, human intervention and injected tool-output drift. These are review gaps, not test failures.
 
+## Additional security and database findings
+
+- The worker's allowlisted feed fetch originally relied on automatic HTTP redirects. The PR now uses manual redirects, revalidates every redirect against the HTTPS Google/Bing RSS allowlist, rejects nonstandard ports and limits the redirect chain to three hops. New deterministic URL-policy tests cover lookalike hosts, HTTP, credentials, custom ports and external/private-address redirects. This is a feature-branch change only.
+- The first ephemeral PostgreSQL run reached the integration fixture but failed because the fixture passed integer literals to `smallint` RPC parameters. Explicit casts were added in commit `2fe7151481a6899a3d771e60586998bd69ec17c5`.
+- A subsequent run failed an older worker contract test that expected the previous inline host allowlist. The contract test now reads the extracted policy module and checks manual redirect validation (commit `dbce246104e409de5630fd3d8b73d4a409b10154`). Latest-head runs [52439821474](https://github.com/1tmani/selene-ethereal-butterfly-space/actions/runs/52439821474) and [52439826019](https://github.com/1tmani/selene-ethereal-butterfly-space/actions/runs/52439826019) were **in progress at the last poll**. Do not claim green CI yet.
+- Supabase migration history contains 29 applied migrations, latest `20261210213141`; `pgmq` is not installed. Security advisor findings remain 14 RLS-enabled/no-policy tables, 6 anon-visible GraphQL tables and 35 authenticated-visible GraphQL tables. Performance advisor reports 20 unindexed foreign keys; health advisor returned no findings. No production changes made.
+
+## Revenue Builder coordination
+
+The separate Revenue Builder's latest recorded run was 28 Dec 2026 10:20 UTC; its next scheduled run is later on 29 Dec. A read-only Gmail search for partner keywords found two results, both promotional; no substantive partner reply was verified. A sent-mail search after 28 Dec returned no new outbound threads. No outreach, customer update or prospect mutation was performed. The general inbox search estimated 201 threads, so this was not an exhaustive review of every new inbox item.
+
 ## Scoreboard
 
 | Measure | Verified state |
 |---|---:|
 | Research evidence sources reviewed this run | 4 |
 | New code feature shipped | 0 |
-| New PRs created | 0 |
-| Existing relevant draft PRs with green CI | 2 |
-| Canonical production deployment | READY |
+| New PRs created | 1 documentation/state PR (#47) |
+| Existing relevant draft PRs with green CI | 1 (PR #44); PR #43 pending |
+| Canonical production deployment | READY; PR previews not production |
 | Separate trade-intelligence deployments (latest five) | ERROR |
 | External agents connected | 0 |
 | Verified paying customers | 0 |
