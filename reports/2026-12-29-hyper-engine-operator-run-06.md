@@ -126,7 +126,7 @@ The corporate gifting page publishes MOQ 30 units, 50+ recommended for custom br
 
 ## PR #47 validation and preview status
 
-[Draft PR #47](https://github.com/1tmani/selene-ethereal-butterfly-space/pull/47) contains three documentation/state files and remains mergeable. Its Vercel preview statuses at the latest check were: canonical `selene_omega_final_fixed` pending; `selene-trade-intelligence` and `vercel_final` failed with a Vercel build-rate-limit target. This is a preview quota limit, not a production deployment failure. No paid upgrade was attempted; the existing production site remains READY on main.
+[Draft PR #47](https://github.com/1tmani/selene-ethereal-butterfly-space/pull/47) contains three documentation/state files and remains mergeable. Its latest Vercel preview statuses all failed with a Vercel build-rate-limit target: `selene_omega_final_fixed`, `selene-trade-intelligence` and `vercel_final`. This is preview quota blocking, not a production deployment failure. This is a preview quota limit, not a production deployment failure. No paid upgrade was attempted; the existing production site remains READY on main.
 
 ## Final validation snapshot
 
