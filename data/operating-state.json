@@ -1337,7 +1337,6 @@
       },
       "pr47": {
         "url": "https://github.com/1tmani/selene-ethereal-butterfly-space/pull/47",
-        "head": "fc7aee73e4c71ef8b64f224b18f98e3a4a2883cd",
         "draft": true,
         "mergeable": true,
         "changed_files": 3,
@@ -1427,14 +1426,13 @@
       "router": "engine/model-router-policy.mjs and tests present on PR branch; routing planner only, no live multi-provider execution.",
       "files": [
         {
-          "path": "run-reports/2026-12-29-hyper-engine-run-06.md",
-          "version": 8,
-          "sha256": "33d84e66e4a3a01a57dbe95f08bda27bff4d6db8f4cc004aa93fd1e511ce2b8e"
+          "path": "run-reports/2026-12-29-hyper-engine-operator-run-06.md"
         },
         {
-          "path": "opportunities/solara-corporate-gifting-2026-12-29.md",
-          "version": 1,
-          "sha256": "5a9bd2c030eb257ffa228227aa82ab4f258267a70e32481f3029ec6e4535b8ce"
+          "path": "opportunities/solara-corporate-gifting-2026-12-29.md"
+        },
+        {
+          "path": "state/operating-state-2026-12-29.json"
         }
       ],
       "state_snapshot": "versioned private Crosswalk file; self-reference omitted"
