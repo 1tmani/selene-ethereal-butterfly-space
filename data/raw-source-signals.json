@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T09:55:56.861Z",
+  "updated_at": "2026-12-30T09:46:10.077Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -2313,6 +2313,66 @@
       "direct_source": false,
       "source_published_at": "2026-07-11T07:00:00.000Z",
       "description": "Godrej Consumer Products expands Park Avenue fragrance range, launch 'For Her’ Eau De Parfum &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "prop_software_buyer",
+      "company_candidate": "Polymarket",
+      "title": "Polymarket Partners With Prop Firm Propr to Launch Funded Prediction Market Challenges",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.financemagnates.com/forex/polymarket-partners-with-prop-firm-propr-to-launch-funded-prediction-market-challenges/",
+      "direct_source": true,
+      "source_published_at": "2026-12-29T03:25:00.000Z",
+      "description": "Polymarket has entered an official partnership with onchain prop trading firm Propr to bring funded trading challenges to more than 100 of its prediction markets, spanning crypto, sports and politics.",
+      "signal_quality": "candidate"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "RECODE Studios",
+      "title": "RECODE Studios Launches Express Delivery in Three Cities - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjM3cWhiTUxOTGZnWXlBRlRYUG0xUWRWSklDanBlUnhjbXM3NFp4cjZqZmxVLVl0RTZ2dTdfcm95WWxYSUd3OWppejBuSkRvQW1PaHZQRlZOQlVicHZZNzdiUm9Zd1NhcmRmWGZER3hNbHhlV1Nfb1M2dGZMenk5Y05xalAyRkZXck92cjVGUUdCRm8?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-30T09:16:51.000Z",
+      "description": "RECODE Studios Launches Express Delivery in Three Cities &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Zepto",
+      "title": "Zepto Records 70 Pc Growth in Christmas Product Sales in 2026 - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU2VYa05EUE9xdndURVBWVUhKWVdZVFZRRDg4ZVVhR1ZkWC04aTVYa0FjRHBtN0d2ZzdEZFpYOUN3S3FyWm9UN1JkbGk0OURNUnJWTFQyQkJqR3dkalM3ejFkRXhJUVV5bXFwWjVuZldIMzlyVlc4UFVEUlh6ZUM4MWo0YklVdU1vQVA0RnI4N2xSOHIxZmc?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-28T10:09:51.000Z",
+      "description": "Zepto Records 70 Pc Growth in Christmas Product Sales in 2026 &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "US-Based Fine Jewelry Brand Angara to Launch First India Store by 2026, Targets Rs 1,000 Cr Revenue by 2030 - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRnBXb3VkZUJFT1VaLW9ZTGl5dGFPdzNGa2haeG1OYjVWOFBkRzFHU0VlTU0wNW1vUmxNeW5tWXZKMlBkZzA4cWNCU0xMUGRibTFreVUtalFRZEJYTFdkak5vWmNoOXpnVVFCTnJodl82ZDI0UG9lU1Nqb0o0bzBsVEJybmtOVC1wNEVYUE1xQVdjOEhvWnA5N3BRLUx3VXBfSWlZSldxemtHS19FN0lEaEFmVGNvc25fZWNkaG1VQUw?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-03-29T07:11:22.000Z",
+      "description": "US-Based Fine Jewelry Brand Angara to Launch First India Store by 2026, Targets Rs 1,000 Cr Revenue by 2030 &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Festive Sale 2026: Flipkart, Amazon, Myntra, Meesho and AJIO Sale Dates, Offers and Deals - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQTFMdVF2anRKblVmQnREajVtY1h0Njh1bUhJNWwySy1sZEswcGRlS3N0UU1yUEJWd2E4YU14OTBlcnFhQktXMHBVMXBiSDFjZGxoeVFic3JFM2tIQmhCQXpXMmp0dEQxUVdBYjRtdnNLdlhQSVRIQjRXTV9PTmlhRktZbkJLMlZac28yVW1fN1BBYmVlQ0ZTcTEtWXJnVGZnMHJac0NPS0pWZUZ0a3U2RE1wcTRmMkUtWEc1b2R3Nmx4bUhWTkxEaVJB?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-10-07T07:00:00.000Z",
+      "description": "Festive Sale 2026: Flipkart, Amazon, Myntra, Meesho and AJIO Sale Dates, Offers and Deals &nbsp;&nbsp; Indian Retailer",
       "signal_quality": "raw_unverified"
     }
   ],
