@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -66,7 +66,8 @@
       "status": "application accepted; personal link unverified",
       "personal_link": false,
       "gaps": "Personal referral URL unverified; India eligibility and payout method/minimum still unconfirmed.",
-      "commission_update_2026_12_17": "Platinum 15% first / 12% repeat; Gold 12% / 10%; Silver 10% / 8%; Bronze 8% all purchases. Monthly payments 1st–5th for previous month. Provider email 16 Dec 2026."
+      "commission_update_2026_12_17": "Platinum 15% first / 12% repeat; Gold 12% / 10%; Silver 10% / 8%; Bronze 8% all purchases. Monthly payments 1st–5th for previous month. Provider email 16 Dec 2026.",
+      "public_terms_check_2026_12_30": "Official partner page lists 8%, 10%, 12% and 15% tiers based on monthly referrals; 90-day attribution. Official terms say monthly payouts, referred account active at least 31 days, and refunded/charged-back transactions are not paid. Public FAQ says the numeric payout minimum is shown in the dashboard. Personal referral URL, India payout method and India eligibility remain unverified; do not promote."
     },
     {
       "brand": "FundingTraders",
@@ -97,7 +98,8 @@
       "brand": "SEQUIANT",
       "status": "pending; draft terms not accepted",
       "personal_link": false,
-      "gaps": "Provider email 23 Dec 2026 confirms 10% net service fees and 20% SaaS fees for 12 months, ₹5,000 minimum, INR bank transfer on the 7th after client payment, 90-day accepted-lead protection and 5-business-day review. Provider says Terms page remains draft pending legal review. Same-thread acknowledgement sent 24 Dec; wait for final terms. No application/CRM/acceptance/link."
+      "gaps": "Provider email 23 Dec 2026 confirms 10% net service fees and 20% SaaS fees for 12 months, ₹5,000 minimum, INR bank transfer on the 7th after client payment, 90-day accepted-lead protection and 5-business-day review. Provider says Terms page remains draft pending legal review. Same-thread acknowledgement sent 24 Dec; wait for final terms. No application/CRM/acceptance/link.",
+      "follow_up_2026_12_30": "One same-thread follow-up sent on 2026-12-30 (Gmail message 1a2c67d8ac07d077) asking whether final terms are published. Provider's last reply on 24 Dec said it would notify when legal review is complete. Terms remain draft; no CRM account, application or lead registration."
     },
     {
       "brand": "Lumen Futures",
@@ -328,60 +330,114 @@
     }
   ],
   "last_run": {
-    "date": "2026-12-29",
-    "status": "partial_complete",
-    "snapshot": {
-      "latest_main_commit_before_run": "1877067166bc6ea5189b5f59011d46dd37fc5c4d",
-      "production_deployment": "dpl_EQmrySEmmLjMQxYAzWHGicStQmye",
-      "production_deployment_state": "READY",
-      "production_alias": "https://www.seleneetherealbutterfly.space",
-      "supabase_counts": {
-        "prospects": 74,
-        "outreach": 18,
-        "partner_leads": 0,
-        "affiliate_links": 21,
-        "site_events": 61
-      },
-      "prospect_status": {
-        "researched": 53,
-        "contacted": 10,
-        "replied": 4,
-        "drafted": 7
-      },
-      "affiliate_status": {
-        "approved": 3,
-        "pending": 15,
-        "rejected": 2,
-        "paused": 1
-      },
-      "analytics": "61 page_view rows; last recorded 2026-12-27T23:43:40Z; no cta_click rows surfaced",
-      "tinyfish_wallet_usd": "0.576",
-      "auto_reload": "unconfigured"
+    "date": "2026-12-30",
+    "timezone": "Asia/Kolkata",
+    "website": {
+      "improvement": "Added an express-delivery promise checklist to the free ecommerce storefront audit guide; sitemap lastmod refreshed.",
+      "source_commits": [
+        "d918e3ca2f6eef5783a1a2fcd24e3b5782697e28",
+        "f0bccd3e94057dc8f7f51ed6c606e5d4e0818bc0",
+        "3f4a03d3b6a5ff27374d5d0c3ef094898855eff5"
+      ],
+      "last_verified_ready_deployment": "dpl_9TruvfoTSqvYo7rsAHCu1mUjmxyq",
+      "latest_metadata_followup_deployment": "dpl_CZa5R5KbWkuRPMLvBcJeMfs4tuNu",
+      "latest_metadata_followup_state": "QUEUED",
+      "runtime_errors_24h": 0,
+      "domain_warning": "Apex and www serve different content; no DNS changes."
     },
-    "completed": [
-      "Verified www homepage and /vault.html return HTTP 200 on production deployment dpl_78Y8zLLNfnfQv2XyTfUcBpoawTNt; the next main commit 1877067166bc6ea5189b5f59011d46dd37fc5c4d also has a READY production deployment.",
-      "Confirmed the Vault's browser-side calculator and free printable snapshot remain available; paid report storage is explicitly paused. No payment or fulfilment changes made.",
-      "Verified sitemap and robots.txt. The sitemap is valid; robots allows public pages and disallows /admin and /dashboard.",
-      "Read current Supabase aggregate counts and event types. No visitor or conversion totals inferred from event rows.",
-      "Reviewed recent Gmail partner threads. Blueberry Funded explicitly declined the affiliate application on 21 Dec 2026; FundedSquad remains pending with no personal URL and the 5 Dec follow-up has no reply; SEQUIANT asked to wait for final terms on 24 Dec.",
-      "Ran all four existing TinyFish monitors at confirmed USD 0.005 per run; each returned HTTP 200 with 10 results. No duplicate monitors created.",
-      "Added Uppercase as researched_unqualified to the local prospect inbox after verifying the 28 Dec funding report and official site. No marketing decision-maker found; no outreach sent.",
-      "Added MixFunded as a pending partner research candidate only. Official partner page was reviewed; exact commission tiers and India eligibility remain unverified.",
-      "Confirmed latest Selene Engine Tests run succeeded and latest GitHub Pages build/deployment run succeeded."
-    ],
-    "blockers": [
-      "Paid Utility Vault report saving remains paused by the existing product state; do not re-enable checkout without the separate payment, privacy and fulfilment checks.",
-      "The separate Vercel project selene-trade-intelligence has a production ERROR: NOW_SANDBOX_WORKER_ROOTDIR_NOT_EXIST because Root Directory trade-intelligence does not exist. No project settings changed.",
-      "No current analytics dashboard or conversion-event reporting was verified. The client script and Edge Function allow cta_click, but the database currently contains only page_view rows. Backend changes are outside this run's permissions.",
-      "No new consented customer enquiry was found in the recent primary inbox review. Existing Blur India and Match-Prop drafts remain unsent.",
-      "Blueberry Funded declined the affiliate application pending an established channel; FundedSquad has not supplied a personal tracking URL or confirmed India payout details; MixFunded remains unapproved."
-    ],
+    "organic": {
+      "sitemap_valid": true,
+      "robots": "Public crawl allowed; /admin and /dashboard disallowed.",
+      "analytics": {
+        "page_views": 61,
+        "cta_clicks": 0,
+        "latest_event": "2026-12-27T23:43:40Z",
+        "note": "First-party script loaded on homepage, Vault, Business Studio and checklist; delegated CTA handler exists, but no CTA-click rows recorded."
+      }
+    },
+    "customer_acquisition": {
+      "prospects": 76,
+      "status_counts": {
+        "researched": 55,
+        "contacted": 10,
+        "drafted": 7,
+        "replied": 4
+      },
+      "outreach_activity": 18,
+      "partner_leads": 0,
+      "new_prospect": {
+        "company": "RECODE Studios Limited",
+        "status": "researched",
+        "fit_score": 60,
+        "source": "https://bazaarwatch.com/announcement/410202/recode-studios-ltd-press-release-dated-29th-december-2026",
+        "official_domain": "https://shop.recodestudios.com/",
+        "contact_route": "https://shop.recodestudios.com/pages/contact-us",
+        "dedupe": "No existing company-name match before insert.",
+        "outreach": "Not sent; collaboration address not confirmed as an agency/vendor sales route."
+      },
+      "new_customer_enquiries": 0,
+      "drafts_reviewed": 50,
+      "drafts_sent": 0
+    },
+    "affiliate_partners": {
+      "affiliate_links": 21,
+      "partner_leads": 0,
+      "funded_squad": "Official terms show tiered 8–15%, monthly payouts and 31-day active-account condition; personal URL, India eligibility and payout method/minimum not verified.",
+      "mixfunded": "15–50%, $25 minimum, Monday USDT TRC-20, 90-day cookie; India eligibility unconfirmed; not approved.",
+      "sequiant": "One follow-up sent 2026-12-30; final terms remain draft; no application or acceptance."
+    },
+    "monitoring": {
+      "runs": [
+        {
+          "monitor_id": "84ce7767-aca4-4bd7-a78f-349ba06e71aa",
+          "run_id": "14d3bcc1-be54-4fb2-9c9c-a8babd1846c5",
+          "status": 200,
+          "results": 10
+        },
+        {
+          "monitor_id": "fe0a2ce8-d5b2-4f7c-b1f6-390ac48bc9d4",
+          "run_id": "ce19ed08-5e00-4972-b669-f0887023b49d",
+          "status": 200,
+          "results": 10
+        },
+        {
+          "monitor_id": "6fd2203f-14a9-4da3-9bf2-faa700c74802",
+          "run_id": "9cfca45c-4931-4d7d-8482-fae9bafd689a",
+          "status": 200,
+          "results": 10
+        },
+        {
+          "monitor_id": "6208abb7-3566-4443-ae5d-d9984430965b",
+          "run_id": "fb66d24f-914d-403e-bf8f-d70958056961",
+          "status": 200,
+          "results": 10
+        }
+      ],
+      "cost_usd": 0.02,
+      "wallet_usd": 0.516,
+      "auto_reload": "unconfigured",
+      "notes": "RECODE D2C signal; Brokeret and MT5 API technology signals (MT5 API is paid at $4/day/gateway, not adopted); MixFunded partner terms; no new official free-credit offer verified."
+    },
+    "database_snapshot": {
+      "prospects": 76,
+      "outreach": 18,
+      "partner_leads": 0,
+      "affiliate_links": 21,
+      "site_events": 61,
+      "vault_orders": 0
+    },
+    "automation": {
+      "ops_sentinel_run": 86,
+      "conclusion": "success",
+      "secondary_project_blocker": "selene-trade-intelligence root directory trade-intelligence does not exist; no settings changed.",
+      "claude_workspace": "selene-agent-lab returned zero deployments; read-only."
+    },
     "next_retry": [
-      "Read-only inspect analytics function logs to determine why CTA clicks have not appeared; do not alter the production Edge Function or database.",
-      "Find a verified commercial contact for Uppercase before qualification or outreach.",
-      "Recheck MixFunded official terms for India eligibility and complete payout/commission conditions before any application or promotion.",
-      "Wait for SEQUIANT's final written terms and any FundedSquad response; do not repeat already-sent follow-ups.",
-      "Keep paid Vault report saving disabled until the separate payment, privacy and fulfilment gates are complete."
+      "Verify deployment dpl_CZa5R5KbWkuRPMLvBcJeMfs4tuNu and updated social/Article metadata on www.",
+      "Investigate absent cta_click event rows via read-only function logs.",
+      "Qualify a commercial decision-maker at RECODE before outreach.",
+      "Wait for final SEQUIANT terms; keep FundedSquad and MixFunded unpublished until link and India payout eligibility are verified.",
+      "Leave secondary Vercel root-directory issue untouched pending approval; keep selene-agent-lab read-only."
     ]
   },
   "latest_recovery": {
@@ -998,7 +1054,7 @@
     },
     "next_retry": "Await PropLaunch and Match-Trader replies; Blueberry only after measurable channel growth; FundingTraders India/XAUUSD clarification only if needed; Vercel project root requires owner-approved config review."
   },
-  "latest_run_report": "data/daily-run-2026-12-24-1506.md",
+  "latest_run_report": "reports/autonomous-run-2026-12-30-1555.md",
   "latest_free_funding_partner_run_2026_12_24": {
     "checked_at": "2026-12-24T09:24:00+05:30",
     "report": "data/free-funding-partner-run-2026-12-24-refresh.md",
