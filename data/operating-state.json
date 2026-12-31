@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T10:19:34.000Z",
+  "updated_at": "2026-12-31T10:25:00.000Z",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -875,7 +875,13 @@
       },
       "deduplication": "Merged two local fallback records for Yu Foods / Yu Foods Co into one normalized researched_unqualified record; Supabase exact/close query returned zero matches.",
       "rejected_signal": "Rabitat Dec-30 funding signal rejected as a false positive: reliable sources show its ₹40 crore Series A was announced 2025-06-23, not 2026-12-30. No lead inserted.",
-      "contact_policy": "No new consented enquiry found. Existing Blur India and Match-Prop drafts remain unsent; no non-consenting waitlist marketing."
+      "contact_policy": "No new consented enquiry found. Existing Blur India and Match-Prop drafts remain unsent; no non-consenting waitlist marketing.",
+      "gmail_recheck": {
+        "status": "rate_limited",
+        "error": "Gmail connector returned HTTP 429 during the final parallel drafts/sent/replies/bounces sweep.",
+        "prior_successful_checks": "Earlier successful inbox searches found no new consented customer enquiry; Lumen Futures and SEQUIANT threads were read in full. Existing Blur India and Match-Prop drafts were not sent or duplicated.",
+        "next_retry": "Retry on the next scheduled run after the transient rate limit clears; do not send or mark any lead contacted."
+      }
     },
     "affiliate_partners": {
       "status": "review complete; no new partner approved or link added",
@@ -894,7 +900,13 @@
       "tinyfish_auto_reload": "unconfigured",
       "tinyfish_hobby_search_cost_usd": 0,
       "tinyfish_monitor_runs": "Not triggered because each costs USD 0.005 and this run's no-spend limit takes priority; previous successful monitor results remain in the ledger.",
-      "free_fallback": "Public web and official-source checks used; no paid Firecrawl/TinyFish agent, browser or deep-research routes."
+      "free_fallback": "Public web and official-source checks used; no paid Firecrawl/TinyFish agent, browser or deep-research routes.",
+      "latest_ledger_commit_deployment": {
+        "id": "dpl_A1G3jh31NwMAjEDQJyJ3ijYGxFy5",
+        "commit": "813f4299c3c297e0c130d427a191a4106eeb5375",
+        "last_observed_state": "BUILDING",
+        "note": "This is a ledger-only follow-on deployment. The actual homepage conversion change is already verified live in READY deployment dpl_HVjKK7GaG8uW59QQ7fJRuBa2VrAx."
+      }
     }
   },
   "last_affiliate_inbox_run": {
@@ -1438,7 +1450,7 @@
   },
   "run_dashboard": {
     "run_id": "2026-12-31-1549-IST",
-    "updated_at": "2026-12-31T15:54:00+05:30",
+    "updated_at": "2026-12-31T15:55:00+05:30",
     "queue": [
       {
         "engine": "A — Website / conversion",
@@ -1474,8 +1486,8 @@
           "Yu Foods fallback duplicates merged",
           "Rabitat 2026 funding signal rejected as stale/misdated"
         ],
-        "blocker": "No verified marketing contact or consented enquiry ready for outreach.",
-        "next_retry": "Verify business-facing contacts for existing unqualified D2C candidates; do not use customer-support addresses for cold sales."
+        "blocker": "Final Gmail drafts/sent/replies/bounces sweep hit transient HTTP 429; earlier successful checks found no new consented enquiry.",
+        "next_retry": "Retry Gmail sweep on the next scheduled run; do not send or update lead status without confirmed consent and send."
       },
       {
         "engine": "D — Affiliate / partners",
@@ -1494,10 +1506,11 @@
         "status": "complete",
         "evidence": [
           "Operating state and run dashboard updated",
-          "TinyFish wallet checked at USD 0.456; auto-reload unconfigured"
+          "TinyFish wallet checked at USD 0.456; auto-reload unconfigured",
+          "Final ledger-only deployment dpl_A1G3jh31NwMAjEDQJyJ3ijYGxFy5 was BUILDING at last check; no failure observed."
         ],
         "blocker": "Separate selene-trade-intelligence Vercel project rootDirectory points to missing trade-intelligence/; not the www project.",
-        "next_retry": "Leave isolated project unchanged until its intended root is confirmed; monitor canonical www deployment."
+        "next_retry": "Check the ledger-only deployment state on the next scheduled run; production site code already verified live."
       }
     ]
   }
