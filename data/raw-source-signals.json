@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T09:46:10.077Z",
+  "updated_at": "2026-12-31T09:47:38.874Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -2373,6 +2373,54 @@
       "direct_source": false,
       "source_published_at": "2026-10-07T07:00:00.000Z",
       "description": "Festive Sale 2026: Flipkart, Amazon, Myntra, Meesho and AJIO Sale Dates, Offers and Deals &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "broker",
+      "company_candidate": null,
+      "title": "VISTAForex Announces Best Forex Brokers for 2026",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.reuters.com/press-releases/vistaforex-best-forex-brokers-2026-2025-12-29/",
+      "direct_source": true,
+      "source_published_at": "2025-12-29T04:15:00.000Z",
+      "description": "These industry leaders represent the convergence of institutional-grade execution, advanced charting capabilities, and user-friendly interfaces that make sophisticated forex trading accessible to ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Announcing the D2C Retreat 2026 | 70+ consumer brand founders, ₹30,000 cr+ in revenue, everything off-record",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.msn.com/en-in/news/other/announcing-the-d2c-retreat-2026-70-consumer-brand-founders-30000-cr-in-revenue-everything-off-record/ar-AA29JNUs",
+      "direct_source": true,
+      "source_published_at": "2026-08-09T23:22:00.000Z",
+      "description": "In the middle of Udai Sagar Lake sits a private island. Separated from the mainland. Surrounded by the silence of still water. Framed by the Aravallis. Quiet enough to make the outside world feel a ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "Fab India",
+      "title": "Fab India Opens New Store in Raipur - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVEVtcW90Vkl1WDJob0FNR01CQzZyVVpuM3NCeUh1ZXpPNUYwQ0psVGQyUUJUVUM4Um93V1o3WkFwR2JvWDRWUEFsQ1BjSms1YVd4RjZBVmZQdTFaemFxNmZiUmU1SGlDNUdoVVpVeXdPNTE2S2JSbmtIVDl0SUk4VWIyV2JXZ1JpVC05UUoyTWxaMTQ?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-11-13T08:00:00.000Z",
+      "description": "Fab India Opens New Store in Raipur &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Retail India News: HealthKart Surpasses 250 Stores Across 111 Cities in India - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUW9XWnBLSGktT2Q4N183Nm9FM3VjZHhIaFh2ZXpzUEJfT0xOOXRLUGJXZlVER0ZrQWNiQkx5Yy1LVWI3Tm9SR0JrdjIxWDc0SUZ5TlNZYWRGT2R0dWFoc2lYcEcxenhmUjh5SHI3RHp2VmVUbHhPT3daM29YX3JOZkdWd2xOUnpjcUVzVnRPOVhiaGlxeXhsZ1g5bXBuNzFXeHdyU19XMzM?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-06-22T07:00:00.000Z",
+      "description": "Retail India News: HealthKart Surpasses 250 Stores Across 111 Cities in India &nbsp;&nbsp; Indian Retailer",
       "signal_quality": "raw_unverified"
     }
   ],
