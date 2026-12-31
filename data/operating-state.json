@@ -824,13 +824,30 @@
     "run_id": "2026-12-31-1549-IST",
     "timestamp_ist": "2026-12-31T15:49:34+05:30",
     "website": {
-      "status": "conversion change committed; production verification pending",
+      "status": "verified_live",
       "change": "Added a visible Free Vault button to the homepage primary navigation while retaining the existing Explore > Utility Vault link. The existing mobile CSS keeps .btn links visible in the horizontally scrollable navigation.",
       "commit": "5b300bebd133acf05553f1a964d090e90ce2c6f5",
       "baseline_ready_deployment": "dpl_CNPxpytseVix6rEYfvuRCqwyy8zX",
       "baseline_commit": "0046b5873928673db1103dfe49279d6d3cd86fe0",
       "runtime_errors_24h": 0,
-      "separate_project_blocker": "selene-trade-intelligence has no www domain and its Vercel rootDirectory is set to the non-existent trade-intelligence/ path. Left unchanged because the canonical www project is selene_omega_final_fixed and deploys successfully."
+      "separate_project_blocker": "selene-trade-intelligence has no www domain and its Vercel rootDirectory is set to the non-existent trade-intelligence/ path. Left unchanged because the canonical www project is selene_omega_final_fixed and deploys successfully.",
+      "verified_deployment": "dpl_HVjKK7GaG8uW59QQ7fJRuBa2VrAx",
+      "verified_commit": "bdc803deb1727c91508cc28016ab0d9e62479f97",
+      "live_url": "https://www.seleneetherealbutterfly.space/",
+      "verified_paths": {
+        "/": 200,
+        "/vault.html": 200,
+        "/sitemap.xml": 200,
+        "/robots.txt": 200
+      },
+      "mobile_navigation": "Free Vault CTA uses the existing .btn style, which remains visible in the narrow-screen horizontal nav; mobile viewport checks in the latest ops report passed.",
+      "vault_resource_cards_verified": [
+        "Context.dev",
+        "Spicrawl",
+        "APIFreaks",
+        "Lightning AI"
+      ],
+      "verification_date": "2026-12-31"
     },
     "organic": {
       "status": "audit complete; internal-link improvement committed",
@@ -1421,18 +1438,19 @@
   },
   "run_dashboard": {
     "run_id": "2026-12-31-1549-IST",
-    "updated_at": "2026-12-31T15:49:34+05:30",
+    "updated_at": "2026-12-31T15:54:00+05:30",
     "queue": [
       {
         "engine": "A — Website / conversion",
         "owner": "Operating Director",
-        "status": "awaiting production verification",
+        "status": "complete",
         "evidence": [
           "Homepage Free Vault CTA commit 5b300bebd133acf05553f1a964d090e90ce2c6f5",
-          "Canonical project baseline dpl_CNPxpytseVix6rEYfvuRCqwyy8zX"
+          "Canonical project baseline dpl_CNPxpytseVix6rEYfvuRCqwyy8zX",
+          "READY production deployment dpl_HVjKK7GaG8uW59QQ7fJRuBa2VrAx includes the homepage CTA and is aliased to www.seleneetherealbutterfly.space; / and /vault.html return HTTP 200."
         ],
         "blocker": null,
-        "next_retry": "Verify the new main commit on www and /vault.html after Vercel auto-deploy."
+        "next_retry": "No retry required for this change; verify again on the next scheduled run."
       },
       {
         "engine": "B — Organic acquisition / SEO",
