@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31T10:19:34.000Z",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -103,9 +103,21 @@
     },
     {
       "brand": "Lumen Futures",
-      "status": "India eligibility confirmed; application not submitted; no personal link",
+      "status": "India eligibility and core affiliate terms confirmed; application not submitted; no personal link",
       "personal_link": false,
-      "gaps": "Affiliate team confirms 30-day cookie, USD 200 payout threshold, Rise supports India and no promotion restrictions; exact commission tiers and prohibited claims not independently extracted. Application/account creation not performed."
+      "gaps": "No application submitted, no account created, no terms accepted and no personal referral link issued. Provider's 1 Dec and 10 Dec emails confirmed India eligibility, 30-day tracking, USD 200 monthly threshold via Rise, tiered commission and promotion restrictions; official terms allow applications but reserve country-servicing discretion.",
+      "commission": "10% for referrals 1–50, 12% for 51–150, 15% from 151 onward; commission applies to every eligible purchase, including resets and additional accounts.",
+      "attribution": "30-day referral cookie; last-click attribution under current published terms.",
+      "payout": "Monthly settlement once confirmed balance reaches USD 200; payout through Rise, with KYC and own-name account requirements. Provider email confirms Rise supports India.",
+      "restrictions": "No self-referrals, household farming, coupon-site arbitrage, paid search bidding on Lumen brand terms, or misleading/guaranteed-profit claims. Unsolicited bulk messaging is prohibited.",
+      "evidence_urls": [
+        "https://lumenfutures.com/help/en/affiliates/affiliate-program",
+        "https://lumenfutures.com/affiliate-terms",
+        "https://lumenfutures.com/help/en/affiliates/affiliate-commissions",
+        "https://lumenfutures.com/help/en/affiliates/affiliate-payouts",
+        "https://lumenfutures.com/help/en/affiliates/affiliate-rules"
+      ],
+      "checked_at": "2026-12-31"
     },
     {
       "brand": "Velaris Markets",
@@ -262,7 +274,7 @@
     }
   ],
   "resource_budget": {
-    "tinyfish_wallet_usd": "USD 0.911 observed 2026-12-24T03:39:02Z; auto-reload unconfigured; no top-up.",
+    "tinyfish_wallet_usd": "USD 0.456 observed 2026-12-31T10:22:57Z; auto-reload unconfigured; no top-up.",
     "tinyfish_auto_reload": "off/unconfigured",
     "tinyfish_free_routes": [
       "Hobby Search $0/query",
@@ -276,11 +288,11 @@
     "tinyfish_monitor_count": 4
   },
   "pipeline_snapshot": {
-    "prospects": 73,
+    "prospects": 76,
     "partner_applications": 0,
     "affiliate_links": 21,
     "vault_orders": 0,
-    "site_events": 55,
+    "site_events": 61,
     "site_events_are_not_unique_visitors": true,
     "outreach": 18
   },
@@ -809,34 +821,64 @@
     ]
   },
   "latest_run": {
-    "date": "2026-12-21",
-    "report": "data/daily-run-2026-12-21-free-funding-partner-hunter.md",
-    "starting_commit": "b2af6b6f07f37146a0cf88ab47eff83058f32d3a",
-    "free_funding_result": "no_new_qualifying_user_available_india_eligible_no_fee_self_paced_MT5_XAUUSD_offer",
-    "reviewed_official_offers": [
-      "BrightFunded Free $1K",
-      "FTMO Free Trial",
-      "FundedNext Free Trial",
-      "Audacity Capital Free Trial/Competition",
-      "The5ers",
-      "Alpha Capital Group"
-    ],
-    "monitor_status": "four_existing_monitors_completed_http_200",
-    "monitor_run_ids": [
-      "a1301bc4-5712-4e72-adf6-fa913a921d1a",
-      "e3dcbb7d-ffc0-47aa-892e-02b22ba6f5e9",
-      "0c00131a-ef22-4edd-972f-3b4d23f77888",
-      "3b1a2e84-ac2b-4eea-8c43-0602814f59fe"
-    ],
-    "tinyfish_monitor_cost_usd": "0.020",
-    "tinyfish_wallet_usd": "not rechecked; last observed USD 1.116 on 2026-12-20",
-    "tinyfish_auto_reload": "unconfigured",
-    "site_status": "www homepage and /vault.html fetched successfully; paid Vault checkout remains paused; homepage research timestamp stale at 14 Dec; no edit/deployment",
-    "new_partner_approvals": 0,
-    "new_outbound_messages": 0,
-    "new_customer_leads_qualified": 0,
-    "vault_orders": 0,
-    "next_retry": "2026-12-23 AIFO/AquaFunded written terms; 2026-12-26 BrightFunded official rules and claim availability; SEQUIANT only after explicit owner approval"
+    "run_id": "2026-12-31-1549-IST",
+    "timestamp_ist": "2026-12-31T15:49:34+05:30",
+    "website": {
+      "status": "conversion change committed; production verification pending",
+      "change": "Added a visible Free Vault button to the homepage primary navigation while retaining the existing Explore > Utility Vault link. The existing mobile CSS keeps .btn links visible in the horizontally scrollable navigation.",
+      "commit": "5b300bebd133acf05553f1a964d090e90ce2c6f5",
+      "baseline_ready_deployment": "dpl_CNPxpytseVix6rEYfvuRCqwyy8zX",
+      "baseline_commit": "0046b5873928673db1103dfe49279d6d3cd86fe0",
+      "runtime_errors_24h": 0,
+      "separate_project_blocker": "selene-trade-intelligence has no www domain and its Vercel rootDirectory is set to the non-existent trade-intelligence/ path. Left unchanged because the canonical www project is selene_omega_final_fixed and deploys successfully."
+    },
+    "organic": {
+      "status": "audit complete; internal-link improvement committed",
+      "sitemap": "HTTP 200; XML sitemap includes homepage, Utility Vault, XAUUSD guide and related risk pages.",
+      "robots": "HTTP 200; public crawling allowed; /admin and /dashboard disallowed.",
+      "metadata": "Homepage and Vault both have canonical URLs, descriptions, Open Graph metadata and index/follow directives.",
+      "existing_content": "The XAUUSD MT5 prop-firm checklist already covers leverage, drawdown, spreads, news rules, payout rules, fees and country eligibility; it links to the free Vault.",
+      "analytics": {
+        "first_party_site_event_rows": 61,
+        "cta_click_rows": 0,
+        "vercel_web_analytics": "disabled; unique visitors and channel attribution are not available from Vercel Analytics."
+      }
+    },
+    "customer_acquisition": {
+      "status": "pipeline reviewed; no outbound sent",
+      "pipeline": {
+        "prospects": 76,
+        "researched": 55,
+        "contacted": 10,
+        "drafted": 7,
+        "replied": 4,
+        "outreach_activity": 18,
+        "new_customer_enquiries": 0,
+        "drafts_sent": 0
+      },
+      "deduplication": "Merged two local fallback records for Yu Foods / Yu Foods Co into one normalized researched_unqualified record; Supabase exact/close query returned zero matches.",
+      "rejected_signal": "Rabitat Dec-30 funding signal rejected as a false positive: reliable sources show its ₹40 crore Series A was announced 2025-06-23, not 2026-12-30. No lead inserted.",
+      "contact_policy": "No new consented enquiry found. Existing Blur India and Match-Prop drafts remain unsent; no non-consenting waitlist marketing."
+    },
+    "affiliate_partners": {
+      "status": "review complete; no new partner approved or link added",
+      "counts": {
+        "affiliate_links": 21,
+        "partner_leads": 0
+      },
+      "lumen_futures": "Provider email and official terms now confirm India eligibility, 30-day tracking, 10/12/15% tiers, monthly USD 200 threshold via Rise, and prohibited promotion methods. Application not submitted; no account or personal link.",
+      "sequiant": "Follow-up already sent 2026-12-30; final terms still draft. No second follow-up.",
+      "unapproved": "No personal links or verified India payout/eligibility for pending candidates; none promoted."
+    },
+    "internal_automation": {
+      "status": "durable state and run queue updated",
+      "tinyfish_wallet_usd": 0.456,
+      "tinyfish_wallet_checked_at": "2026-12-31T10:22:57.549Z",
+      "tinyfish_auto_reload": "unconfigured",
+      "tinyfish_hobby_search_cost_usd": 0,
+      "tinyfish_monitor_runs": "Not triggered because each costs USD 0.005 and this run's no-spend limit takes priority; previous successful monitor results remain in the ledger.",
+      "free_fallback": "Public web and official-source checks used; no paid Firecrawl/TinyFish agent, browser or deep-research routes."
+    }
   },
   "last_affiliate_inbox_run": {
     "checked_at": "2026-12-16T09:39:39+05:30",
@@ -1375,6 +1417,70 @@
       "Recheck MixFunded official terms for India eligibility and complete payout/commission conditions before any application or promotion.",
       "Wait for SEQUIANT's final written terms and any FundedSquad response; do not repeat already-sent follow-ups.",
       "Keep paid Vault report saving disabled until the separate payment, privacy and fulfilment gates are complete."
+    ]
+  },
+  "run_dashboard": {
+    "run_id": "2026-12-31-1549-IST",
+    "updated_at": "2026-12-31T15:49:34+05:30",
+    "queue": [
+      {
+        "engine": "A — Website / conversion",
+        "owner": "Operating Director",
+        "status": "awaiting production verification",
+        "evidence": [
+          "Homepage Free Vault CTA commit 5b300bebd133acf05553f1a964d090e90ce2c6f5",
+          "Canonical project baseline dpl_CNPxpytseVix6rEYfvuRCqwyy8zX"
+        ],
+        "blocker": null,
+        "next_retry": "Verify the new main commit on www and /vault.html after Vercel auto-deploy."
+      },
+      {
+        "engine": "B — Organic acquisition / SEO",
+        "owner": "Operating Director",
+        "status": "complete",
+        "evidence": [
+          "sitemap.xml HTTP 200",
+          "robots.txt HTTP 200",
+          "homepage and Vault canonical/OG metadata",
+          "XAUUSD guide already links to Vault; homepage nav now exposes Free Vault"
+        ],
+        "blocker": "Vercel Web Analytics disabled; CTA-click rows currently zero.",
+        "next_retry": "Review first-party CTA event instrumentation before claiming conversion performance."
+      },
+      {
+        "engine": "C — Customer acquisition",
+        "owner": "Research worker",
+        "status": "reviewed; no outreach",
+        "evidence": [
+          "Supabase pipeline counts: 76 prospects, 18 outreach records, 0 new customer enquiries",
+          "Yu Foods fallback duplicates merged",
+          "Rabitat 2026 funding signal rejected as stale/misdated"
+        ],
+        "blocker": "No verified marketing contact or consented enquiry ready for outreach.",
+        "next_retry": "Verify business-facing contacts for existing unqualified D2C candidates; do not use customer-support addresses for cold sales."
+      },
+      {
+        "engine": "D — Affiliate / partners",
+        "owner": "Partner review worker",
+        "status": "reviewed; no new approval",
+        "evidence": [
+          "Lumen Futures official affiliate programme, terms, commissions, payouts and rules",
+          "SEQUIANT follow-up already sent 2026-12-30"
+        ],
+        "blocker": "No approved personal Lumen link; SEQUIANT final terms still draft.",
+        "next_retry": "Wait for final SEQUIANT terms; only apply to Lumen after account/application approval is explicitly authorized."
+      },
+      {
+        "engine": "E — Internal automation",
+        "owner": "Operating Director",
+        "status": "complete",
+        "evidence": [
+          "Operating state and run dashboard updated",
+          "TinyFish wallet checked at USD 0.456; auto-reload unconfigured"
+        ],
+        "blocker": "Separate selene-trade-intelligence Vercel project rootDirectory points to missing trade-intelligence/; not the www project.",
+        "next_retry": "Leave isolated project unchanged until its intended root is confirmed; monitor canonical www deployment."
+      }
     ]
   }
 }
