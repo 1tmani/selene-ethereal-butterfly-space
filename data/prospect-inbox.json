@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T09:47:38.876Z",
+  "updated_at": "2026-12-31T10:19:34.000Z",
   "records": [
     {
       "company_name": "SOLARA",
@@ -84,22 +84,6 @@
       "next_step": "Find a verified marketing, ecommerce or partnerships decision-maker and a suitable business enquiry channel before qualification or outreach."
     },
     {
-      "company_name": "Yu Foods Co",
-      "category": "D2C instant meals and consumer food",
-      "status": "researched_unqualified",
-      "signal": "Media reported a nearly USD 7 million funding round led by Capitar Ventures, published 21–23 Dec 2026. Inc42 reports the company declined to comment, so treat the funding as reported rather than company-confirmed.",
-      "signal_date": "2026-12-23",
-      "source_urls": [
-        "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/",
-        "https://food.economictimes.indiatimes.com/news/food-start-ups/yu-foods-raises-nearly-7-million-in-fresh-funding-led-by-capitar-ventures/136978397"
-      ],
-      "official_domain": "https://yufoodsco.com/",
-      "official_contact_route": "https://yufoodsco.com/pages/contact",
-      "contact_note": "Official site identifies Ikayu Foodlabs and provides a general contact/customer-support route; hello@yufoodlabs.com is published for customer queries. A founder's public post notes the D2C site has been revamped, but no verified marketing decision-maker or commercial-consent channel was found. No email sent.",
-      "deduplication": "Normalized company-name check against public.selene_prospect_pipeline returned zero matches; local prospect-inbox also had no Yu Foods/Yu Foodlabs record.",
-      "next_step": "Verify a marketing, growth or partnerships contact and whether the published channel accepts service enquiries before qualification or outreach."
-    },
-    {
       "company_name": "Traya",
       "category": "D2C haircare / consumer health",
       "status": "researched_unqualified",
@@ -149,22 +133,6 @@
       "next_step": "Verify a relevant marketing/ecommerce decision-maker and accepted vendor enquiry route before qualification; no outreach sent."
     },
     {
-      "company_name": "Yu Foods",
-      "category": "D2C packaged foods and ecommerce",
-      "status": "researched_unqualified",
-      "signal": "Reported USD 7 million funding during the week of 21–25 Dec 2026; expansion intent requires original-source review.",
-      "signal_date": "2026-12-21",
-      "source_urls": [
-        "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
-        "https://www.yufoods.com/"
-      ],
-      "official_domain": "https://www.yufoods.com/",
-      "official_contact_route": "https://www.yufoods.com/",
-      "contact_note": "Official site lists a general hello@yufoodlabs.com contact; no marketing or partnership consent or named decision-maker verified.",
-      "deduplication": "Checked public.selene_prospect_pipeline exact-name query and local inbox normalized company name; no existing Yu Foods record found.",
-      "next_step": "Verify a suitable growth/ecommerce contact and permitted commercial enquiry route; no outreach sent."
-    },
-    {
       "company_name": "Pilgrim",
       "category": "D2C beauty and personal care",
       "status": "researched_unqualified",
@@ -196,6 +164,24 @@
       "contact_note": "The official site identifies the brand and publishes a customer-care contact route. No verified marketing, ecommerce-growth or partnership decision-maker was found. No outreach sent.",
       "deduplication": "Checked public.selene_prospect_pipeline for Uppercase on 2026-12-29: no match. Checked data/prospect-inbox.json: no existing Uppercase record.",
       "next_step": "Find a verified commercial growth, ecommerce or partnerships contact before qualification or outreach."
+    },
+    {
+      "company_name": "Yu Foods Co (Yu Foodlabs)",
+      "category": "D2C packaged foods / instant meals",
+      "status": "researched_unqualified",
+      "signal": "Inc42 reported on 21 Dec 2026 that Yu Foods raised approximately USD 7 million, led by Capitar Ventures. The article says the company declined to comment, so the funding remains media-reported rather than company-confirmed. The current official site presents Yu Foodlabs and publishes a general hello@yufoodlabs.com contact.",
+      "signal_date": "2026-12-21",
+      "source_urls": [
+        "https://inc42.com/buzz/yu-foods-raises-7-mn-from-capitar-ventures/",
+        "https://food.economictimes.indiatimes.com/news/food-start-ups/yu-foods-raises-nearly-7-million-in-fresh-funding-led-by-capitar-ventures/136978397",
+        "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+        "https://www.yufoods.com/"
+      ],
+      "official_domain": "https://www.yufoods.com/",
+      "official_contact_route": "https://www.yufoods.com/",
+      "contact_note": "Official website publishes hello@yufoodlabs.com as a general contact. No named growth/ecommerce/partnerships decision-maker or commercial-consent route was verified. No outreach sent.",
+      "deduplication": "Supabase exact/close company-name query returned zero matches. Two local fallback records (Yu Foods and Yu Foods Co) were merged into one normalized brand record on 2026-12-31.",
+      "next_step": "Verify a business-facing growth/ecommerce/partnerships contact and accepted commercial enquiry route before qualification or outreach."
     }
   ],
   "note": "Only named companies with direct source URLs, recent actionable signals and deduplication checks belong here. Raw RSS items belong in raw-source-signals.json."
