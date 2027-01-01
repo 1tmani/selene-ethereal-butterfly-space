@@ -342,114 +342,31 @@
     }
   ],
   "last_run": {
-    "date": "2026-12-30",
-    "timezone": "Asia/Kolkata",
-    "website": {
-      "improvement": "Added an express-delivery promise checklist to the free ecommerce storefront audit guide; sitemap lastmod refreshed.",
-      "source_commits": [
-        "d918e3ca2f6eef5783a1a2fcd24e3b5782697e28",
-        "f0bccd3e94057dc8f7f51ed6c606e5d4e0818bc0",
-        "3f4a03d3b6a5ff27374d5d0c3ef094898855eff5"
-      ],
-      "last_verified_ready_deployment": "dpl_9TruvfoTSqvYo7rsAHCu1mUjmxyq",
-      "latest_metadata_followup_deployment": "dpl_CZa5R5KbWkuRPMLvBcJeMfs4tuNu",
-      "latest_metadata_followup_state": "QUEUED",
-      "runtime_errors_24h": 0,
-      "domain_warning": "Apex and www serve different content; no DNS changes."
-    },
-    "organic": {
-      "sitemap_valid": true,
-      "robots": "Public crawl allowed; /admin and /dashboard disallowed.",
-      "analytics": {
-        "page_views": 61,
-        "cta_clicks": 0,
-        "latest_event": "2026-12-27T23:43:40Z",
-        "note": "First-party script loaded on homepage, Vault, Business Studio and checklist; delegated CTA handler exists, but no CTA-click rows recorded."
-      }
-    },
-    "customer_acquisition": {
-      "prospects": 76,
-      "status_counts": {
-        "researched": 55,
-        "contacted": 10,
-        "drafted": 7,
-        "replied": 4
-      },
-      "outreach_activity": 18,
-      "partner_leads": 0,
-      "new_prospect": {
-        "company": "RECODE Studios Limited",
-        "status": "researched",
-        "fit_score": 60,
-        "source": "https://bazaarwatch.com/announcement/410202/recode-studios-ltd-press-release-dated-29th-december-2026",
-        "official_domain": "https://shop.recodestudios.com/",
-        "contact_route": "https://shop.recodestudios.com/pages/contact-us",
-        "dedupe": "No existing company-name match before insert.",
-        "outreach": "Not sent; collaboration address not confirmed as an agency/vendor sales route."
-      },
-      "new_customer_enquiries": 0,
-      "drafts_reviewed": 50,
-      "drafts_sent": 0
-    },
-    "affiliate_partners": {
-      "affiliate_links": 21,
-      "partner_leads": 0,
-      "funded_squad": "Official terms show tiered 8–15%, monthly payouts and 31-day active-account condition; personal URL, India eligibility and payout method/minimum not verified.",
-      "mixfunded": "15–50%, $25 minimum, Monday USDT TRC-20, 90-day cookie; India eligibility unconfirmed; not approved.",
-      "sequiant": "One follow-up sent 2026-12-30; final terms remain draft; no application or acceptance."
-    },
-    "monitoring": {
-      "runs": [
-        {
-          "monitor_id": "84ce7767-aca4-4bd7-a78f-349ba06e71aa",
-          "run_id": "14d3bcc1-be54-4fb2-9c9c-a8babd1846c5",
-          "status": 200,
-          "results": 10
-        },
-        {
-          "monitor_id": "fe0a2ce8-d5b2-4f7c-b1f6-390ac48bc9d4",
-          "run_id": "ce19ed08-5e00-4972-b669-f0887023b49d",
-          "status": 200,
-          "results": 10
-        },
-        {
-          "monitor_id": "6fd2203f-14a9-4da3-9bf2-faa700c74802",
-          "run_id": "9cfca45c-4931-4d7d-8482-fae9bafd689a",
-          "status": 200,
-          "results": 10
-        },
-        {
-          "monitor_id": "6208abb7-3566-4443-ae5d-d9984430965b",
-          "run_id": "fb66d24f-914d-403e-bf8f-d70958056961",
-          "status": 200,
-          "results": 10
-        }
-      ],
-      "cost_usd": 0.02,
-      "wallet_usd": 0.516,
-      "auto_reload": "unconfigured",
-      "notes": "RECODE D2C signal; Brokeret and MT5 API technology signals (MT5 API is paid at $4/day/gateway, not adopted); MixFunded partner terms; no new official free-credit offer verified."
-    },
-    "database_snapshot": {
-      "prospects": 76,
-      "outreach": 18,
-      "partner_leads": 0,
-      "affiliate_links": 21,
-      "site_events": 61,
-      "vault_orders": 0
-    },
-    "automation": {
-      "ops_sentinel_run": 86,
-      "conclusion": "success",
-      "secondary_project_blocker": "selene-trade-intelligence root directory trade-intelligence does not exist; no settings changed.",
-      "claude_workspace": "selene-agent-lab returned zero deployments; read-only."
-    },
+    "run_id": "2027-01-01-0951-IST",
+    "updated_at": "2027-01-01T09:51:43+05:30",
+    "status": "completed",
+    "report": "reports/free-funding-partner-run-2027-01-01.md",
+    "latest_commit_at_start": "773cd658e21357d81f7619c0ab12d290863c7373",
+    "findings": [
+      "No new qualifying free individual MT5 XAUUSD offer with >=100:1 gold leverage and verified India eligibility.",
+      "Axi Select rechecked: MT5 and stage leverage details confirmed, but USD 500 minimum deposit disqualifies zero-capital requirement.",
+      "FundingTraders Try Out remains free but MT5 gold leverage 1:10 disqualifies it.",
+      "FXIFY official affiliate payout terms verified: USD 50 minimum, referred purchase older than 30 days, processing dates 14/15 and 30/31; India eligibility and attribution/refund terms still unverified.",
+      "FundedNext partner public marketing tiers conflict with partner legal terms on commission rates and payout cadence; not approved or promoted.",
+      "All four existing TinyFish monitors returned HTTP 200; fresh signals remain raw/unqualified."
+    ],
+    "blockers": [
+      "No provider has verified all required free-funding conditions together.",
+      "FundedNext partner commission and cadence conflict across official pages.",
+      "FXIFY India publisher eligibility, attribution window and chargeback terms unverified.",
+      "MarketMates exact partner payout and India eligibility terms remain pending.",
+      "Apex/www domain content mismatch and separate selene-trade-intelligence missing root directory remain existing infrastructure issues."
+    ],
     "next_retry": [
-      "Verify deployment dpl_CZa5R5KbWkuRPMLvBcJeMfs4tuNu and updated social/Article metadata on www.",
-      "Investigate absent cta_click event rows via read-only function logs.",
-      "Qualify a commercial decision-maker at RECODE before outreach.",
-      "Wait for final SEQUIANT terms; keep FundedSquad and MixFunded unpublished until link and India payout eligibility are verified.",
-      "Leave secondary Vercel root-directory issue untouched pending approval; keep selene-agent-lab read-only."
+      "2027-01-02: recheck FXIFY India eligibility and attribution/refund rules.",
+      "2027-01-02: reconcile FundedNext partner terms only through an existing due contact thread; no duplicate application.",
+      "2027-01-02: MarketMates follow-up only if due.",
+      "Continue new-firm search for zero-capital individual MT5 XAUUSD offers with >=100:1 gold leverage and explicit India eligibility."
     ]
   },
   "latest_recovery": {
