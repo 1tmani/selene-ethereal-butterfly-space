@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T09:47:38.874Z",
+  "updated_at": "2027-01-01T10:06:56.585Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -2421,6 +2421,42 @@
       "direct_source": false,
       "source_published_at": "2026-06-22T07:00:00.000Z",
       "description": "Retail India News: HealthKart Surpasses 250 Stores Across 111 Cities in India &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Ecommerce tops startup deal count but funding drops 18% YoY in 2026",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.msn.com/en-in/news/other/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/ar-AA2kGaAR",
+      "direct_source": true,
+      "source_published_at": "2026-12-31T02:30:48.000Z",
+      "description": "India’s ecommerce startups raised $1.53 Bn across 238 deals in 2026 through December 20, according to Inc42’sAnnual Indian Tech & Startup Trends Report 2026. Funding fell 18% from $1.87 Bn in 2025, ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "#2026InReview: New labels and big buyouts mark a busy year for celebrity brands",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.exchange4media.com/marketing-news/2026inreview-new-labels-and-big-buyouts-mark-a-busy-year-for-celebrity-brands-161848.html",
+      "direct_source": true,
+      "source_published_at": "2026-12-31T16:00:00.000Z",
+      "description": "Janhvi Kapoor and Huma Qureshi launching beauty lines, while Reliance and Nykaa acquired established names. Explore the trends.",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Reliance to Launch Italian Label MAX&Co in 2026 - Kotak Neo",
+      "publisher": "Kotak Neo",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lN2lRR1NLRkd4NkNkejdidXJGSjZWc0ZzQWZvVlcxQ1ptY2w4SVFXUVd2YkVRVktEZTRjX3dpM05tdGgzT01xZElKUDJCS3ZYcHZfM1NBMkZhY2JuLThreG85WUFQc1dCNXY5YW9Ha25OdTVWanpGQ3Nn?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-05-22T07:00:00.000Z",
+      "description": "Reliance to Launch Italian Label MAX&Co in 2026 &nbsp;&nbsp; Kotak Neo",
       "signal_quality": "raw_unverified"
     }
   ],
