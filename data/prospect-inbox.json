@@ -182,6 +182,22 @@
       "contact_note": "Official website publishes hello@yufoodlabs.com as a general contact. No named growth/ecommerce/partnerships decision-maker or commercial-consent route was verified. No outreach sent.",
       "deduplication": "Supabase exact/close company-name query returned zero matches. Two local fallback records (Yu Foods and Yu Foods Co) were merged into one normalized brand record on 2026-12-31.",
       "next_step": "Verify a business-facing growth/ecommerce/partnerships contact and accepted commercial enquiry route before qualification or outreach."
+    },
+    {
+      "company_name": "Drivers4Me",
+      "category": "Mobility / driver-booking platform",
+      "status": "researched_unqualified",
+      "signal": "Raised USD 2 million (about ₹18 crore) in a pre-Series A round reported 31 Dec 2026. Funds are intended for city expansion, technology, marketing and hiring; the company is piloting instant driver bookings and plans adjacent car-owner services.",
+      "signal_date": "2026-12-31",
+      "source_urls": [
+        "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/",
+        "https://www.equitypandit.com/drivers4me-raises-2-million-to-expand-platform-across-india/"
+      ],
+      "official_domain": "https://www.drivers4me.com/",
+      "official_contact_route": "https://www.drivers4me.com/contact-us",
+      "contact_note": "Official site lists contact@drivers4me.com and support@drivers4me.com for general contact/customer support. No verified marketing, ecommerce, growth or partnerships decision-maker was identified. These addresses are not treated as consent for unsolicited sales outreach. No email sent.",
+      "deduplication": "No matching Drivers4Me record found in public.selene_prospect_pipeline or the local prospect inbox on 2027-01-01.",
+      "next_step": "Find a verified business-development, marketing or partnerships contact before qualifying or contacting."
     }
   ],
   "note": "Only named companies with direct source URLs, recent actionable signals and deduplication checks belong here. Raw RSS items belong in raw-source-signals.json."
