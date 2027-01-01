@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T10:25:00.000Z",
+  "updated_at": "2027-01-01T15:35:55+05:30",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -197,6 +197,22 @@
         "https://mixfunded.com/"
       ],
       "checked_at": "2026-12-29"
+    },
+    {
+      "brand": "Funded Account (fundedaccount.co.in)",
+      "status": "researched pending; not applied or approved; no personal referral link",
+      "personal_link": false,
+      "commission": "Official affiliate page states 15% of the first purchase fee before tax; no repeat-purchase commission.",
+      "attribution": "60-day cookie.",
+      "payout": "₹2,000 minimum; monthly payment by the 10th for the previous month; UPI, bank transfer or crypto listed. Sales are approved 14 days after payment if not refunded or disputed.",
+      "cost_to_join": "Official page states ₹0.",
+      "restrictions": "Affiliate disclosure required; no profit/pass/income promises, no RBI/SEBI approval claims, no brand-keyword search ads, spam, fake reviews or self-purchases. Commission may be cancelled for rule breaches.",
+      "gaps": "The public programme is India-focused and lists INR payout rails, but publisher eligibility, KYC, complete affiliate agreement, attribution edge cases and chargeback treatment need written confirmation. No application, account creation, terms acceptance or personal link.",
+      "evidence_urls": [
+        "https://fundedaccount.co.in/affiliate-program",
+        "https://fundedaccount.co.in/terms-and-conditions"
+      ],
+      "checked_at": "2027-01-01"
     }
   ],
   "last_website_refinement": "2026-12-14: Homepage now links directly to the free-trial vs funded-account guide and displays the latest verified prop research timestamp (14 Dec 2026, 09:42 IST) with a direct report link. Commit 42df174117733c8972a295bf504216489719e41e; Vercel deployment dpl_2RpNcbSeS8yRPFF7EuZWp8K8eyvH READY with www alias; homepage, guide and Vault verified.",
@@ -1366,69 +1382,130 @@
     ]
   },
   "run_dashboard": {
-    "run_id": "2026-12-31-1549-IST",
-    "updated_at": "2026-12-31T15:55:00+05:30",
+    "run_id": "2027-01-01-1535-IST",
+    "updated_at": "2027-01-01T15:35:55+05:30",
     "queue": [
       {
         "engine": "A — Website / conversion",
         "owner": "Operating Director",
-        "status": "complete",
+        "status": "verified; no source change justified",
         "evidence": [
-          "Homepage Free Vault CTA commit 5b300bebd133acf05553f1a964d090e90ce2c6f5",
-          "Canonical project baseline dpl_CNPxpytseVix6rEYfvuRCqwyy8zX",
-          "READY production deployment dpl_HVjKK7GaG8uW59QQ7fJRuBa2VrAx includes the homepage CTA and is aliased to www.seleneetherealbutterfly.space; / and /vault.html return HTTP 200."
+          "READY deployment dpl_Fv33JtHfve3nod1rs8FQ3vni9gyf",
+          "www alias confirmed",
+          "Homepage and /vault.html fetched successfully"
         ],
         "blocker": null,
-        "next_retry": "No retry required for this change; verify again on the next scheduled run."
+        "next_retry": "Recheck on next run; change only if a concrete conversion defect is found."
       },
       {
         "engine": "B — Organic acquisition / SEO",
         "owner": "Operating Director",
-        "status": "complete",
+        "status": "reviewed; no new page added",
         "evidence": [
-          "sitemap.xml HTTP 200",
-          "robots.txt HTTP 200",
-          "homepage and Vault canonical/OG metadata",
-          "XAUUSD guide already links to Vault; homepage nav now exposes Free Vault"
+          "sitemap.xml lists 14 URLs",
+          "robots.txt public crawl rules verified",
+          "Vault canonical/title/description/mobile viewport metadata verified"
         ],
-        "blocker": "Vercel Web Analytics disabled; CTA-click rows currently zero.",
-        "next_retry": "Review first-party CTA event instrumentation before claiming conversion performance."
+        "blocker": "Vercel Web Analytics disabled; 63 page_view rows and no cta_click rows.",
+        "next_retry": "Investigate privacy-minimal CTA measurement without altering backend or paid settings."
       },
       {
         "engine": "C — Customer acquisition",
         "owner": "Research worker",
-        "status": "reviewed; no outreach",
+        "status": "one unqualified candidate persisted; no outreach",
         "evidence": [
-          "Supabase pipeline counts: 76 prospects, 18 outreach records, 0 new customer enquiries",
-          "Yu Foods fallback duplicates merged",
-          "Rabitat 2026 funding signal rejected as stale/misdated"
+          "Drivers4Me funding signal reported 31 Dec 2026 by Inc42 and EquityPandit",
+          "No DB/local duplicate",
+          "Official contact route is generic customer contact"
         ],
-        "blocker": "Final Gmail drafts/sent/replies/bounces sweep hit transient HTTP 429; earlier successful checks found no new consented enquiry.",
-        "next_retry": "Retry Gmail sweep on the next scheduled run; do not send or update lead status without confirmed consent and send."
+        "blocker": "No verified commercial decision-maker or consent basis.",
+        "next_retry": "Find a business-facing growth/partnership contact."
       },
       {
         "engine": "D — Affiliate / partners",
         "owner": "Partner review worker",
-        "status": "reviewed; no new approval",
+        "status": "reviewed; no new approval or promotion",
         "evidence": [
-          "Lumen Futures official affiliate programme, terms, commissions, payouts and rules",
-          "SEQUIANT follow-up already sent 2026-12-30"
+          "SEQUIANT v1.1 public page still says draft under legal review",
+          "Funded Account public affiliate terms checked",
+          "FundedSquad commission update email reviewed"
         ],
-        "blocker": "No approved personal Lumen link; SEQUIANT final terms still draft.",
-        "next_retry": "Wait for final SEQUIANT terms; only apply to Lumen after account/application approval is explicitly authorized."
+        "blocker": "No verified personal link / publisher eligibility for new candidates; SEQUIANT page status conflicts with email.",
+        "next_retry": "Wait for final public SEQUIANT terms and written Funded Account eligibility/payout confirmation."
       },
       {
         "engine": "E — Internal automation",
         "owner": "Operating Director",
-        "status": "complete",
+        "status": "monitor checks successful; state persisted",
         "evidence": [
-          "Operating state and run dashboard updated",
-          "TinyFish wallet checked at USD 0.456; auto-reload unconfigured",
-          "Final ledger-only deployment dpl_A1G3jh31NwMAjEDQJyJ3ijYGxFy5 was BUILDING at last check; no failure observed."
+          "Four existing monitor runs returned HTTP 200 and 10 results each",
+          "TinyFish balance last observed USD 0.416; auto-reload unconfigured",
+          "Primary Vercel deployment inspected; secondary project build log captured"
         ],
-        "blocker": "Separate selene-trade-intelligence Vercel project rootDirectory points to missing trade-intelligence/; not the www project.",
-        "next_retry": "Check the ledger-only deployment state on the next scheduled run; production site code already verified live."
+        "blocker": "selene-trade-intelligence Root Directory trade-intelligence missing; selene-agent-lab has no deployments and remains read-only.",
+        "next_retry": "No retries until owner fixes the secondary project root; continue monitoring independently."
       }
+    ]
+  },
+  "latest_operating_director_run": {
+    "run_id": "2027-01-01-1535-IST",
+    "status": "partial_complete",
+    "report": "reports/daily-run-2027-01-01-1535-IST.md",
+    "snapshot": {
+      "latest_main_commit_before_run": "3d4828505a9a0d39929bdde40155bd338fb05bd3",
+      "production_deployment": "dpl_Fv33JtHfve3nod1rs8FQ3vni9gyf",
+      "production_state": "READY",
+      "www_alias": "https://www.seleneetherealbutterfly.space",
+      "public_routes": "Homepage, /vault.html, sitemap.xml and robots.txt fetched successfully; sitemap lists 14 URLs; robots allows public crawl and disallows /admin and /dashboard.",
+      "analytics": {
+        "site_events": 63,
+        "page_view_events": 63,
+        "cta_click_events": 0,
+        "last_event": "2026-12-31T13:13:04Z",
+        "vercel_web_analytics": "disabled"
+      },
+      "supabase_counts": {
+        "prospects": 76,
+        "outreach": 18,
+        "partner_leads": 0,
+        "affiliate_links": 21,
+        "site_events": 63,
+        "vault_orders": 0
+      },
+      "affiliate_status_counts": {
+        "approved": 3,
+        "pending": 15,
+        "rejected": 2,
+        "paused": 1
+      },
+      "tinyfish_wallet_usd": "0.416",
+      "tinyfish_auto_reload": "unconfigured"
+    },
+    "completed": [
+      "Verified current main production deployment READY and www alias; fetched homepage, Utility Vault, sitemap and robots successfully. No live site defect justified a source change.",
+      "Reviewed homepage/Vault positioning and SEO metadata. Existing 14-URL sitemap and internal navigation already expose the relevant risk and utility pages; no new page was added without a distinct evidence-backed content gap.",
+      "Rechecked Supabase counts and event types: 63 page_view rows, zero cta_click rows, zero Vault orders. These are event rows, not unique visitors or sales.",
+      "Added Drivers4Me as researched_unqualified to data/prospect-inbox.json after two dated funding reports and an official-site check; no suitable decision-maker contact found and no outreach sent.",
+      "Reviewed SEQUIANT's Jan 1 reply and official Partner Program Terms page. Email calls v1.1 final, but the public page still states 'Draft version 1.1, under legal review'; no application, CRM account, acceptance or lead registration performed.",
+      "Recorded Funded Account as an unapproved affiliate candidate from its official programme page: 15% first purchase, 60-day cookie, ₹2,000 minimum, monthly payment by the 10th, 14-day refund/dispute hold; no personal link or application.",
+      "Confirmed FundedSquad's 17 Dec commission update from provider email; personal link and India payout eligibility/method remain unverified, so no site promotion.",
+      "Ran all four existing TinyFish monitors successfully (HTTP 200, 10 results each) at the published USD 0.005/run rate; no new monitor was created and auto-reload remains unconfigured."
+    ],
+    "blockers": [
+      "No verified marketing/business-development contact for Drivers4Me; generic customer contact is not a consent basis for sales outreach.",
+      "SEQUIANT public terms still marked draft despite the Jan 1 email describing version 1.1 as final; wait for public correction or explicit written confirmation before applying.",
+      "Funded Account affiliate publisher eligibility and complete terms need confirmation; no personal referral link exists.",
+      "FundedSquad personal referral URL, India eligibility and India-usable payout method/minimum remain unverified.",
+      "Vercel Web Analytics is disabled and the event table has no cta_click rows; conversion measurement is not currently available.",
+      "Separate Vercel project selene-trade-intelligence continues to fail because Root Directory 'trade-intelligence' does not exist; no project settings changed. selene-agent-lab is read-only and has no deployments."
+    ],
+    "next_retry": [
+      "Check whether SEQUIANT removes the draft/legal-review label before any application or acceptance.",
+      "Find a verified Drivers4Me commercial contact before qualification or outreach.",
+      "Seek written Funded Account publisher eligibility, payout/KYC and refund terms before any application or promotion.",
+      "Continue waiting for FundedSquad personal URL and India payout confirmation; do not repeat existing follow-ups.",
+      "Review a free, privacy-minimal CTA measurement path without enabling paid analytics or changing backend settings.",
+      "Keep the separate trade-intelligence Vercel project blocked until its owner fixes the missing root directory; do not change settings."
     ]
   }
 }
