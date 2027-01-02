@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T10:06:56.585Z",
+  "updated_at": "2027-01-02T09:31:27.767Z",
   "records": [
     {
       "company_name": "Meet the First Nominees of the Finance Magnates Awards 2026 - Finance Magnates",
@@ -2457,6 +2457,42 @@
       "direct_source": false,
       "source_published_at": "2026-05-22T07:00:00.000Z",
       "description": "Reliance to Launch Italian Label MAX&Co in 2026 &nbsp;&nbsp; Kotak Neo",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "Ecommerce tops startup deal count but funding drops 18% YoY in 2026",
+      "publisher": "",
+      "publisher_url": "",
+      "source_url": "https://www.msn.com/en-in/money/technology/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/ar-AA2kGaAR",
+      "direct_source": true,
+      "source_published_at": "2026-12-31T02:30:48.000Z",
+      "description": "India’s ecommerce startups raised $1.53 Bn across 238 deals in 2026 through December 20, according to Inc42’sAnnual Indian Tech & Startup Trends Report 2026. Funding fell 18% from $1.87 Bn in 2025, ...",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": null,
+      "title": "The Souled Store Attracts Investment From Amara Partners - Indian Retailer",
+      "publisher": "Indian Retailer",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd3I2c0tmamRyZUdLOGhCMnNLQXFEOW5aekcxdHBwSTdaUDVKUTh2WmZBMFFUSUVqNXdYMThYcVJDWG5vOUtuRmxrY0M2bzVCRldyc1h3c3o2dERfU19udVFhcS1aRWlYc0I2cno3d3c2TEZaeXBGR3dxR3llbmtsQV9nRVdKX3I5WkVF?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-12-29T12:09:51.000Z",
+      "description": "The Souled Store Attracts Investment From Amara Partners &nbsp;&nbsp; Indian Retailer",
+      "signal_quality": "raw_unverified"
+    },
+    {
+      "category": "ecommerce_brand",
+      "company_candidate": "TikTok quietly",
+      "title": "TikTok quietly launches a stand-alone TikTok Shop app - TechCrunch",
+      "publisher": "TechCrunch",
+      "publisher_url": "\"",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOEdSTVNFNmdhcXNsMGdtR0JEQ21fVWxGa19uYXdiTS1US3VfeGt3QUdnM1F6aTQwa1lpbFQ1bEV2ZE9URFlTc0JIWDdkS01sSEZzTEFWSkNvOWNZdmxPbjhUemhuVk9PZEpZRVQ2TXhWdGxGMlY1M001UjhWMWM5REJ2eTZ6X3lEdnZyY1BTa3E?oc=5",
+      "direct_source": false,
+      "source_published_at": "2026-11-05T08:00:00.000Z",
+      "description": "TikTok quietly launches a stand-alone TikTok Shop app &nbsp;&nbsp; TechCrunch",
       "signal_quality": "raw_unverified"
     }
   ],
