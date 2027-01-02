@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T15:35:55+05:30",
+  "updated_at": "2027-01-02T15:19:51+05:30",
   "repository": "1tmani/selene-ethereal-butterfly-space",
   "branch": "main",
   "supabase_project_ref": "twvizbytajcehvfeephj",
@@ -1382,130 +1382,145 @@
     ]
   },
   "run_dashboard": {
-    "run_id": "2027-01-01-1535-IST",
-    "updated_at": "2027-01-01T15:35:55+05:30",
+    "run_id": "2027-01-02-1519-IST",
+    "updated_at": "2027-01-02T15:19:51+05:30",
     "queue": [
       {
         "engine": "A — Website / conversion",
         "owner": "Operating Director",
-        "status": "verified; no source change justified",
+        "status": "reviewed; no source change justified",
         "evidence": [
-          "READY deployment dpl_Fv33JtHfve3nod1rs8FQ3vni9gyf",
-          "www alias confirmed",
-          "Homepage and /vault.html fetched successfully"
+          "Canonical Vercel project selene_omega_final_fixed has verified www.seleneetherealbutterfly.space domain and production alias.",
+          "Latest previously READY deployment dpl_FNJcTXuHC5Bdv3vse6efYSvG4P4m built commit df092c4 successfully.",
+          "New prospect-ledger commit 37a4a5d has a production deployment queued/building; no public HTTP route check completed in this run.",
+          "Existing ecommerce audit checklist already has repeated, clear request-audit CTAs; Vault paid report saving is visibly paused."
         ],
-        "blocker": null,
-        "next_retry": "Recheck on next run; change only if a concrete conversion defect is found."
+        "blocker": "Fresh route-level HTTP fetch was unavailable in the public web reader; wait for the current deployment and verify www + /vault.html through Ops Sentinel.",
+        "next_retry": "After deployment dpl_C1firhfCz6BMHAV4NqQgxCMBVqgz completes, run homepage, /vault.html, sitemap and robots route checks."
       },
       {
         "engine": "B — Organic acquisition / SEO",
         "owner": "Operating Director",
-        "status": "reviewed; no new page added",
+        "status": "SEO source review completed; no speculative page added",
         "evidence": [
-          "sitemap.xml lists 14 URLs",
-          "robots.txt public crawl rules verified",
-          "Vault canonical/title/description/mobile viewport metadata verified"
+          "Homepage has canonical, index/follow and Open Graph metadata.",
+          "Ecommerce checklist has canonical metadata, Article JSON-LD, responsive viewport and direct business audit CTAs.",
+          "Latest prior Ops Sentinel report dated 2027-01-01 reported valid sitemap and HTTP 200 for audited routes."
         ],
-        "blocker": "Vercel Web Analytics disabled; 63 page_view rows and no cta_click rows.",
-        "next_retry": "Investigate privacy-minimal CTA measurement without altering backend or paid settings."
+        "blocker": "Vercel Web Analytics remains disabled; Supabase currently contains 63 page_view rows and no cta_click rows. No unique-visitor or conversion inference.",
+        "next_retry": "Inspect free first-party CTA instrumentation read-only; do not enable paid analytics or alter backend."
       },
       {
         "engine": "C — Customer acquisition",
         "owner": "Research worker",
-        "status": "one unqualified candidate persisted; no outreach",
+        "status": "one new researched-unqualified prospect persisted; no outreach",
         "evidence": [
-          "Drivers4Me funding signal reported 31 Dec 2026 by Inc42 and EquityPandit",
-          "No DB/local duplicate",
-          "Official contact route is generic customer contact"
+          "KleeNest USD 2.4m seed funding reported 2026-12-28 by Inc42 and ETEntrepreneur; use of funds includes brand building, R&D and product innovation.",
+          "Official site kleenest.in and its contact route reviewed; public hiring signals include brand/ecommerce/Shopify-CRO roles, but HR and customer-care addresses are purpose-limited.",
+          "No KleeNest match in Supabase pipeline; appended to data/prospect-inbox.json in commit 37a4a5d."
         ],
-        "blocker": "No verified commercial decision-maker or consent basis.",
-        "next_retry": "Find a business-facing growth/partnership contact."
+        "blocker": "No verified commercial decision-maker or permission to send sales outreach.",
+        "next_retry": "Find a business-facing partnerships/ecommerce vendor-intake route; keep KleeNest unqualified until verified."
       },
       {
         "engine": "D — Affiliate / partners",
         "owner": "Partner review worker",
-        "status": "reviewed; no new approval or promotion",
+        "status": "existing links and inbox reviewed; no new approval or promotion",
         "evidence": [
-          "SEQUIANT v1.1 public page still says draft under legal review",
-          "Funded Account public affiliate terms checked",
-          "FundedSquad commission update email reviewed"
+          "Supabase affiliate ledger: 3 approved, 15 pending, 2 rejected, 1 paused.",
+          "FTMO official affiliate page currently publishes 8–20% CFD tiers, Futures recurring terms and €50 payout threshold; existing approval and links remain in ledger.",
+          "Recent Gmail review found no new substantive affiliate approval or personal tracking URL; recent FundedSquad/AquaFunded/FundingTraders items were competition or promotional notifications."
         ],
-        "blocker": "No verified personal link / publisher eligibility for new candidates; SEQUIANT page status conflicts with email.",
-        "next_retry": "Wait for final public SEQUIANT terms and written Funded Account eligibility/payout confirmation."
+        "blocker": "FundedSquad personal URL/India payout confirmation and SEQUIANT final public legal-reviewed terms remain unresolved; no pending candidate promoted.",
+        "next_retry": "Wait for substantive provider replies; do not repeat already-sent follow-ups."
       },
       {
         "engine": "E — Internal automation",
         "owner": "Operating Director",
-        "status": "monitor checks successful; state persisted",
+        "status": "four existing monitors run successfully; state persisted",
         "evidence": [
-          "Four existing monitor runs returned HTTP 200 and 10 results each",
-          "TinyFish balance last observed USD 0.416; auto-reload unconfigured",
-          "Primary Vercel deployment inspected; secondary project build log captured"
+          "Four configured monitors returned HTTP 200 with 10 results each; no duplicate monitors created.",
+          "TinyFish balance USD 0.376 at 2027-01-02 09:50 UTC; auto-reload unconfigured; no top-up or paid research.",
+          "Supabase snapshot: 76 prospects, 18 outreach records, 21 affiliate links, 0 partner leads, 63 site-event rows; Vault order count not freshly queried this run.",
+          "Latest main commit before this run df092c4; prospect ledger commit 37a4a5d."
         ],
-        "blocker": "selene-trade-intelligence Root Directory trade-intelligence missing; selene-agent-lab has no deployments and remains read-only.",
-        "next_retry": "No retries until owner fixes the secondary project root; continue monitoring independently."
+        "blocker": "Separate selene-trade-intelligence Vercel project fails because configured Root Directory 'trade-intelligence' does not exist; another vercel_final deployment is BLOCKED. selene-agent-lab has no deployments and remains read-only.",
+        "next_retry": "Keep isolated Vercel project failures separate; inspect deployment status after the current production build and continue independent monitors."
       }
     ]
   },
   "latest_operating_director_run": {
-    "run_id": "2027-01-01-1535-IST",
+    "run_id": "2027-01-02-1519-IST",
     "status": "partial_complete",
-    "report": "reports/daily-run-2027-01-01-1535-IST.md",
-    "snapshot": {
-      "latest_main_commit_before_run": "3d4828505a9a0d39929bdde40155bd338fb05bd3",
-      "production_deployment": "dpl_Fv33JtHfve3nod1rs8FQ3vni9gyf",
-      "production_state": "READY",
-      "www_alias": "https://www.seleneetherealbutterfly.space",
-      "public_routes": "Homepage, /vault.html, sitemap.xml and robots.txt fetched successfully; sitemap lists 14 URLs; robots allows public crawl and disallows /admin and /dashboard.",
-      "analytics": {
-        "site_events": 63,
-        "page_view_events": 63,
-        "cta_click_events": 0,
-        "last_event": "2026-12-31T13:13:04Z",
-        "vercel_web_analytics": "disabled"
-      },
-      "supabase_counts": {
-        "prospects": 76,
-        "outreach": 18,
-        "partner_leads": 0,
-        "affiliate_links": 21,
-        "site_events": 63,
-        "vault_orders": 0
-      },
-      "affiliate_status_counts": {
-        "approved": 3,
-        "pending": 15,
-        "rejected": 2,
-        "paused": 1
-      },
-      "tinyfish_wallet_usd": "0.416",
-      "tinyfish_auto_reload": "unconfigured"
+    "checked_at": "2027-01-02T15:19:51+05:30",
+    "latest_main_commit_before_run": "df092c4bd2a45d00cd9fd92a015a00fc48d7d1eb",
+    "prospect_commit": "37a4a5dd4bb957708f0b2677bd8235b4a3daa991",
+    "production_project": "selene_omega_final_fixed",
+    "www_alias": "https://www.seleneetherealbutterfly.space",
+    "production_deployment_before_prospect_commit": "dpl_FNJcTXuHC5Bdv3vse6efYSvG4P4m READY",
+    "latest_prospect_commit_deployment": "dpl_C1firhfCz6BMHAV4NqQgxCMBVqgz BUILDING at last check",
+    "analytics": {
+      "site_event_rows": 63,
+      "page_view_rows": 63,
+      "cta_click_rows": 0,
+      "vercel_web_analytics": "disabled",
+      "last_event": "2026-12-31T13:13:04.114034Z"
     },
-    "completed": [
-      "Verified current main production deployment READY and www alias; fetched homepage, Utility Vault, sitemap and robots successfully. No live site defect justified a source change.",
-      "Reviewed homepage/Vault positioning and SEO metadata. Existing 14-URL sitemap and internal navigation already expose the relevant risk and utility pages; no new page was added without a distinct evidence-backed content gap.",
-      "Rechecked Supabase counts and event types: 63 page_view rows, zero cta_click rows, zero Vault orders. These are event rows, not unique visitors or sales.",
-      "Added Drivers4Me as researched_unqualified to data/prospect-inbox.json after two dated funding reports and an official-site check; no suitable decision-maker contact found and no outreach sent.",
-      "Reviewed SEQUIANT's Jan 1 reply and official Partner Program Terms page. Email calls v1.1 final, but the public page still states 'Draft version 1.1, under legal review'; no application, CRM account, acceptance or lead registration performed.",
-      "Recorded Funded Account as an unapproved affiliate candidate from its official programme page: 15% first purchase, 60-day cookie, ₹2,000 minimum, monthly payment by the 10th, 14-day refund/dispute hold; no personal link or application.",
-      "Confirmed FundedSquad's 17 Dec commission update from provider email; personal link and India payout eligibility/method remain unverified, so no site promotion.",
-      "Ran all four existing TinyFish monitors successfully (HTTP 200, 10 results each) at the published USD 0.005/run rate; no new monitor was created and auto-reload remains unconfigured."
-    ],
+    "supabase_counts": {
+      "prospects": 76,
+      "outreach": 18,
+      "partner_leads": 0,
+      "affiliate_links": 21,
+      "site_events": 63
+    },
+    "affiliate_status_counts": {
+      "approved": 3,
+      "pending": 15,
+      "rejected": 2,
+      "paused": 1
+    },
+    "customer_research": {
+      "company": "KleeNest",
+      "status": "researched_unqualified",
+      "signal_date": "2026-12-28",
+      "source_urls": [
+        "https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/",
+        "https://entrepreneur.economictimes.indiatimes.com/news/funding/kleenest-raises-2-4-min-seed-funding-led-by-sharrp-ventures/137109979",
+        "https://in.linkedin.com/company/kleenestin"
+      ],
+      "official_domain": "https://kleenest.in/",
+      "deduplicated": true,
+      "stored_in": "data/prospect-inbox.json",
+      "outreach_sent": false,
+      "reason": "recent seed round and active brand/ecommerce scaling; no verified commercial contact or consent route"
+    },
+    "partner_review": {
+      "new_approval": false,
+      "new_personal_link": false,
+      "follow_up_sent": false,
+      "notes": "No substantive approval/link reply found. Existing approved/pending statuses unchanged."
+    },
+    "monitors": {
+      "active_checked": 4,
+      "result": "all four HTTP 200; 10 results each",
+      "wallet_usd": "0.376",
+      "auto_reload": "unconfigured",
+      "top_up": false
+    },
     "blockers": [
-      "No verified marketing/business-development contact for Drivers4Me; generic customer contact is not a consent basis for sales outreach.",
-      "SEQUIANT public terms still marked draft despite the Jan 1 email describing version 1.1 as final; wait for public correction or explicit written confirmation before applying.",
-      "Funded Account affiliate publisher eligibility and complete terms need confirmation; no personal referral link exists.",
-      "FundedSquad personal referral URL, India eligibility and India-usable payout method/minimum remain unverified.",
-      "Vercel Web Analytics is disabled and the event table has no cta_click rows; conversion measurement is not currently available.",
-      "Separate Vercel project selene-trade-intelligence continues to fail because Root Directory 'trade-intelligence' does not exist; no project settings changed. selene-agent-lab is read-only and has no deployments."
+      "Public web reader returned inaccessible errors for the live homepage, Vault, sitemap and robots during this run; last Ops Sentinel (2027-01-01) reported route HTTP 200 and valid sitemap.",
+      "selene-trade-intelligence Vercel deployment error: configured Root Directory 'trade-intelligence' does not exist; no project settings changed.",
+      "vercel_final production deployment state BLOCKED; no changes made.",
+      "No verified CTA conversion events or unique visitor analytics.",
+      "KleeNest has no verified commercial contact/consent route.",
+      "FundedSquad personal referral URL and India payout route remain unverified; SEQUIANT final public legal-reviewed terms remain pending."
     ],
     "next_retry": [
-      "Check whether SEQUIANT removes the draft/legal-review label before any application or acceptance.",
-      "Find a verified Drivers4Me commercial contact before qualification or outreach.",
-      "Seek written Funded Account publisher eligibility, payout/KYC and refund terms before any application or promotion.",
-      "Continue waiting for FundedSquad personal URL and India payout confirmation; do not repeat existing follow-ups.",
-      "Review a free, privacy-minimal CTA measurement path without enabling paid analytics or changing backend settings.",
-      "Keep the separate trade-intelligence Vercel project blocked until its owner fixes the missing root directory; do not change settings."
+      "Verify production deployment for commit 37a4a5d and run public route checks.",
+      "Review CTA measurement read-only without enabling paid analytics or changing backend.",
+      "Find KleeNest commercial/vendor-intake contact before qualification or outreach.",
+      "Wait for FundedSquad and SEQUIANT substantive replies; do not duplicate follow-ups.",
+      "Keep paid Vault report saving paused until checkout and fulfilment verification is complete."
     ]
   }
 }
