@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-02T09:31:27.769Z",
+  "updated_at": "2027-01-02T15:19:51+05:30",
   "records": [
     {
       "company_name": "SOLARA",
@@ -198,6 +198,23 @@
       "contact_note": "Official site lists contact@drivers4me.com and support@drivers4me.com for general contact/customer support. No verified marketing, ecommerce, growth or partnerships decision-maker was identified. These addresses are not treated as consent for unsolicited sales outreach. No email sent.",
       "deduplication": "No matching Drivers4Me record found in public.selene_prospect_pipeline or the local prospect inbox on 2027-01-01.",
       "next_step": "Find a verified business-development, marketing or partnerships contact before qualifying or contacting."
+    },
+    {
+      "company_name": "KleeNest",
+      "category": "D2C home and fabric care / ecommerce",
+      "status": "researched_unqualified",
+      "signal": "Raised USD 2.4 million seed funding on 28 Dec 2026, led by Sharrp Ventures with existing investor Sauce participating. Company says proceeds will support brand building, R&D and product innovation and is targeting 4x growth over the next year. Own website plus major ecommerce and quick-commerce channels; public company updates and hiring signals indicate active brand/ecommerce scaling.",
+      "signal_date": "2026-12-28",
+      "source_urls": [
+        "https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/",
+        "https://entrepreneur.economictimes.indiatimes.com/news/funding/kleenest-raises-2-4-min-seed-funding-led-by-sharrp-ventures/137109979",
+        "https://in.linkedin.com/company/kleenestin"
+      ],
+      "official_domain": "https://kleenest.in/",
+      "official_contact_route": "https://kleenest.in/pages/contact",
+      "contact_note": "Official contact page lists customer-care contact only. LinkedIn public hiring posts show marketing/brand and Shopify/CRO hiring, but listed HR addresses are purpose-specific and not valid sales outreach routes. No email sent.",
+      "deduplication": "Checked public.selene_prospect_pipeline for KleeNest/Kleenest/Homehygiene; zero matches. Checked local fallback inbox before insertion; no match.",
+      "next_step": "Find an explicitly commercial/ecommerce partnerships route or decision-maker who accepts vendor enquiries. Keep unqualified and do not email customer-care or hiring addresses."
     }
   ],
   "note": "Only named companies with direct source URLs, recent actionable signals and deduplication checks belong here. Raw RSS items belong in raw-source-signals.json."
