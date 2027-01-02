@@ -151,3 +151,13 @@ Official provider pages were checked through TinyFish Hobby Fetch. These are fre
 - Four existing TinyFish monitors returned HTTP 200; wallet USD 2.021 at 8 Dec 04:14 UTC, auto-reload unconfigured. No paid enrichment or top-up.
 - Vercel production deployment `dpl_6Y8ScXEJN69FU8XpBY483ifk6irb` is READY. Live www Vault verified: FundedSquad link pending; no unverified personal URL promoted. No DNS or checkout changes.
 - Full run evidence: `data/affiliate-inbox-run-2026-12-08.md`.
+
+
+## Hyper Engine development status (2026-12-27)
+- Current implementation status and rollout gates: `docs/2026-12-27-HYPER-ENGINE-IMPLEMENTATION-STATUS.md`.
+- Agent runtime, evidence policy, approval controls, benchmarks and bounded retry policy are in PR #43 on `feature/unified-autonomous-intelligence`.
+- A private durable task queue migration is proposed in that branch only. It has not been applied to production Supabase.
+- A first OIDC-protected RSS research worker and a 15-minute GitHub Actions workflow are also proposed in the branch. They are not live until the migration and Edge Function are deployed and staging tests pass.
+- Latest confirmed engine CI run before this status update: GitHub Actions run `52101559088` succeeded. The later worker/migration CI run must be checked by its exact head SHA before reporting success.
+- Production Supabase currently has 50 public application tables and no dedicated agent task queue. Existing production services and customer data remain unchanged.
+- Do not mark Hyper Engine autonomous, 24/7, or revenue-generating until staging and repeated live execution prove task persistence, worker recovery, independent verification and verified customer outcomes.
